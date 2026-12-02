@@ -12,11 +12,11 @@ window.CHAPTER_CONFIG = {
       aliasesEn: ['Tide Moorings'], aliasesPt: ['Atracadouros da Maré'],
       en: { title: 'The Tide Moorings', eyebrow: 'Where the sea meets the desert', pages: [
         ['A handful of black-stone piers on Tide Bay, where the sea reaches into the northern edge of the Dry Mouth, below the Ash Peaks and close to the Ash Gorge. No one rules them.'],
-        ['The Burned sell water and meat there; fishers, smugglers and the occasional sailor of the Shore trade in coin. Since the truce between the Shore and Redom, more white sails pass the bay each season, and fewer ships go down.'],
+        ['The Burned sell water and meat there; fishers, smugglers and the occasional sailor of the Shore trade in coin. Since the truce between the Shore and Redom, more red sails pass the bay each season, and fewer ships go down.'],
       ] },
       pt: { title: 'Atracadouros da Maré', eyebrow: 'Onde o mar encontra o deserto', pages: [
         ['Um punhado de cais de pedra preta na Baía da Maré, onde o mar entra na borda norte da Boca Seca, abaixo dos Picos de Cinza e perto da Garganta de Cinza. Ninguém os governa.'],
-        ['Os Queimados vendem ali água e carne; pescadores, contrabandistas e um ou outro marinheiro da Orla negociam em moeda. Desde a trégua entre a Orla e Redom, a cada estação passam mais velas brancas pela baía, e menos navios afundam.'],
+        ['Os Queimados vendem ali água e carne; pescadores, contrabandistas e um ou outro marinheiro da Orla negociam em moeda. Desde a trégua entre a Orla e Redom, a cada estação passam mais velas vermelhas pela baía, e menos navios afundam.'],
       ] },
     },
 
@@ -50,11 +50,11 @@ window.CHAPTER_CONFIG = {
       image: 'assets/images/codex-tacets.jpg',
       aliasesEn: ['Tacets'], aliasesPt: ['Tacets'],
       en: { title: 'Tacets', eyebrow: 'Servants of bronze and stone', pages: [
-        ['Figures of bronze with joints of stone, made by the Lúmae to sweep, carry and keep their cities. Their faces are smooth; their eyes light faintly. They walk in a count of three, which breaks into four when they have found what they seek.'],
+        ['Figures of bronze with joints of stone, made by the Lúmae to sweep, carry and keep their cities. Their faces are smooth; their eyes light faintly. They walk in a count of three, three steps and a rest. When they attack, the rest becomes a step, and the count breaks into four.'],
         ['They neither eat, drink nor rest, and they do not enter deep water. Since the Putting Out of the Lights they hunt living Lúmae and very strong conjurers. No record says who gives them their orders.'],
       ] },
       pt: { title: 'Tacets', eyebrow: 'Servos de bronze e pedra', pages: [
-        ['Figuras de bronze com juntas de pedra, feitas pelos Lúmae para varrer, carregar e cuidar das suas cidades. O rosto é liso; os olhos acendem fracos. Andam no compasso de três, que quebra para quatro quando acham o que procuram.'],
+        ['Figuras de bronze com juntas de pedra, feitas pelos Lúmae para varrer, carregar e cuidar das suas cidades. O rosto é liso; os olhos acendem fracos. Andam no compasso de três: três passos e um repouso. Quando atacam, o repouso vira passo, e o compasso quebra para quatro.'],
         ['Não comem, não bebem, não descansam e não entram em água funda. Desde o Apagar das Luzes, caçam Lúmae vivos e conjuradores muito fortes. Nenhum registro diz quem lhes dá as ordens.'],
       ] },
     },
@@ -77,24 +77,15 @@ window.CHAPTER_CONFIG = {
       aliasesEn: ['Aug'], aliasesPt: ['Aug'],
       en: { title: 'Aug', eyebrow: 'Giants of the White Mantle', pages: [
         ['Slow giants of the northern ice, far larger than the Grakh, with grey skin grown over with lichen. They eat once a season, sleep the rest, and a pregnancy lasts nearly ten years, which is why they are never many.'],
-        ['The Grakh call them kin. When the Dry Mouth turns bad, it is an old Grakh custom to go north, where kindred blood is waiting. The road through the middle of the continent is closed now, by Redom.'],
+        ['The Grakh call them kin. When the Dry Mouth turns bad, the Grakh split up, and the bands no one wants must go north, where kindred blood is waiting. The road through the middle of the continent is closed now, by Redom.'],
       ] },
       pt: { title: 'Aug', eyebrow: 'Gigantes do Manto Branco', pages: [
         ['Gigantes lentos do gelo do norte, bem maiores que os Grakh, de pele cinzenta coberta de líquen. Comem uma vez por estação, dormem o resto, e uma gestação leva quase dez anos, por isso nunca são muitos.'],
-        ['Os Grakh os chamam de parentes. Quando a Boca Seca fica ruim, é costume antigo dos Grakh subir para o norte, onde há sangue parecido à espera. O caminho pelo meio do continente hoje está fechado por Redom.'],
+        ['Os Grakh os chamam de parentes. Quando a Boca Seca fica ruim, os Grakh se dividem, e os bandos de que ninguém gosta têm de subir para o norte, onde há sangue parecido à espera. O caminho pelo meio do continente hoje está fechado por Redom.'],
       ] },
     },
 
-    frigia: {
-      image: 'assets/images/codex-frigia.jpg',
-      aliasesEn: ['Frígia'], aliasesPt: ['Frígia'],
-      en: { title: 'Frígia', eyebrow: 'The cold between', pages: [
-        ['The frozen lands between the northern edge of the desert and the White Mantle, home to human hunters who do not follow Redom. The cold there kills those who were not born to it, and the Grakh who try to cross it by the western edge seldom arrive.'],
-      ] },
-      pt: { title: 'Frígia', eyebrow: 'O frio do meio', pages: [
-        ['As terras geladas entre a borda norte do deserto e o Manto Branco, onde vivem caçadores humanos que não seguem Redom. O frio de lá mata quem não nasceu nele, e os Grakh que tentam atravessá-lo pela beira do poente raramente chegam.'],
-      ] },
-    },
+
 
     'picos-de-cinza': {
       image: 'assets/images/codex-picos-de-cinza.jpg',
