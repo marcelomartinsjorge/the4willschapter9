@@ -157,7 +157,8 @@ function compasso(root, c) {
       // a bifurcação abre depois de um pouco de caminho; a primeira espera o tempo que precisar
       if (!escolhido && tf > 2.4) fork.classList.add('on');
       if (BOT() && !escolhido && tf > 2.5) escolhe(lado);
-      if (!escolhido && k > 0 && tf > 13) escolhe(lado === 'esq' ? 'dir' : 'esq');   // demorou demais: o compasso some, e ele vai pelo lado errado
+      // sem prazo escondido: quem demora na bifurcação continua ouvindo, mas a fila continua andando e outro Tacet pode olhar para trás (sempre com o aviso do brilho)
+      if (!escolhido && k > 0 && brilho.fila.every((b) => b.feito) && tf > (brilho.ultimo || 0) + 3.5) { const g = tf + 2.6 + Math.random() * 2.4; brilho.ultimo = g; brilho.fila.push({ g, aviso: 1.1 + ajuda * .25, feito: false }); }
       // os brilhos: o aviso, depois o olhar
       for (const b of brilho.fila) {
         if (b.feito) continue;
@@ -185,7 +186,7 @@ function campo(root, c) {
     root.insertAdjacentHTML('beforeend', `<p class="ex-instr"></p><div class="ex-texto"><div class="ex-corpo"></div><div class="ex-acoes"></div></div><div class="cm-sol"><i></i></div>`);
     const corpo = root.querySelector('.ex-corpo'), acoes = root.querySelector('.ex-acoes'), instr = root.querySelector('.ex-instr'), sol = root.querySelector('.cm-sol i');
     c.gesto(root, 'tocar');
-    let resta = total; const vistos = []; const r = { lidas: 0, certas: 0, erros: 0, vistos };
+    let resta = total; const vistos = []; const r = { lidas: 0, certas: 0, erros: 0, provas: 0, semProva: 0, vistos };
     const conta = () => { instr.innerHTML = `<span>${esc(tr(cfg.rotulo))}</span><b>${resta}<small>/${total}</small></b>`; sol.style.setProperty('--s', (resta / total).toFixed(3)); };
     const mostra = (txt) => { corpo.innerHTML = `<p class="novo">${c.linkify(tr(txt))}</p>`; corpo.scrollTop = 0; };
     const btns = [];
@@ -216,13 +217,38 @@ function campo(root, c) {
         acoes.innerHTML = `<p class="cm-q">${esc(tr(q.pergunta))}</p>` + q.opcoes.filter((o) => !fora.includes(o.id)).map((o) => `<button class="cta ghost cm-op" data-id="${o.id}">${esc(tr(o.t))}</button>`).join('');
         acoes.querySelectorAll('.cm-op').forEach((b) => b.onclick = (e) => {
           e.stopPropagation(); const id = b.dataset.id;
-          if (id === q.certa) { if (!tentou) r.certas++; A.tone(523, .5, 'sine', .05); A.tone(784, .7, 'sine', .03, .1); corpo.innerHTML = `<p class="novo cm-ok">${esc(tr(q.opcoes.find((o) => o.id === id).t))}</p>`; qi++; c.registrar('campo_' + q.id, tentou ? 'corrigiu' : 'certo'); setTimeout(proxima, BOT() ? 20 : 1400); return; }
+          if (id === q.certa) { if (!tentou) r.certas++; A.tone(523, .5, 'sine', .05); A.tone(784, .7, 'sine', .03, .1); corpo.innerHTML = `<p class="novo cm-ok">${esc(tr(q.opcoes.find((o) => o.id === id).t))}</p>`; c.registrar('campo_' + q.id, tentou ? 'corrigiu' : 'certo'); setTimeout(() => justifica(q), BOT() ? 20 : 1100); return; }
           tentou++; r.erros++; A.tone(196, .6, 'sine', .05);
-          const er = typeof q.errada === 'function' ? q.errada(id) : q.errada; mostra(er); desenha(fora.concat(id));
+          // a resposta errada volta a um indício que o próprio jogador leu e que a contradiz
+          const er = typeof q.errada === 'function' ? q.errada(id) : q.errada, contra = provasVistas(q)[0];
+          corpo.innerHTML = `<p class="novo">${c.linkify(tr(er))}</p>` + (contra ? `<p class="novo cm-lembra">${esc(tr(contra.lembra))}</p>` : ''); corpo.scrollTop = 0;
+          desenha(fora.concat(id));
         });
         if (BOT()) setTimeout(() => { const b = acoes.querySelector(`.cm-op[data-id="${q.certa}"]`); b && b.click(); }, 30);
       };
       desenha([]);
+    };
+    // depois de acertar: qual dos indícios que ele leu sustenta a conclusão (aceita qualquer um que sustente; sem punição se não tiver lido nenhum)
+    const provasVistas = (q) => cfg.pontos.filter((pt) => vistos.includes(pt.id) && (q.provas || []).includes(pt.pista));
+    const justifica = (q) => {
+      const segue = () => { qi++; setTimeout(proxima, BOT() ? 20 : 1500); };
+      if (!q.provas) return segue();
+      if (!provasVistas(q).length) { r.semProva++; corpo.innerHTML += `<p class="novo cm-lembra">${esc(tr(cfg.semProva))}</p>`; return segue(); }
+      const lidos = cfg.pontos.filter((pt) => vistos.includes(pt.id));
+      let errou = 0;
+      const desenhaP = (fora) => {
+        acoes.innerHTML = `<p class="cm-q">${esc(tr(q.porque))}</p>` + lidos.filter((pt) => !fora.includes(pt.id)).map((pt) => `<button class="cta ghost cm-op cm-prova" data-id="${pt.id}">${esc(tr(pt.rotulo))}</button>`).join('')
+          + `<button class="cta ghost cm-op cm-naosei" data-id="_">${esc(tr(cfg.naoSei))}</button>`;
+        acoes.querySelectorAll('.cm-op').forEach((b) => b.onclick = (e) => {
+          e.stopPropagation(); const id = b.dataset.id;
+          if (id === '_') { r.semProva++; mostra(cfg.palpite); c.registrar('campo_prova_' + q.id, 'nao_sei'); acoes.innerHTML = ''; return segue(); }
+          const pt = cfg.pontos.find((x) => x.id === id);
+          if ((q.provas || []).includes(pt.pista)) { if (!errou) r.provas++; A.tone(659, .5, 'sine', .04); mostra(pt.lembra); c.registrar('campo_prova_' + q.id, id); acoes.innerHTML = ''; return segue(); }
+          errou++; A.tone(220, .4, 'sine', .04); mostra(cfg.provaFraca); desenhaP(fora.concat(id));
+        });
+        if (BOT()) setTimeout(() => { const b = acoes.querySelector(`.cm-prova[data-id="${provasVistas(q)[0].id}"]`); b && b.click(); }, 30);
+      };
+      desenhaP([]);
     };
     const encerra = () => {
       acoes.innerHTML = `<button class="cta cm-seguir">${esc(tr(cfg.seguir))}</button>`;
@@ -248,19 +274,20 @@ function fio(root, c) {
       <div class="fi-palco"></div>
       <div class="fi-barras"><div class="fi-b fi-prog"><i></i><span>${esc(tr(cfg.progT))}</span></div><div class="fi-b fi-tensao"><i></i><span>${esc(tr(cfg.tensaoT))}</span></div></div>
       <ol class="fi-fases">${cfg.fases.map(() => '<li></li>').join('')}</ol>
-      <div class="fi-lampejo" aria-live="polite"><p></p></div>`;
+      <div class="fi-lampejo" aria-live="polite"><p></p><small class="fi-lamp-seguir">${c.lang === 'en' ? 'tap to go back to the thread' : 'toque para voltar ao fio'}</small></div>`;
     const $ = (s) => root.querySelector(s);
     const v = $('video'); v && v.play().catch(() => {});
     const palcoEl = $('.fi-palco'), vozEl = $('.fi-voz'), progEl = $('.fi-prog i'), tensEl = $('.fi-tensao i'), fioEl = $('.fi-fio'), fasesEl = root.querySelectorAll('.fi-fases li'), regioes = root.querySelectorAll('.fi-regioes span'), lamp = $('.fi-lampejo');
     A.abafa(true);
-    // o hino do Cap. I, partido e tocado ao contrário (enquanto não houver faixa própria)
-    let hino = null;
-    (async () => { try { const b = await A.buf('assets/audio/fio-hino.mp3') || await A.buf('assets/audio/hino/louvor.mp3'); if (!b || !A.ctx) return;
-      let buf = b; if (!(await A.buf('assets/audio/fio-hino.mp3'))) { buf = A.ctx.createBuffer(b.numberOfChannels, b.length, b.sampleRate); for (let ch = 0; ch < b.numberOfChannels; ch++) { const s = b.getChannelData(ch), d = buf.getChannelData(ch); for (let i = 0, n = s.length; i < n; i++) d[i] = s[n - 1 - i]; } }
-      const src = A.ctx.createBufferSource(); src.buffer = buf; src.loop = true; src.playbackRate.value = .86;
-      const g = A.ctx.createGain(); g.gain.value = 0; src.connect(g); g.connect(A.master); src.start(); g.gain.linearRampToValueAtTime(.22, A.ctx.currentTime + 3); hino = { src, g };
+    // a música do fio (a mesma faixa do primeiro jogo): abaixa sempre que outra voz ou som entra por cima
+    let hino = null; const H_NORMAL = .42, H_BAIXO = .09;
+    (async () => { try { const b = await A.buf('assets/audio/fio-musica.mp3'); if (!b || !A.ctx) return;
+      const src = A.ctx.createBufferSource(); src.buffer = b; src.loop = true;
+      const g = A.ctx.createGain(); g.gain.value = 0; src.connect(g); g.connect(A.master); src.start(); g.gain.linearRampToValueAtTime(A.narr ? H_BAIXO : H_NORMAL, A.ctx.currentTime + 3); hino = { src, g, baixo: null };
+      hino.vigia = setInterval(() => { if (!hino || !A.ctx || hino.parado) return; const quer = !!(A.narr || lamp.classList.contains('on')); if (quer === hino.baixo) return; hino.baixo = quer;
+        const t = A.ctx.currentTime; hino.g.gain.cancelScheduledValues(t); hino.g.gain.setValueAtTime(hino.g.gain.value, t); hino.g.gain.linearRampToValueAtTime(quer ? H_BAIXO : H_NORMAL, t + (quer ? .35 : 1.2)); }, 150);
     } catch (e) {} })();
-    const paraHino = () => { if (!hino || !A.ctx) return; const t = A.ctx.currentTime; hino.g.gain.cancelScheduledValues(t); hino.g.gain.setValueAtTime(hino.g.gain.value, t); hino.g.gain.linearRampToValueAtTime(0, t + 1.5); const h = hino; setTimeout(() => { try { h.src.stop(); } catch (e) {} }, 1700); };
+    const paraHino = () => { if (!hino || !A.ctx) return; hino.parado = true; clearInterval(hino.vigia); const t = A.ctx.currentTime; hino.g.gain.cancelScheduledValues(t); hino.g.gain.setValueAtTime(hino.g.gain.value, t); hino.g.gain.linearRampToValueAtTime(0, t + 1.5); const h = hino; setTimeout(() => { try { h.src.stop(); } catch (e) {} }, 1700); };
     const pz = pensar(root, { alvo: naoEmBotao });
     const coracao = () => A.sfx('coracao-lento', .35, () => A.batida(.3, true));
     const choro = () => A.sfx('choro-gup', .5, () => { A.tone(540, .28, 'triangle', .05, 0, .72); A.tone(470, .3, 'triangle', .04, .2, .7); A.hiss(.4, 1800, 1.2, .04, 0); });
@@ -271,7 +298,10 @@ function fio(root, c) {
       lamp.style.backgroundImage = `url('assets/images/${img}.jpg')`; lamp.querySelector('p').textContent = tr(txt);
       lamp.classList.add('on'); A.sfx(som, .6, () => { A.tone(98, 1.4, 'sawtooth', .04, 0, .5); A.hiss(1.2, 900, .8, .06, 0); });
       c.flashTela && c.flashTela();
-      setTimeout(() => { lamp.classList.remove('on'); setTimeout(ok, 500); }, BOT() ? 60 : 2300);
+      // fica na tela até o jogador tocar (a imagem é rápida demais para ler sozinha)
+      const fecha = () => { lamp.removeEventListener('click', fecha); document.removeEventListener('keydown', tecla, true); lamp.classList.remove('on'); setTimeout(ok, 500); };
+      const tecla = (e) => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); fecha(); } };
+      if (BOT()) setTimeout(fecha, 60); else setTimeout(() => { lamp.addEventListener('click', fecha); document.addEventListener('keydown', tecla, true); }, 900);
     });
 
     // ---- uma fase: devolve true (passou) ou false (o fio escorregou)

@@ -1,5 +1,5 @@
 /* ======================================================================
-   CAPÍTULO IX (Aheryn, o Fio) · codex
+   CAPÍTULO IX (Aheryn, o Outro Lado) · codex
    Narrador impessoal: fatos do mundo, sem a voz do Aheryn, sem repetir
    as frases do texto. Quem lê é premiado (o verbete do Apagar diz o que
    a versão oficial ensina, e o leitor sabe, agora, que não foi assim).
@@ -43,6 +43,21 @@ window.CHAPTER_CONFIG = {
       pt: { title: 'Merés', eyebrow: 'O povo de baixo da água', pages: [
         ['Um povo do mar aberto que vive debaixo da superfície e sobe só para olhar. Da cintura para baixo têm escamas de peixe; para cima, a pele é lisa e escura como pedra molhada.'],
         ['Mergulham nos naufrágios, guardam o que brilha e negociam pouco com quem vive em terra. Como os Nymae da Orla, falam da Madrinha, uma figura do poder e das artimanhas do mar, baixando a voz quando falam.'],
+      ] },
+    },
+
+    verthane: {
+      image: 'assets/images/codex-verthane.jpg',
+      aliasesEn: ['Verthane'], aliasesPt: ['Verthane'],
+      en: { title: 'The Verthane', eyebrow: 'The people of the oath', pages: [
+        ['The oldest people of the world below. Short and dense, hairless, with mineral-grey skin that hardens with the years until it looks like slate, and eyes with no white, like wet stone. They live for centuries and stiffen slowly; a very old Verthane can barely move, and his word is worth more than an army.'],
+        ['They do not build: they dig. Their capital, Karn-Vehl, is carved around a well with no visible bottom, and its walls are covered in the oaths of every clan, layer upon layer. Every kept oath is said to leave a new line on the skin; a broken one rots the stone from within, and that is death.'],
+        ['They sell Redom the finest metal and gems in the world in exchange for surface grain, under a pact as old as it is mistrustful. Few outside the deep have ever seen one.'],
+      ] },
+      pt: { title: 'Verthane', eyebrow: 'O povo do juramento', pages: [
+        ['O povo mais antigo do mundo de baixo. Baixos e densos, sem pelos, de pele cinza-mineral que endurece com os anos até parecer ardósia, e olhos sem branco, como pedra molhada. Vivem séculos e enrijecem devagar; um Verthane muito velho mal se move, e a palavra dele vale mais que um exército.'],
+        ['Não constroem: escavam. A capital, Karn-Vehl, é cavada em torno de um poço sem fundo aparente, e as paredes trazem os juramentos de todos os clãs, em camadas sobre camadas. Dizem que cada juramento cumprido deixa uma linha nova na pele; o juramento quebrado apodrece a pedra por dentro, e isso é a morte.'],
+        ['Vendem a Redom o metal e a gema mais finos do mundo em troca dos grãos da superfície, num pacto tão antigo quanto desconfiado. Poucos, fora das profundezas, já viram um deles.'],
       ] },
     },
 

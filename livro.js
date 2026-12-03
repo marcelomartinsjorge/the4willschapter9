@@ -527,7 +527,10 @@ const fala = (nome, ms = 0) => { if (!nome) return; later(() => { if (A.ctx && A
 let cuesPend = [];
 const palavras = (el) => (el.textContent || '').trim().split(/\s+/).length;
 const msAte = (els, k) => { if (!els.length) return 900; if (k < 0) k = els.length + k; k = Math.max(0, Math.min(els.length - 1, k)); let w = 0; for (let i = 0; i < k; i++) w += palavras(els[i]); return (700 + (w / 3.3) * 1000) * (window.__LEITURA_K || 1); };
-const tocaItem = (it) => { if (!A.ctx || !A.on) return; if (it.voz) A.narrate(vozUrl(it.voz), null, true); else if (it.fn) it.fn(A); else if (it.sfx) A.sfx(it.sfx, it.v != null ? it.v : .7); else if (it.s) A.once(it.s, it.v != null ? it.v : .7); };
+// um item de sons pode também trocar o fundo no meio da página (atrás de um Continuar): { fundo: {...}, classe: 'x', p: n }
+const tocaItem = (it) => {
+  if (it.fundo) { setFundo(it.fundo); if (it.classe) { document.body.classList.add(it.classe); (render.cls = render.cls || []).push(it.classe); } }
+  if (!A.ctx || !A.on) return; if (it.voz) A.narrate(vozUrl(it.voz), null, true); else if (it.fn) it.fn(A); else if (it.sfx) A.sfx(it.sfx, it.v != null ? it.v : .7); else if (it.s) A.once(it.s, it.v != null ? it.v : .7); };
 function agendaItens(itens, els, base = 0) {
   (itens || []).forEach((it) => {
     if (it.se && !it.se(st)) return;
@@ -719,7 +722,7 @@ function aplicar(o) {
   if (o.gole) beber('escolha');
   if (o.trai) later(() => traicao(o.trai), o.trai.atraso || 1500);
   if (o.flag) [].concat(o.flag).forEach((f) => { st.f[f] = true; });
-  if (o.sfx && A.ctx && A.on) A.sfx(o.sfx, o.sfxV != null ? o.sfxV : .7);   // som curto da própria escolha (o gelo nascendo)
+  if (o.sfx && A.ctx && A.on) A.sfx(o.sfx, o.sfxV != null ? o.sfxV : .7); if (o.sfx2 && A.ctx && A.on) setTimeout(() => A.sfx(o.sfx2, .7), 1400);   // som curto da própria escolha (o gelo nascendo)
   if (o.aoEscolher) o.aoEscolher(st);   // gasto de item, flag com qualidade… antes da resposta (que pode ler o resultado)
   const av = typeof o.aviso === 'function' ? o.aviso(st) : o.aviso;
   if (av) later(() => toast(tr(av)), 500);
@@ -989,7 +992,7 @@ function intertitulo(frase, depois) {
   el.innerHTML = String(frase).split('\n').map((l) => `<p>${esc(l)}</p>`).join(''); el.classList.remove('sai'); el.classList.add('show');
   let feito = false;
   const fim = () => { if (feito) return; feito = true; clearTimeout(t); document.removeEventListener('keydown', tecla, true); el.classList.add('sai'); setTimeout(() => { el.classList.remove('show', 'sai'); }, 1200); setTimeout(depois, 500); };
-  const t = setTimeout(fim, 7200);
+  const t = setTimeout(fim, String(frase).includes("\n") ? 9000 : 7200);
   el.onclick = fim; const tecla = (e) => { if (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowRight') { document.removeEventListener('keydown', tecla, true); e.preventDefault(); e.stopPropagation(); fim(); } };
   document.addEventListener('keydown', tecla, true);
 }

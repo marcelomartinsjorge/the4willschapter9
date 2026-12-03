@@ -124,3 +124,15 @@ body.mesa::after { content: ''; position: fixed; inset: 0; pointer-events: none;
   .cp-lado span { width: 40px; height: 40px; }
 }
 @media (prefers-reduced-motion: reduce) { body.mesa::after, .fi-nota.muda, .cp-fila i { animation: none !important; } }
+
+/* d02: o eclipse visto de longe aparece inteiro (sem as camadas de escuro da zona), quando a coisa grande surge entre os Grakh */
+body.ve-eclipse #bg { filter: saturate(.9) brightness(1) !important; }
+body.ve-eclipse #bg .bgl.on .img { filter: none !important; }
+body.ve-eclipse::after, body.ve-eclipse::before { opacity: .35; }
+/* o lampejo espera o toque do jogador */
+.fi-lampejo.on { pointer-events: auto; cursor: pointer; flex-direction: column; align-items: center; justify-content: flex-end; }
+.fi-lampejo.on p { margin-bottom: 2.2vh; }
+.fi-lamp-seguir { margin: 0 0 15vh; font-family: var(--sans, sans-serif); font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.7); opacity: 0; animation: interIn 1s ease 1.2s forwards; }
+/* ler o campo: o indício que volta à cabeça, e a escolha da prova */
+.cm-lembra { font-style: italic; opacity: .85; border-left: 2px solid rgba(232,196,120,.45); padding-left: 10px; }
+.cm-naosei { opacity: .75; }

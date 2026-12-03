@@ -697,3 +697,6 @@ body.escuro #ptext > p { font-size: clamp(18px, 1.6vw, 22px); }
 #ptext p.em-espera { display: none; }
 #ptext .portao { margin: .4em 0 1.3em; text-align: left; }
 #ptext .portao-btn { font-size: 14px; padding: 10px 24px; cursor: pointer; animation: surge .9s ease both; }
+/* intertítulo de duas linhas: uma embaixo da outra, a segunda depois da primeira */
+#intertitulo { flex-direction: column; gap: .9em; }
+#intertitulo p + p { animation-delay: 2.2s; }

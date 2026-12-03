@@ -1,10 +1,10 @@
-# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v3.2)
+# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v3.4)
 
-*2/dez/2026 · v3.2: todas as mídias entregues integradas ao pacote. v3.1: conferida a voz do Aheryn contra a da Laura no Cap. VIII (ver §0.8). v3: refeita com a sua revisão do capítulo inteiro (ver §0.3). Antes: v2 (ajustes dos Caps. I, III e VI) e v1 (a partir do `CAP9_AHERYN_BRIEFING_E_ESTRUTURA_v3.md`, com o Cap. VIII e o Cap. V). Nada aqui é aprovado: é a versão para você validar o texto antes de gerar as mídias.*
+*3/dez/2026 · v3.4: os seus ajustes de 3/dez e os pontos 1, 2, 3 e 5 do parecer da IA (ver §0.9). v3.3: as três dublagens refeitas (`b03-esperar`, `e02-pano`, `e03-borda`). v3.2: todas as mídias entregues integradas ao pacote. v3.1: conferida a voz do Aheryn contra a da Laura no Cap. VIII (ver §0.8). v3: refeita com a sua revisão do capítulo inteiro (ver §0.3). Antes: v2 (ajustes dos Caps. I, III e VI) e v1 (a partir do `CAP9_AHERYN_BRIEFING_E_ESTRUTURA_v3.md`, com o Cap. VIII e o Cap. V). Nada aqui é aprovado: é a versão para você validar o texto antes de gerar as mídias.*
 
 **Como ler:** a Parte 0 resume as decisões e os jogos; a **Parte 1** é o capítulo inteiro, página por página, na ordem do jogo, com o inglês embaixo de cada linha (o inglês é o original e é o que vai para a dublagem); a **Parte 2**, no fim, tem todos os prompts de imagem, vídeo, som e dublagem, cada um com a página em que entra.
 
-**O que já existe:** o capítulo está jogável do começo ao fim, com os três jogos funcionando (pacote `the4willschapter9`, no mesmo motor do Cap. V). Sem as mídias, as páginas mostram fundo escuro e seguem mudas; os ambientes e o hino ao contrário tocam numa reserva sintetizada.
+**O que já existe:** o capítulo está jogável do começo ao fim, com os três jogos funcionando (pacote `the4willschapter9`, no mesmo motor do Cap. V). Sem as mídias, as páginas mostram fundo escuro e seguem mudas; os ambientes tocam numa reserva sintetizada.
 
 ---
 
@@ -22,7 +22,7 @@
 | c02: “Fiquei. É o que eu sei fazer melhor: estar longe e ver.” | d01: “Assisti de longe. Eu já tinha feito isso uma vez.” |
 | b02: “a última vez que vi tantos juntos foi na noite em que nos traíram” | d03: a espera do Apagar e “Desci.” |
 | d05: “Por quê?” (os Tacets ao lado dos Grakh, a conjuradora intocada) | e04a: os fios da que apagava descem até os Tacets |
-| e04c: o fio grosso do Maior desce até o peito do Kronk | f02: “KRONK SER BRASA. FOGO GRANDE, MAIOR QUE TUDO.” |
+| e04c: o fio grosso do Maior desce até o peito do Kronk | f02: “KRONK SER BRASA. FOGO GRANDE, MAIOR QUE TUDO.” O Kronk sentiu o fogo; o Aheryn só viu o fio. |
 | f01: o zumbido no ouvido (o “meio maluco”) | f07: a cidade que foi o lar dele faz o mesmo som (última linha) |
 
 **Ecos dos capítulos anteriores (cada um lê o estado salvo; sem ele, há um padrão):**
@@ -34,7 +34,7 @@
 | Cap. V · Luz final | A frase de a00 (quieto, medido, aceso) e o ponto de partida da Luz. |
 | Cap. V · o dia comido | Em a01, o pensamento “Vinte e um anos” lembra o eclipse do nascimento do Kronk. **Não planta o eclipse da batalha**, que vem sem aviso. |
 | Cap. V · Shaa e o dente | Se o Aheryn disse a ela que ficasse com o dente, é o dente no pescoço do Kronk (d06). |
-| Cap. V · o punho da cria | Tocou: a mão do Kronk fecha de novo no dedo dele. Não tocou: desta vez ele toca. (e06) |
+| Cap. V · o punho da cria | Em todas as rotas a mão do Kronk aperta a do Aheryn, como no vídeo. Tocou: “daquela vez eu consegui tirar o dedo. Desta vez não tirei.” Não tocou: “Desta vez foi ela que me achou.” Sem o Cap. V: “como tinha apertado o meu dedo no dia em que nasceu.” (e06) |
 | Cap. V · “velho da luz” | A Ikk o reconhece como o “humano da luz” que fez o Kronk nascer (d04, se ele lembrar dos Grakh e a luz vier). |
 | Cap. V · “Dia ser comido. Maior nascer.” | O velho (Tukk ou Rruk) repete; “Na primeira, eu também estava ajoelhado na areia.” (f03) |
 | Cap. V/VI · Hessa | O recado de Hessa chega pela boca do Kronk (f02), com a frase exata do Cap. VI (“Aheryn” ou “velho”, conforme o Cap. V); com Hessa fria ou hostil, ela não falou dele. Chega a todo jogador em que ela falou (se ele não disser o nome, o Kronk pergunta). |
@@ -86,14 +86,14 @@
 39 páginas (a03b só aparece numa rota), cerca de 30 a 40 minutos.
 
 ### 0.5 Os jogos
-**O compasso** (Pensamento, ao contrário) · *Fantasia:* seguir centenas de Tacets de noite sem ser visto. *Ação:* segurar para se concentrar e ouvir, soltar para esvaziar a cabeça, escolher o lado na bifurcação. *O que faz pensar:* quanto mais ele se concentra, mais claro fica de que lado vem o compasso, e mais a luz sobe; quando um deles brilha na fila, é preciso já estar abaixo da linha. O som do jogo já é “um, dois, três e o silêncio”. *Falha:* visto, o compasso quebra para quatro, ele se deita esvaziando a cabeça e recomeça só aquela bifurcação. Seis bifurcações, de 1 a 2 minutos.
+**O compasso** (Pensamento, ao contrário) · *Fantasia:* seguir centenas de Tacets de noite sem ser visto. *Ação:* segurar para se concentrar e ouvir, soltar para esvaziar a cabeça, escolher o lado na bifurcação. *O que faz pensar:* quanto mais ele se concentra, mais claro fica de que lado vem o compasso, e mais a luz sobe; quando um deles brilha na fila, é preciso já estar abaixo da linha. O som do jogo já é “um, dois, três e o silêncio”. *Falha:* visto, o compasso quebra para quatro, ele se deita esvaziando a cabeça e recomeça só aquela bifurcação. **Sem prazo escondido** (v3.4): quem demora na bifurcação continua ouvindo, mas outros Tacets da fila vão olhando para trás, sempre com o brilho de aviso antes. Seis bifurcações, de 1 a 2 minutos.
 
-**Ler o campo** (Olhar) · *Fantasia:* ler os mortos com a última luz do dia. *Ação:* tocar em oito pontos da imagem, com seis olhares (cinco com vinho), e depois dizer o que entendeu em duas perguntas (de que lado lutaram os Tacets; por que não tocaram a conjuradora). *Falha:* não há; errar faz o Aheryn olhar de novo e corrigir.
+**Ler o campo** (Olhar) · *Fantasia:* ler os mortos com a última luz do dia. *Ação:* tocar em oito pontos da imagem, com seis olhares (cinco com vinho), e depois dizer o que entendeu em duas perguntas (de que lado lutaram os Tacets; por que não tocaram a conjuradora). **Depois de cada resposta certa** (v3.4), ele aponta qual dos indícios que leu mostra aquilo; vale qualquer um que sustente a conclusão, e há “Não sei dizer”. Se não tiver lido nenhum indício útil, segue no palpite, sem castigo. Na resposta errada, volta à cabeça um indício que ele leu e que a contradiz. *Falha:* não há; errar faz o Aheryn olhar de novo e corrigir.
 
-**Por trás da existência** (Momento único, o ápice) · cinco fases, cada uma com o cartão de instrução e a voz do Aheryn: **1. Segurar a brasa** (a luz dentro da faixa que anda) · **2. O hino rasga** (os sinais Lúmae do hino do Cap. I; o sinal dos Tacets tira um pedaço) · **3. Ceder** (segurar e soltar na batida do choro do Gup) · **4. A mesa** (quatro raias, uma por cadeira: nas duas vivas os sinais caem rápidos; nas duas apagadas eles esperam, e tocá-los dispara os lampejos da Madrinha e do Maior) · **5. O pulso** (tudo junto; o último gesto é soltar na batida do ronco: GRRUM). *Falha:* a brasa escorrega e a fase recomeça, com janelas 10% maiores a cada derrota, até três. Cerca de 2:30 a 3:00.
+**Por trás da existência** (Momento único, o ápice) · cinco fases, cada uma com o cartão de instrução e a voz do Aheryn: **1. Segurar a brasa** (a luz dentro da faixa que anda) · **2. O hino rasga** (os sinais Lúmae; o sinal dos Tacets tira um pedaço) · **3. Ceder** (segurar e soltar na batida do choro do Gup) · **4. A mesa** (quatro raias, uma por cadeira: nas duas vivas os sinais caem rápidos; nas duas apagadas eles esperam, e tocá-los dispara os lampejos da Madrinha e do Maior) · **5. O pulso** (tudo junto; o último gesto é soltar na batida do ronco: GRRUM). Música: a faixa que você mandou (`fio-musica.mp3`), que abaixa sempre que entra uma voz ou um lampejo. Os lampejos ficam na tela até o jogador tocar. *Falha:* a brasa escorrega e a fase recomeça, com janelas 10% maiores a cada derrota, até três. Cerca de 2:30 a 3:00.
 
 ### 0.6 O que o capítulo grava para o Cap. X (`aqv_estado.cap9`)
-`barco` (vender, afundar, amarrar), `odre`, `motivo` (pergunta, chega), `kronkSabe` (tudo, fogo, nada), `disseNome`, `recadoHessa`, `ikkViuLuz`, `deuAgua`, `gelo` (Kaimana, Oyelu), `navioViu` (o barco fantasma e a besta), `madrinhaRumor`, `tentouDescer`, `viu` (o que olhou na batalha), a Luz final, o temperamento e os resultados dos jogos. Fixos: o cabelo branco, o zumbido, Dorgh morto, Ikk viva.
+`barco` (vender, afundar, amarrar), `odre`, `motivo` (pergunta, afeto, chega), `kronkSabe` (tudo, fio, nada; na v3.2 o valor do meio era `fogo`), `disseNome`, `recadoHessa`, `ikkViuLuz`, `deuAgua`, `gelo` (Kaimana, Oyelu), `navioViu` (o barco fantasma e a besta), `madrinhaRumor`, `tentouDescer`, `viu` (o que olhou na batalha), a Luz final, o temperamento e os resultados dos jogos. Fixos: o cabelo branco, o zumbido, Dorgh morto, Ikk viva.
 
 ### 0.7 Checagem de texto
 Passei o texto pelas regras do Prompt Mestre. **Muletas:** todas abaixo do limite (a mais alta é “ninguém”, com 7). **Travessão** só em diálogo. Sem aposto entre parênteses, sem cheiro na voz do Aheryn (cheiro só na boca do Kronk). Ficaram de propósito, como motivo: “do meu povo”, “do outro lado (da existência)” e a anáfora “Na noite do Apagar” nas quatro páginas da mesa. Ficaram mais comparações com “como se” do que eu usaria; quase todas são suas e mantive.
@@ -119,6 +119,37 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 - **As pistas do campo** estavam no presente e em frases secas de perícia, que é o jeito da Laura ler um quarto. Agora estão no passado e com o saber de quem fez os Tacets (“Nós, que os fizemos, nunca quisemos saber.”).
 - **Contar é da Laura.** Tirei “Dois mil. Dos fortes.”, o inventário “Seis velhos. Vinte e poucas crias.” e metade dos “vinte e um anos” (de 16 para 8).
 - **Frases de uma palavra só** (“Redom.”, “Centenas.”, “De armadura.”, “Golpes limpos.”, “Envenenada.”) viraram parte da frase anterior. Ficaram as dele, que são irônicas ou de ritmo (“Carne.”, “Fiquei.”, “Desci.”).
+
+---
+
+### 0.9 O que mudou na v3.4 (3/dez)
+**Texto**
+- **Intertítulo:** as duas frases agora aparecem uma embaixo da outra, a segunda depois da primeira. Antes estavam lado a lado.
+- **a00, sétimo ano:** “a primeira noite assim desde a minha partida da Pira. Nada aconteceu.”
+- **a01:** “os pensamentos acenderam a minha luz”. A frase antiga, “trouxeram a minha”, ficava sem o substantivo.
+- **a02, o trato com a Kaimana:** entrou um parágrafo que explica a troca. Ela mergulha nos naufrágios e traz o que o mar engoliu; ele paga com gelo, a única coisa que uma Meré não acha na água morna da costa, e elas o guardam até derreter. Nas três opções da primeira rodada o Aheryn agora faz o gelo no texto. A fala dela virou “Poucas moedas. Não tem mais guerra em cima da água. Nada desce.” A opção “Então vou apagar” virou “Vou tomar mais cuidado. Obrigado.”, e ela responde “Cuidado é bom. Mas é bonito.”
+- **d04, Ikk:** “Eu trazer água. Ikk beber.” só aparece se o odre levou água.
+- **e01, motivo:** nova opção, “Afeição por Hessa, pelos Grakh, pelo Kronk.” Só aparece se a relação com Hessa no Cap. V terminou em confiança ou respeito.
+- **e06, a mão:** em todas as rotas a mão do Kronk aperta a do Aheryn, para bater com o vídeo. Conferi o Cap. V: no nascimento, a mão do Kronk só se fecha no dedo dele se o jogador escolheu tocar nela. Quem não tocou lê que, desta vez, foi a mão que o achou.
+- **f02, o fogo:** o Aheryn não viu fogo. A opção virou “Contar só do fio que puxou.”: “Fogo eu não vi. Vi um fio, descendo de alguém muito grande até o seu peito. Puxei você por ele.” O Kronk procura o fio no próprio peito e responde “KRONK NÃO VER FIO. KRONK SER O FOGO. FIO SER DO VELHO.” O fogo é o que o Kronk sentiu por dentro do Maior; o Aheryn só viu o fio.
+- **Codex:** entrou o verbete **Verthane**, com os dados da Bíblia (o povo do juramento, Karn-Vehl, o pacto com Redom).
+
+**Mídia**
+- **d02, eclipse:** a página começa com `batalha-longe`. No Continuar antes de “Lá embaixo, no escuro…”, o fundo troca para `eclipse-longe`, sem as três camadas de escuro que a escondiam (ela já carregava antes, mas aparecia quase preta).
+- **a02, moedas:** tocam quando ela cospe as quatro moedas e de novo na quinta moeda, seguidas do gelo nascendo.
+- **e05, a Aélith nota o Aheryn:** no Continuar antes de “A que tinha o rosto do meu povo…”, o fundo vira o vídeo `aelith-nota.mp4`, que toca uma vez e para no rosto dela em alarme.
+- **Jogo da Parte V:** saiu o louvor ao contrário. Entrou a música que você mandou, que abaixa sempre que entra uma voz ou um lampejo. Os lampejos da Madrinha e do Maior ficam na tela até o jogador tocar.
+
+**Parecer da IA** (pontos 1, 2, 3 e 5; o 4 ficou de fora, como você pediu)
+- **1 · O compasso:** saiu a escolha automática do lado errado aos 13 segundos. A pressão agora vem da própria regra: enquanto ele não escolhe, outros Tacets da fila vão olhando para trás, sempre com o brilho de aviso antes. Quem segura a concentração esse tempo todo acaba visto. A dificuldade não mudou.
+- **2 · Ler o campo:** depois de cada resposta certa, o jogador aponta qual dos indícios que leu sustenta a conclusão. Vale qualquer um que sustente: para o lado dos Tacets, valem o Tacet desmontado, o escudo, o Grakh, as pegadas, as tendas e o martelo; para a conjuradora, o lugar onde ela caiu. Há “Não sei dizer”. Quem não leu nenhum indício útil segue no palpite, sem castigo. Na resposta errada, volta à cabeça do Aheryn um indício lido que a contradiz. O resultado grava `provas` e `semProva`.
+- **3 · Perfil final:** um tom só aparece se tiver vantagem de mais de um ponto. Com empate ou diferença de um ponto entre os dois primeiros, aparece um perfil misto, com seis textos novos, um por par de tons. Com três tons empatados, aparece “Um de cada vez…”. Com menos de três marcas, aparece um perfil aberto, sem assumir frieza.
+- **5 · Títulos:** `index.html` (aba e prévia de compartilhamento), `README.md` e `chapter-config.js` agora dizem “Aheryn, o Outro Lado / the Other Side”.
+
+**Para você decidir**
+- A voz da fase 2 do jogo (`fio-2`) ainda diz que o hino veio “rasgado, ao contrário”. Agora a música é outra. Se quiser, reescrevo a fala e você regrava.
+- A imagem do verbete Verthane é provisória, uma pedra escura. O prompt está na Parte 2 (item 40).
+
 
 ---
 
@@ -151,8 +182,8 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* The first year. The Tacets stood a week at the edge, facing the boat. I never understood how they think, or whether they think: my people made them without imagination, with nothing but the duty to obey. I do not know whom they were obeying on that beach, or what they decided on their own, but in the second week they went back the way we had come. I let my thoughts loose for a moment, and one finger lit. Nothing happened.
 - O terceiro ano. Uma Meré subiu ao lado do barco para ver o que brilhava. As Merés, como os Verthane, estão entre os povos que eu menos conheci em mais de um século de vida. Tive vontade de estudá-la, de conversar com ela, e mesmo assim fiquei a noite toda imóvel. Ela também.
   - *EN:* The third year. A Meré came up beside the boat to see what was shining. The Merés, like the Verthane, are among the peoples I have known least in more than a century of life. I wanted to study her, to talk to her, and even so I stayed still all night. So did she.
-- O sétimo ano. Deixei a cabeça trabalhar do anoitecer ao amanhecer, e a luz ficou acesa a noite inteira, a primeira noite assim desde o meu povo. O mar não comentou.
-  - *EN:* The seventh year. I let my head work from dusk to dawn, and the light stayed on the whole night, the first night like that since my people. The sea made no comment.
+- O sétimo ano. Deixei a cabeça trabalhar do anoitecer ao amanhecer, e a luz ficou acesa a noite inteira, a primeira noite assim desde a minha partida da Pira. Nada aconteceu.
+  - *EN:* The seventh year. I let my head work from dusk to dawn, and the light stayed on the whole night, the first night like that since I left the Pyre. Nothing happened.
 - *(este ano a Luz cai antes de subir)* O décimo segundo ano. Uma tempestade me jogou de volta na costa. Passei três dias escuro, deitado no barco, até a maré me levar de volta para o meio do mar.
   - *EN:* The twelfth year. A storm threw me back onto the coast. I spent three days dark, lying in the boat, until the tide carried me back out to the open sea.
 - O décimo sexto ano. Passou o primeiro navio de Redom, longe, de vela vermelha. Eu não esperava ver um deles naquela parte do mundo, que era dos Queimados e do povo da Orla. Só de pensar nisso as mãos acenderam, mas o navio estava longe demais para notar uma luz pequena num barco pequeno.
@@ -174,7 +205,7 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 
 - Lúmae não dormem. Ficamos quietos de olhos abertos, descansando a cabeça, sem pensar em nada. Ainda digo ficamos. Gosto de pensar que talvez eu não seja o último.
   - *EN:* Lúmae do not sleep. We lie still with our eyes open, resting the mind, thinking of nothing. I still say we. I like to think I may not be the last.
-- Foi assim que o sol me acordou, se é que se pode dizer isso. A luz dele no meu rosto trouxe de volta os pensamentos, os pensamentos trouxeram a minha, e com ela me lembrei da linha de pesca amarrada no dedão do pé.
+- Foi assim que o sol me acordou, se é que se pode dizer isso. A luz dele no meu rosto trouxe de volta os pensamentos, os pensamentos acenderam a minha luz, e com ela me lembrei da linha de pesca amarrada no dedão do pé.
   - *EN:* That is how the sun woke me, if it can be called that. Its light on my face brought back my thoughts, my thoughts brought back my own light, and with it I remembered the fishing line tied to my big toe.
 - Os que vivem do mar dão nome aos barcos. O meu nunca teve. Talvez fosse hora de batizá-lo. Ou de sair do mar.
   - *EN:* Those who live off the sea name their boats. Mine never had one. Perhaps it was time to name it. Or to leave the sea.
@@ -209,30 +240,32 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* Kaimana had her arms crossed on the gunwale and the rest of her in the water, where she is more beautiful than anything on land and knows it. She had coins in her mouth.
 - Cuspiu-as na tábua. Quatro, com a espada de Redom de um lado e o rosto de alguém do outro. Na primavera anterior eram trinta.
   - *EN:* She spat them onto the plank. Four, with Redom’s sword on one side and someone’s face on the other. The spring before, there had been thirty.
+- Era o nosso trato havia dezoito anos. Ela mergulhava nos navios afundados e me trazia o que o mar tinha engolido. Eu pagava com a única coisa que uma Meré não encontra na água morna da costa: gelo. Elas o levam para o fundo, encostam no rosto, mostram umas às outras, e ficam com ele até derreter.
+  - *EN:* It had been our arrangement for eighteen years. She dived into the sunken ships and brought me what the sea had swallowed. I paid her with the one thing a Meré cannot find in the warm water of the coast: ice. They carry it down to the bottom, hold it to their faces, show it to one another, and keep it until it melts.
 - Desde que os barcos da Orla e os navios de Redom pararam de se caçar, nenhum dos dois afunda mais. Bom para Redom, que manda nestas águas. Ruim para mim, que pago a água dos Queimados com o que o mar engole.
   - *EN:* Since the Shore’s boats and Redom’s ships stopped hunting each other, neither of them sinks anymore. Good for Redom, which rules these waters. Bad for me, who pays the Burned for water with whatever the sea swallows.
 
 **Diálogo · rodada kaimana1**
-- — Pouco. Não tem mais briga em cima da água. Nada desce.
-  - *EN:* — Little. No more fighting on top of the water. Nothing comes down.
+- — Poucas moedas. Não tem mais guerra em cima da água. Nada desce.
+  - *EN:* — Few coins. No more war on top of the water. Nothing comes down.
 - **[gelo]** Fazer o gelo assim mesmo. *(EN: Make the ice anyway.)* · _tom ternura · aviso: “Kaimana vai lembrar disso.” · flag gelo_kaimana_
 -   → Pedi ao frio do fundo, que ainda me atende. O gelo nasceu na minha palma, do tamanho de um punho, e ela o pegou com as duas mãos e o encostou no rosto. Quatro moedas não pagam aquilo, e nenhum de nós dois disse nada a respeito.
   - *EN:* I asked the cold of the deep, which still answers me. The ice was born in my palm, the size of a fist, and she took it in both hands and held it to her face. Four coins do not pay for that, and neither of us said anything about it.
 - **[preco]** “Quatro moedas compram quatro dias de água. O gelo custa cinco.” *(EN: “Four coins buy four days of water. The ice costs five.”)* · _tom ironia_
--   → — Cinco? — Ela riu, e não sei se achou graça. Cuspiu mais uma moeda, que parecia vir do fundo da garganta, e levou o gelo.
-  - *EN:* — Five? — She laughed, and I am not sure she found it funny. She spat out one more coin, which seemed to come from the bottom of her throat, and took the ice.
+-   → — Cinco? — Ela riu, e não sei se achou graça. Cuspiu mais uma moeda, que parecia vir do fundo da garganta. Pedi o frio ao fundo do mar, e o gelo nasceu na minha palma, do tamanho de um punho. Ela o pegou antes que eu oferecesse.
+  - *EN:* — Five? — She laughed, and I am not sure she found it funny. She spat out one more coin, which seemed to come from the bottom of her throat. I asked the deep for its cold, and the ice was born in my palm, the size of a fist. She took it before I could offer it.
 - **[navios]** “Para onde vão os navios de Redom, agora que ninguém os afunda?” *(EN: “Where do Redom’s ships go, now that no one sinks them?”)* · _tom curiosidade · flag madrinha_rumor_
 -   → — Para o sul. Cheios de homens. Deixam os homens na areia e voltam vazios, para buscar mais. — Ela inclinou a cabeça. — E a Madrinha subiu.
   - *EN:* — South. Full of men. They leave the men on the sand and come back empty, to fetch more. — She tilted her head. — And the Godmother went up.
--   → Pedi que repetisse a história da Madrinha, e ela não repetiu. Entre as Merés e os Nymae, a Madrinha é uma espécie de lenda. Perguntei se era alguém de verdade ou um jeito de dizer, e ela riu. Fiz o gelo enquanto ela ria.
-  - *EN:* I asked her to tell the Godmother’s story again, and she did not. Among the Merés and the Nymae, the Godmother is a kind of legend. I asked whether she was someone real or a way of speaking, and she laughed. I made the ice while she laughed.
+-   → Pedi que repetisse a história da Madrinha, e ela não repetiu. Entre as Merés e os Nymae, a Madrinha é uma espécie de lenda. Perguntei se era alguém de verdade ou um jeito de dizer, e ela riu. Enquanto ela ria, pedi o frio ao fundo e fiz o gelo na palma, e ela o tomou da minha mão.
+  - *EN:* I asked her to tell the Godmother’s story again, and she did not. Among the Merés and the Nymae, the Godmother is a kind of legend. I asked whether she was someone real or a way of speaking, and she laughed. While she laughed, I asked the deep for its cold and made the ice in my palm, and she took it from my hand.
 
 **Diálogo · rodada kaimana2**
 - — Tua luz, quando você brilha muito. De noite, lá longe, já falaram dela. Chamam de barco fantasma. Têm medo. Por enquanto.
   - *EN:* — Your light, when you shine a lot. At night, far off, people have talked about it. They call it the ghost boat. They are afraid. For now.
-- **[apagar]** “Então vou apagar.” *(EN: “Then I will put it out.”)* · _tom frieza · Luz -8_
--   → — Não apaga. É bonito. — E afundou com o gelo antes que eu respondesse.
-  - *EN:* — Do not. It is pretty. — And she sank with the ice before I could answer.
+- **[cuidado]** “Vou tomar mais cuidado. Obrigado.” *(EN: “I will be more careful. Thank you.”)* · _tom frieza · Luz -8_
+-   → — Cuidado é bom. Mas é bonito. — E afundou com o gelo antes que eu respondesse.
+  - *EN:* — Careful is good. But it is pretty. — And she sank with the ice before I could answer.
 - **[deixa]** “Que chamem. Talvez eu seja isso, um fantasma.” *(EN: “Let them. Maybe that is what I am, a ghost.”)* · _tom ironia · Luz +2_
 -   → Ela riu e afundou com o gelo, e a água fechou em cima da risada.
   - *EN:* She laughed and sank with the ice, and the water closed over the laugh.
@@ -531,7 +564,7 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* The Grakh came up the dune behind the Tacets, pouring through the holes they made. At the front went the biggest of them, and even from there you could see the others making way for him. Out in the middle of Redom’s line, one point stopped fighting the others and went toward him.
 
 #### d02
-*imagem `eclipse-longe` · som de fundo `eclipse` · efeito de tela `eclipse` · dá para beber · 🔊 `eclipse-cai` 🔊 `sol-volta`*
+*imagem `batalha-longe` · som de fundo `eclipse` · efeito de tela `eclipse` · dá para beber · 🔊 `eclipse-cai` 🔊 `sol-volta`*
 
 - No meio da tarde, a luz ficou rala.
   - *EN:* In the middle of the afternoon, the light grew thin.
@@ -578,7 +611,7 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* She looked at my empty hands and did not lower the bow.
 -   → — Mão vazia matar também.
   - *EN:* — Empty hand kill too.
-- **[lingua]** “Eu trazer água. Ikk beber.” *(EN: “I bring water. Ikk drink.”)* · _tom ternura_
+- **[lingua]** “Eu trazer água. Ikk beber.” *(EN: “I bring water. Ikk drink.”)* · _tom ternura · só aparece se: (st) => st.escolhas.odre !== 'vinho'_
 -   → Ela piscou. Um velho de pele clara falando do jeito dela devia ser a última coisa que esperava ver depois daquele dia. Baixou a flecha um palmo.
   - *EN:* She blinked. A pale old man talking the way she did must have been the last thing she expected to see after that day. She lowered the arrow a hand’s breadth.
 - **[luz]** Puxar o pano do pulso e lembrar dos dias entre os Grakh. *(EN: Pull the cloth back from my wrist and remember my days among the Grakh.)* · _tom curiosidade · Luz +6 · aviso: “Ikk viu a luz.” · flag ikk_luz_
@@ -679,6 +712,9 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 - **[pergunta]** A pergunta: por que os Tacets lutaram ao lado dos Grakh. *(EN: The question: why the Tacets fought beside the Grakh.)* · _tom curiosidade_
 -   → Eu queria saber por quê. A única coisa no mundo capaz de me dizer por que os Tacets lutaram ao lado dos Grakh estava do outro lado da existência. Fui o melhor do meu povo exatamente nesse tipo de curiosidade, e foi ela que nos matou.
   - *EN:* I wanted to know why. The only thing in the world that could tell me why the Tacets had fought beside the Grakh was on the other side of existence. I was the best of my people at exactly that kind of curiosity, and it was what killed us.
+- **[afeto]** Afeição por Hessa, pelos Grakh, pelo Kronk. *(EN: Affection for Hessa, for the Grakh, for Kronk.)* · _tom ternura · só aparece se: (st) => ['confianca', 'respeito'].includes(hessaFaixa(st))_
+-   → Eu tinha vivido entre eles. Tinha visto Hessa erguer aquele corpo nas duas mãos quando ele cabia nelas, e tinha saído do deserto para que os Tacets não chegassem até a Pira. Hessa tinha cumprido a parte dela. Ele estava grande. Eu não ia deixá-lo morrer no meio de um vale por falta de uma tentativa minha.
+  - *EN:* I had lived among them. I had seen Hessa lift that body in her two hands when it fitted in them, and I had left the desert so the Tacets would not reach the Pyre. Hessa had kept her part. He had grown big. I was not going to let him die in the middle of a valley for want of an attempt of mine.
 - **[chega]** Um século de fuga. Chega. *(EN: A century of running. Enough.)* · _tom frieza_
 -   → Eu estava cansado. De apagar, de remar, de fugir, de assistir do alto de uma duna. Se usar a magia proibida, a mais forte de todas, acendesse em mim tudo o que os Tacets procuram, que viessem. E se eu não voltasse do outro lado da existência, não me importava.
   - *EN:* I was tired. Of going dark, of rowing, of running, of watching from the top of a dune. If using the forbidden magic, the strongest of all, lit in me everything the Tacets look for, let them come. And if I did not come back from the other side of existence, I did not care.
@@ -779,12 +815,12 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 - O pequeno, que tinha se deitado em cima da barriga dele, subiu e desceu junto, e gritou alguma coisa que não era o nome.
   - *EN:* The little one, who had lain down on his belly, rose and fell with it, and shouted something that was not the name.
 - *(varia conforme o estado; uma das versões abaixo)*
-- ↳ A mão enorme do Kronk soltou o cabo da maça, achou o meu dedo e fechou em volta dele. Quando aquela mão ainda cabia na minha palma, ela tinha feito a mesma coisa, e daquela vez eu consegui tirar o dedo.
-  - *EN:* Kronk’s huge hand let go of the haft of the mace, found my finger and closed around it. When that hand still fitted in my palm, it had done the same thing, and that time I managed to take my finger back.
-- ↳ A mão enorme do Kronk soltou o cabo da maça e ficou aberta. Quando aquela mão ainda cabia na minha palma, eu não a toquei. Desta vez pus o dedo nela, e ela fechou.
-  - *EN:* Kronk’s huge hand let go of the haft of the mace and lay open. When that hand still fitted in my palm, I had not touched it. This time I put my finger in it, and it closed.
-- ↳ A mão enorme do Kronk soltou o cabo da maça e ficou aberta na areia, ao lado da minha.
-  - *EN:* Kronk’s huge hand let go of the haft of the mace and lay open in the sand, beside mine.
+- ↳ A mão enorme do Kronk soltou o cabo da maça e apertou a minha. No dia em que ele nasceu, aquela mão cabia na minha palma e fechou em volta do meu dedo, e daquela vez eu consegui tirar o dedo. Desta vez não tirei.
+  - *EN:* Kronk’s huge hand let go of the haft of the mace and gripped mine. On the day he was born, that hand fitted in my palm and closed around my finger, and that time I managed to pull the finger free. This time I did not.
+- ↳ A mão enorme do Kronk soltou o cabo da maça e apertou a minha. No dia em que ele nasceu, eu não toquei aquela mão. Desta vez foi ela que me achou.
+  - *EN:* Kronk’s huge hand let go of the haft of the mace and gripped mine. On the day he was born, I did not touch that hand. This time it was the hand that found me.
+- ↳ A mão enorme do Kronk soltou o cabo da maça e apertou a minha, como tinha apertado o meu dedo no dia em que nasceu.
+  - *EN:* Kronk’s huge hand let go of the haft of the mace and gripped mine, the way it had gripped my finger on the day he was born.
 - Depois disso, não me lembro de mais nada até o amanhecer.
   - *EN:* After that, I remember nothing until dawn.
 
@@ -915,11 +951,13 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* — BIGGEST SIT AT THE TABLE. — He thought about it. — BIGGEST SIT. GRAKH FIGHT.
 -   → E não disse mais nada sobre aquilo.
   - *EN:* And he said nothing more about it.
-- **[parte]** Contar só do fogo. *(EN: Tell him only about the fire.)* · _tom ternura · flag contou_parte_
--   → — Vi o fogo. Era grande.
-  - *EN:* — I saw the fire. It was big.
--   → — GRANDE. — Ele concordou, satisfeito por alguém mais ter visto. — KRONK SER O FOGO.
-  - *EN:* — BIG. — He agreed, pleased that someone else had seen it. — KRONK BE THE FIRE.
+- **[parte]** Contar só do fio que puxou. *(EN: Tell him only about the thread you pulled.)* · _tom ternura · flag contou_parte_
+-   → — Fogo eu não vi. Vi um fio, descendo de alguém muito grande até o seu peito. Puxei você por ele.
+  - *EN:* — I did not see any fire. I saw a thread, coming down from someone very big to your chest. I pulled you back along it.
+-   → Ele olhou para o próprio peito, procurando.
+  - *EN:* He looked down at his own chest, searching.
+-   → — KRONK NÃO VER FIO. — Deu de ombros. — KRONK SER O FOGO. FIO SER DO VELHO.
+  - *EN:* — KRONK NOT SEE THREAD. — He shrugged. — KRONK BE THE FIRE. THREAD BE OLD ONE’S.
 - **[nada]** Não contar nada. *(EN: Tell him nothing.)* · _tom frieza · aviso: “Kronk vai lembrar disso.” · flag nao_contou_
 -   → — Não vi nada. Eu estava ocupado puxando você.
   - *EN:* — I saw nothing. I was busy pulling you.
@@ -1098,7 +1136,7 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 - **O monte de flechas** (x 78, y 47) · pista: —
 -   Eram centenas de flechas fincadas num monte que já não tinha forma. Por baixo delas, o mesmo resto de luz da lama da conjuradora ia desfazendo o que sobrava, e em mais de um século eu nunca tinha visto carne se desfazer assim.
   - *EN:* There were hundreds of arrows stuck in a mound that no longer had a shape. Beneath them, the same last of light as in the conjurer’s mud was undoing whatever remained, and in more than a century I had never seen flesh come apart like that.
-- **Um martelo de guerra** (x 9, y 31) · pista: —
+- **Um martelo de guerra** (x 9, y 31) · pista: frente
 -   Um martelo de Redom, com pó de pedra nas juntas da cabeça. Alguém em Redom tinha aprendido depressa onde um Tacet quebra. Nós, que os fizemos, nunca quisemos saber.
   - *EN:* A Redom hammer, with stone dust in the joints of its head. Someone in Redom had learned quickly where a Tacet breaks. We, who made them, never wanted to know.
 - **Pergunta:** Os Tacets… *(certa: grakh)*
@@ -1192,6 +1230,14 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 - Mergulham nos naufrágios, guardam o que brilha e negociam pouco com quem vive em terra. Como os Nymae da Orla, falam da Madrinha, uma figura do poder e das artimanhas do mar, baixando a voz quando falam.
   - *EN:* They dive to wrecks, keep what shines and trade little with those on land. Like the Nymae of the Shore, they speak of the Godmother, a figure of the sea’s power and its tricks, lowering their voices when they do.
 
+**Verthane** · *O povo do juramento* (imagem `codex-verthane.jpg`)
+- O povo mais antigo do mundo de baixo. Baixos e densos, sem pelos, de pele cinza-mineral que endurece com os anos até parecer ardósia, e olhos sem branco, como pedra molhada. Vivem séculos e enrijecem devagar; um Verthane muito velho mal se move, e a palavra dele vale mais que um exército.
+  - *EN:* The oldest people of the world below. Short and dense, hairless, with mineral-grey skin that hardens with the years until it looks like slate, and eyes with no white, like wet stone. They live for centuries and stiffen slowly; a very old Verthane can barely move, and his word is worth more than an army.
+- Não constroem: escavam. A capital, Karn-Vehl, é cavada em torno de um poço sem fundo aparente, e as paredes trazem os juramentos de todos os clãs, em camadas sobre camadas. Dizem que cada juramento cumprido deixa uma linha nova na pele; o juramento quebrado apodrece a pedra por dentro, e isso é a morte.
+  - *EN:* They do not build: they dig. Their capital, Karn-Vehl, is carved around a well with no visible bottom, and its walls are covered in the oaths of every clan, layer upon layer. Every kept oath is said to leave a new line on the skin; a broken one rots the stone from within, and that is death.
+- Vendem a Redom o metal e a gema mais finos do mundo em troca dos grãos da superfície, num pacto tão antigo quanto desconfiado. Poucos, fora das profundezas, já viram um deles.
+  - *EN:* They sell Redom the finest metal and gems in the world in exchange for surface grain, under a pact as old as it is mistrustful. Few outside the deep have ever seen one.
+
 **Tacets** · *Servos de bronze e pedra* (imagem `codex-tacets.jpg`)
 - Figuras de bronze com juntas de pedra, feitas pelos Lúmae para varrer, carregar e cuidar das suas cidades. O rosto é liso; os olhos acendem fracos. Andam no compasso de três: três passos e um repouso. Quando atacam, o repouso vira passo, e o compasso quebra para quatro.
   - *EN:* Figures of bronze with joints of stone, made by the Lúmae to sweep, carry and keep their cities. Their faces are smooth; their eyes light faintly. They walk in a count of three, three steps and a rest. When they attack, the rest becomes a step, and the count breaks into four.
@@ -1235,8 +1281,8 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* Kronk knows your name. Hessa said it once, when he was small.
 - Kronk sabe da mesa, e de quem estava sentado nela.
   - *EN:* Kronk knows about the table, and who sat at it.
-- Kronk sabe que você também viu o fogo.
-  - *EN:* Kronk knows you saw the fire too.
+- Kronk sabe que você o puxou por um fio que só você viu.
+  - *EN:* Kronk knows you pulled him back by a thread only you could see.
 - Kronk não sabe o que você viu. Não disse que acredita.
   - *EN:* Kronk does not know what you saw. He did not say he believes you.
 - Kronk ainda não perguntou o que você viu.
@@ -1267,6 +1313,24 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* Contained: he did what was needed, for as long as it was needed. In the end, he was the one who went down.
 - Ainda perguntando: atravessou a existência para saber por quê, e voltou sabendo.
   - *EN:* Still asking: he crossed existence to find out why, and came back knowing.
+- Irônico com quem podia aguentar, gentil com quem não podia. Riu com a Meré e se calou diante do pequeno.
+  - *EN:* Wry with those who could take it, gentle with those who could not. He laughed with the Meré and fell quiet before the little one.
+- Seco por fora e por dentro: uma piada quando servia, o silêncio quando servia mais. Ninguém soube o que ele sentia.
+  - *EN:* Dry inside and out: a joke when it served, silence when it served better. No one knew what he felt.
+- Rindo e perguntando ao mesmo tempo: tratou a existência como um enigma de taverna, e o enigma respondeu.
+  - *EN:* Laughing and asking at once: he treated existence like a tavern riddle, and the riddle answered.
+- Calado e perto: não disse a ninguém o que sentia, e mesmo assim não deixou ninguém para trás.
+  - *EN:* Quiet and close: he told no one what he felt, and even so he left no one behind.
+- Quis entender e quis cuidar, e no vale as duas coisas foram uma só.
+  - *EN:* He wanted to understand and he wanted to care, and in the valley the two became one.
+- Frio para ver com clareza: olhou para os mortos, para os Tacets e para a mesa com o mesmo olho, e só depois sentiu.
+  - *EN:* Cold so he could see clearly: he looked at the dead, at the Tacets and at the table with the same eye, and only afterwards did he feel.
+- Um de cada vez: foi o que cada encontro pedia, irônico com uns, terno com outros, frio ou curioso quando era preciso.
+  - *EN:* One at a time: he was what each encounter asked for, wry with some, tender with others, cold or curious when it was needed.
+- Difícil de ler: deixou pouco à mostra, e o pouco que deixou não apontava para um lado só.
+  - *EN:* Hard to read: he showed little, and the little he showed did not point one way.
+- Afeição por Hessa, pelos Grakh, pelo Kronk
+  - *EN:* Affection for Hessa, the Grakh and Kronk
 - O pequeno que chamava o nome
   - *EN:* The little one calling the name
 - A pergunta
@@ -1285,8 +1349,8 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* Only water
 - Tentou explicar tudo
   - *EN:* Tried to explain everything
-- Contou só do fogo
-  - *EN:* Told him only about the fire
+- Contou só do fio
+  - *EN:* Told him only about the thread
 - Não contou nada
   - *EN:* Told him nothing
 - Mostrou as mãos vazias
@@ -1319,6 +1383,9 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* What he told Kronk about the table
 - No caminho do norte
   - *EN:* On the road north
+
+---
+
 ## PARTE 2 · MÍDIAS PARA CRIAR
 
 *Tudo em inglês, como você pediu. Cada item diz em que página entra, o que acontece ali e com que ferramenta gerar. Regras que segui em todos os prompts: fotorrealista e cinematográfico; a cena primeiro (lugar, hora, luz), depois cada personagem pelo nome com a descrição entre parênteses; **um personagem por imagem** (quando aparece outro, é só uma forma, de costas ou cortada); no máximo três referências por vídeo; vocabulário suavizado para o filtro do Flow (nada de “blood”, “dead”, “corpse”: uso “fallen”, “lying still”, “dark stains”). Enquanto um arquivo não existe, o jogo mostra fundo escuro (imagem), segue mudo (som e voz) ou usa a reserva sintetizada (ambientes, o hino ao contrário, a batida do compasso).*
@@ -1536,6 +1603,7 @@ Crie (ou reaproveite) estas referências antes das imagens. Cada uma numa imagem
 - `codex-aug`: *Photorealistic, a giant grey Aug with lichen on his skin sitting half-buried in snow at the edge of a glacier, seen from far away, a tiny human figure for scale.*
 - *(v3.2: o verbete Frígia saiu, porque o texto não fala mais de Frígia.)* `codex-frigia`: *Photorealistic, frozen tundra under a white sky, wind-blasted snow, a line of fur-clad human hunters far away, harsh and lethal.*
 - `codex-picos-de-cinza`: **reaproveitar** a do Cap. VIII.
+- `codex-verthane` (v3.4, novo): *Photorealistic cinematic portrait, deep underground hall carved into living black rock, lit only by veins of pale crystal and glowing fungus; a single Verthane stands in the middle distance: short, broad, hairless, slate-grey mineral skin layered like sedimentary rock with fine engraved lines, eyes with no white like wet black stone, plain dark leather clothing; behind him a wall covered floor to ceiling in carved oaths. Calm, ancient, heavy. 50 mm, low warm-cold contrast.* (Um personagem só, nada de multidão.)
 
 ---
 
@@ -1552,7 +1620,9 @@ Crie (ou reaproveite) estas referências antes das imagens. Cada uma numa imagem
 **V3 · `kronk-respira.mp4`** · *e06, fundo uma vez e depois em loop. Frames: imagem 30. Personagem: @Kronk.*
 > Close-up at night: Kronk (use @Kronk) lies on his side, eyes closed; the last golden glow on his grey skin fades and sinks inward; his chest rises in one deep breath, falls, rises again; his huge fingers slowly close around an old pale finger in the foreground. Shallow focus, very slow, tender. 6 seconds.
 
-*Se quiser um quarto: `eclipse-longe.mp4` (d02), o escuro descendo sobre o vale visto de longe. Eu deixei sem, para não pesar.*
+**V4 · `aelith-nota.mp4`** · *e05 (v3.4, já entregue e no pacote). Entra no Continuar antes de “A que tinha o rosto do meu povo virou o rosto para mim”. Toca uma vez e para no último quadro, o rosto dela em alarme.*
+
+*Se quiser mais um: `eclipse-longe.mp4` (d02), o escuro descendo sobre o vale visto de longe. Eu deixei sem, para não pesar.*
 
 ---
 
@@ -1589,8 +1659,7 @@ Crie (ou reaproveite) estas referências antes das imagens. Cada uma numa imagem
 
 *Já no pacote (do Cap. V): `luz`, `pagina`, `gole-cacto`, `coracao-lento`, `coracao-rapido`, `farol`, `tacets-areia`, `eclipse-cai`, `sol-volta`, `guerra-comeca`, `choro-cria` (reserva) e `tacet_passos`.*
 
-**D3 · Música do jogo “Por trás da existência” · `fio-hino.mp3`** · *O jogo já toca o louvor do Cap. I ao contrário, em tempo real, enquanto este arquivo não existir. Se quiser a faixa própria:* pegue `assets/audio/hino/louvor.mp3`, inverta (Audacity → Efeitos → Inverter), baixe o tom em 2 semitons, corte em três ou quatro pedaços e cole-os em ordem trocada, com 1 segundo de silêncio entre eles; por cima, misture o `choro-gup` baixinho e o `coracao-lento` em loop. Duração de 2:30 a 3:00. Sem Udio.
-
+**D3 · Música do jogo “Por trás da existência” · `fio-musica.mp3`** · *(v3.4, já no pacote.)* A faixa que você mandou, normalizada. Toca em loop durante o jogo e abaixa sempre que entra uma voz ou um lampejo. O louvor ao contrário saiu.
 ---
 
 ### E · Dublagem (só o Aheryn, em inglês)

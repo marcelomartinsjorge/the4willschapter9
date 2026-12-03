@@ -1,4 +1,4 @@
-# As Quatro Vontades · Capítulo IX · Aheryn, o Fio · livro interativo
+# As Quatro Vontades · Capítulo IX · Aheryn, o Outro Lado · livro interativo
 
 - `index.html` · o livro
 - `capitulo9.js` · o roteiro: páginas, escolhas, diálogos, textos em par T('português', 'english'); o inglês é o original
