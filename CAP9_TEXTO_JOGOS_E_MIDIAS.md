@@ -1,6 +1,6 @@
-# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v3.4)
+# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v3.5)
 
-*3/dez/2026 · v3.4: os seus ajustes de 3/dez e os pontos 1, 2, 3 e 5 do parecer da IA (ver §0.9). v3.3: as três dublagens refeitas (`b03-esperar`, `e02-pano`, `e03-borda`). v3.2: todas as mídias entregues integradas ao pacote. v3.1: conferida a voz do Aheryn contra a da Laura no Cap. VIII (ver §0.8). v3: refeita com a sua revisão do capítulo inteiro (ver §0.3). Antes: v2 (ajustes dos Caps. I, III e VI) e v1 (a partir do `CAP9_AHERYN_BRIEFING_E_ESTRUTURA_v3.md`, com o Cap. VIII e o Cap. V). Nada aqui é aprovado: é a versão para você validar o texto antes de gerar as mídias.*
+*3/dez/2026 · v3.5: os seus textos de a02, e01, f02, do codex Verthane e do campo, a nova `fio-2` e a imagem do Verthane (ver §0.10). v3.4: os seus ajustes de 3/dez e os pontos 1, 2, 3 e 5 do parecer da IA (ver §0.9). v3.3: as três dublagens refeitas (`b03-esperar`, `e02-pano`, `e03-borda`). v3.2: todas as mídias entregues integradas ao pacote. v3.1: conferida a voz do Aheryn contra a da Laura no Cap. VIII (ver §0.8). v3: refeita com a sua revisão do capítulo inteiro (ver §0.3). Antes: v2 (ajustes dos Caps. I, III e VI) e v1 (a partir do `CAP9_AHERYN_BRIEFING_E_ESTRUTURA_v3.md`, com o Cap. VIII e o Cap. V). Nada aqui é aprovado: é a versão para você validar o texto antes de gerar as mídias.*
 
 **Como ler:** a Parte 0 resume as decisões e os jogos; a **Parte 1** é o capítulo inteiro, página por página, na ordem do jogo, com o inglês embaixo de cada linha (o inglês é o original e é o que vai para a dublagem); a **Parte 2**, no fim, tem todos os prompts de imagem, vídeo, som e dublagem, cada um com a página em que entra.
 
@@ -150,6 +150,16 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 - A voz da fase 2 do jogo (`fio-2`) ainda diz que o hino veio “rasgado, ao contrário”. Agora a música é outra. Se quiser, reescrevo a fala e você regrava.
 - A imagem do verbete Verthane é provisória, uma pedra escura. O prompt está na Parte 2 (item 40).
 
+### 0.10 O que mudou na v3.5 (3/dez, tarde)
+- **a02, o gelo entra em todas as opções.** As três respostas da primeira rodada da Kaimana (gelo, preço, navios) agora trazem o seu texto do gelo: “Concentrei-me e pedi ao frio que congelasse o ar e tomasse forma em minhas mãos…”, até “…muito prazeroso para ela e para os seus pares.” Tirei o “Quatro moedas não pagam aquilo”, que dava a ideia de prejuízo. Mudanças mínimas minhas: “Concentrei-me” (ênclise, como o Aheryn fala), “Às vezes”, e um ponto entre “no rosto” e “Ela amava essa sensação”.
+- **a02, resposta da Madrinha** na opção dos navios: o seu parágrafo, com “como quem ri de uma criança que faz uma pergunta estúpida” (estava “com quem ri”).
+- **a02, segunda rodada:** a fala da Kaimana é a sua: “Tome cuidado, sim. Eu e as irmãs não queremos perder o nosso fazedor de gelos.” Ela pisca e afunda com o gelo no rosto.
+- **e01, afeição:** termina em “por falta de tentativa. Por falta de coragem. Chega.”
+- **f02:** “Fogo eu não vi. Vi um fio descendo de alguém muito grande, que parecia ser da sua espécie. O fio levava até você. Puxei você por ele.” E o Kronk: “KRONK NÃO VER FIO. QUE FIO? … KRONK SER O FOGO.” Saiu o parágrafo em que ele olhava o próprio peito.
+- **Codex Verthane:** o seu texto (“qualquer palavra deles vale mais que um juramento”; “num pacto tão antigo quanto os Lúmae”). Saiu a frase “Poucos, fora das profundezas, já viram um deles.” A imagem agora é a que você gerou.
+- **Ler o campo:** o escudo tem “a marca do punho de um Tacet no metal”; o martelo é “de aço bem forjado” e tem “pó de bronze na face” (a pista dele continua provando que os Tacets lutaram do lado dos Grakh). Mudei também o texto completo de cada um, para o que o jogador lê ao tocar ficar igual ao que volta à cabeça dele.
+- **`fio-2`:** nova fala, “Uma música veio do outro lado, na minha memória. A música que nossos bardos fizeram para mim. Cada verso dela era um sinal que eu tinha que continuar.” O áudio novo está no pacote, normalizado. O inglês que está no jogo e aqui é minha tradução; se a sua gravação diz outra coisa, me avise e eu acerto.
+
 
 ---
 
@@ -249,23 +259,23 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 - — Poucas moedas. Não tem mais guerra em cima da água. Nada desce.
   - *EN:* — Few coins. No more war on top of the water. Nothing comes down.
 - **[gelo]** Fazer o gelo assim mesmo. *(EN: Make the ice anyway.)* · _tom ternura · aviso: “Kaimana vai lembrar disso.” · flag gelo_kaimana_
--   → Pedi ao frio do fundo, que ainda me atende. O gelo nasceu na minha palma, do tamanho de um punho, e ela o pegou com as duas mãos e o encostou no rosto. Quatro moedas não pagam aquilo, e nenhum de nós dois disse nada a respeito.
-  - *EN:* I asked the cold of the deep, which still answers me. The ice was born in my palm, the size of a fist, and she took it in both hands and held it to her face. Four coins do not pay for that, and neither of us said anything about it.
+-   → Concentrei-me e pedi ao frio que congelasse o ar e tomasse forma em minhas mãos. O gelo nasceu na minha palma, do tamanho de um punho, e ela o pegou com as duas mãos e o encostou no rosto. Ela amava essa sensação. Às vezes eu me sentia explorando a Meré, mas imaginava que aquilo devia ser muito prazeroso para ela e para os seus pares.
+  - *EN:* I concentrated and asked the cold to freeze the air and take shape in my hands. The ice was born in my palm, the size of a fist, and she took it in both hands and held it to her face. She loved that feeling. Sometimes I felt I was exploiting the Meré, but I imagined it must be very pleasurable to her and to her kind.
 - **[preco]** “Quatro moedas compram quatro dias de água. O gelo custa cinco.” *(EN: “Four coins buy four days of water. The ice costs five.”)* · _tom ironia_
--   → — Cinco? — Ela riu, e não sei se achou graça. Cuspiu mais uma moeda, que parecia vir do fundo da garganta. Pedi o frio ao fundo do mar, e o gelo nasceu na minha palma, do tamanho de um punho. Ela o pegou antes que eu oferecesse.
-  - *EN:* — Five? — She laughed, and I am not sure she found it funny. She spat out one more coin, which seemed to come from the bottom of her throat. I asked the deep for its cold, and the ice was born in my palm, the size of a fist. She took it before I could offer it.
+-   → — Cinco? — Ela riu, e não sei se achou graça. Cuspiu mais uma moeda, que parecia vir do fundo da garganta. Concentrei-me e pedi ao frio que congelasse o ar e tomasse forma em minhas mãos. O gelo nasceu na minha palma, do tamanho de um punho, e ela o pegou com as duas mãos e o encostou no rosto. Ela amava essa sensação. Às vezes eu me sentia explorando a Meré, mas imaginava que aquilo devia ser muito prazeroso para ela e para os seus pares.
+  - *EN:* — Five? — She laughed, and I am not sure she found it funny. She spat out one more coin, which seemed to come from the bottom of her throat. I concentrated and asked the cold to freeze the air and take shape in my hands. The ice was born in my palm, the size of a fist, and she took it in both hands and held it to her face. She loved that feeling. Sometimes I felt I was exploiting the Meré, but I imagined it must be very pleasurable to her and to her kind.
 - **[navios]** “Para onde vão os navios de Redom, agora que ninguém os afunda?” *(EN: “Where do Redom’s ships go, now that no one sinks them?”)* · _tom curiosidade · flag madrinha_rumor_
 -   → — Para o sul. Cheios de homens. Deixam os homens na areia e voltam vazios, para buscar mais. — Ela inclinou a cabeça. — E a Madrinha subiu.
   - *EN:* — South. Full of men. They leave the men on the sand and come back empty, to fetch more. — She tilted her head. — And the Godmother went up.
--   → Pedi que repetisse a história da Madrinha, e ela não repetiu. Entre as Merés e os Nymae, a Madrinha é uma espécie de lenda. Perguntei se era alguém de verdade ou um jeito de dizer, e ela riu. Enquanto ela ria, pedi o frio ao fundo e fiz o gelo na palma, e ela o tomou da minha mão.
-  - *EN:* I asked her to tell the Godmother’s story again, and she did not. Among the Merés and the Nymae, the Godmother is a kind of legend. I asked whether she was someone real or a way of speaking, and she laughed. While she laughed, I asked the deep for its cold and made the ice in my palm, and she took it from my hand.
+-   → Pedi que repetisse a história da Madrinha, e ela não quis, pareceu até arrependida de ter me contado da outra vez. Soube através dela que, entre as Merés e os Nymae, a Madrinha é uma espécie de lenda. Perguntei se era alguém de verdade ou um jeito de dizer, e ela riu, como quem ri de uma criança que faz uma pergunta estúpida. Enquanto ela ria, concentrei-me e pedi ao frio que congelasse o ar e tomasse forma em minhas mãos. O gelo nasceu na minha palma, do tamanho de um punho, e ela o pegou com as duas mãos e o encostou no rosto. Ela amava essa sensação. Às vezes eu me sentia explorando a Meré, mas imaginava que aquilo devia ser muito prazeroso para ela e para os seus pares.
+  - *EN:* I asked her to tell the Godmother’s story again, and she would not; she even seemed sorry to have told me the first time. I learned from her that, among the Merés and the Nymae, the Godmother is a kind of legend. I asked whether she was someone real or a way of speaking, and she laughed, the way one laughs at a child who asks a stupid question. While she laughed, I concentrated and asked the cold to freeze the air and take shape in my hands. The ice was born in my palm, the size of a fist, and she took it in both hands and held it to her face. She loved that feeling. Sometimes I felt I was exploiting the Meré, but I imagined it must be very pleasurable to her and to her kind.
 
 **Diálogo · rodada kaimana2**
 - — Tua luz, quando você brilha muito. De noite, lá longe, já falaram dela. Chamam de barco fantasma. Têm medo. Por enquanto.
   - *EN:* — Your light, when you shine a lot. At night, far off, people have talked about it. They call it the ghost boat. They are afraid. For now.
 - **[cuidado]** “Vou tomar mais cuidado. Obrigado.” *(EN: “I will be more careful. Thank you.”)* · _tom frieza · Luz -8_
--   → — Cuidado é bom. Mas é bonito. — E afundou com o gelo antes que eu respondesse.
-  - *EN:* — Careful is good. But it is pretty. — And she sank with the ice before I could answer.
+-   → — Tome cuidado, sim. Eu e as irmãs não queremos perder o nosso fazedor de gelos. — Ela piscou para mim antes de afundar na água com o gelo encostado no rosto.
+  - *EN:* — Do be careful. My sisters and I do not want to lose our ice-maker. — She winked at me before sinking into the water with the ice held to her face.
 - **[deixa]** “Que chamem. Talvez eu seja isso, um fantasma.” *(EN: “Let them. Maybe that is what I am, a ghost.”)* · _tom ironia · Luz +2_
 -   → Ela riu e afundou com o gelo, e a água fechou em cima da risada.
   - *EN:* She laughed and sank with the ice, and the water closed over the laugh.
@@ -713,8 +723,8 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 -   → Eu queria saber por quê. A única coisa no mundo capaz de me dizer por que os Tacets lutaram ao lado dos Grakh estava do outro lado da existência. Fui o melhor do meu povo exatamente nesse tipo de curiosidade, e foi ela que nos matou.
   - *EN:* I wanted to know why. The only thing in the world that could tell me why the Tacets had fought beside the Grakh was on the other side of existence. I was the best of my people at exactly that kind of curiosity, and it was what killed us.
 - **[afeto]** Afeição por Hessa, pelos Grakh, pelo Kronk. *(EN: Affection for Hessa, for the Grakh, for Kronk.)* · _tom ternura · só aparece se: (st) => ['confianca', 'respeito'].includes(hessaFaixa(st))_
--   → Eu tinha vivido entre eles. Tinha visto Hessa erguer aquele corpo nas duas mãos quando ele cabia nelas, e tinha saído do deserto para que os Tacets não chegassem até a Pira. Hessa tinha cumprido a parte dela. Ele estava grande. Eu não ia deixá-lo morrer no meio de um vale por falta de uma tentativa minha.
-  - *EN:* I had lived among them. I had seen Hessa lift that body in her two hands when it fitted in them, and I had left the desert so the Tacets would not reach the Pyre. Hessa had kept her part. He had grown big. I was not going to let him die in the middle of a valley for want of an attempt of mine.
+-   → Eu tinha vivido entre eles. Tinha visto Hessa erguer aquele corpo nas duas mãos quando ele cabia nelas, e tinha saído do deserto para que os Tacets não chegassem até a Pira. Hessa tinha cumprido a parte dela. Ele estava grande. Eu não ia deixá-lo morrer no meio de um vale por falta de tentativa. Por falta de coragem. Chega.
+  - *EN:* I had lived among them. I had seen Hessa lift that body in her two hands when it fitted in them, and I had left the desert so the Tacets would not reach the Pyre. Hessa had kept her part. He had grown big. I was not going to let him die in the middle of a valley for want of trying. For want of courage. Enough.
 - **[chega]** Um século de fuga. Chega. *(EN: A century of running. Enough.)* · _tom frieza_
 -   → Eu estava cansado. De apagar, de remar, de fugir, de assistir do alto de uma duna. Se usar a magia proibida, a mais forte de todas, acendesse em mim tudo o que os Tacets procuram, que viessem. E se eu não voltasse do outro lado da existência, não me importava.
   - *EN:* I was tired. Of going dark, of rowing, of running, of watching from the top of a dune. If using the forbidden magic, the strongest of all, lit in me everything the Tacets look for, let them come. And if I did not come back from the other side of existence, I did not care.
@@ -952,12 +962,10 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 -   → E não disse mais nada sobre aquilo.
   - *EN:* And he said nothing more about it.
 - **[parte]** Contar só do fio que puxou. *(EN: Tell him only about the thread you pulled.)* · _tom ternura · flag contou_parte_
--   → — Fogo eu não vi. Vi um fio, descendo de alguém muito grande até o seu peito. Puxei você por ele.
-  - *EN:* — I did not see any fire. I saw a thread, coming down from someone very big to your chest. I pulled you back along it.
--   → Ele olhou para o próprio peito, procurando.
-  - *EN:* He looked down at his own chest, searching.
--   → — KRONK NÃO VER FIO. — Deu de ombros. — KRONK SER O FOGO. FIO SER DO VELHO.
-  - *EN:* — KRONK NOT SEE THREAD. — He shrugged. — KRONK BE THE FIRE. THREAD BE OLD ONE’S.
+-   → — Fogo eu não vi. Vi um fio descendo de alguém muito grande, que parecia ser da sua espécie. O fio levava até você. Puxei você por ele.
+  - *EN:* — I did not see any fire. I saw a thread coming down from someone very big, who seemed to be of your kind. The thread led to you. I pulled you back along it.
+-   → — KRONK NÃO VER FIO. QUE FIO? — Deu de ombros. — KRONK SER O FOGO.
+  - *EN:* — KRONK NOT SEE THREAD. WHAT THREAD? — He shrugged. — KRONK BE THE FIRE.
 - **[nada]** Não contar nada. *(EN: Tell him nothing.)* · _tom frieza · aviso: “Kronk vai lembrar disso.” · flag nao_contou_
 -   → — Não vi nada. Eu estava ocupado puxando você.
   - *EN:* — I saw nothing. I was busy pulling you.
@@ -1119,8 +1127,8 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 -   Tinham-no desmontado a martelo, junta por junta, pelos pontos fracos que os nossos engenheiros nunca imaginaram que alguém fosse procurar. Caíra de frente para a crista onde estivera Redom, ainda com o braço estendido para ela.
   - *EN:* They had taken it apart with hammers, joint by joint, at the weak points our engineers never imagined anyone would look for. It had fallen facing the crest where Redom had stood, its arm still reaching toward it.
 - **Um soldado de Redom** (x 33, y 46) · pista: frente
--   O escudo dele estava dobrado ao meio, e o braço junto. Uma maça Grakh racha um escudo; dobrá-lo assim pede o peso de um Tacet, e eu conheço esse peso, porque os vi carregar colunas inteiras na minha cidade.
-  - *EN:* His shield was folded in half, and the arm with it. A Grakh mace cracks a shield; folding one like that takes the weight of a Tacet, and I know that weight, because I saw them carry whole columns in my city.
+-   O escudo dele estava dobrado ao meio, e o braço junto, com a marca do punho de um Tacet no metal. Uma maça Grakh racha um escudo; dobrá-lo assim pede o peso de um Tacet, e eu conheço esse peso, porque os vi carregar colunas inteiras na minha cidade.
+  - *EN:* His shield was folded in half, and the arm with it, with the mark of a Tacet’s fist in the metal. A Grakh mace cracks a shield; folding one like that takes the weight of a Tacet, and I know that weight, because I saw them carry whole columns in my city.
 - **Um Grakh morto** (x 67, y 73) · pista: lado
 -   Este morrera de espada, um corte reto, de quem aprendeu esgrima em Redom. Perto dele caíra um Tacet, de costas para ele, sem sangue Grakh nenhum no punho de pedra. Um Tacet não dá as costas àquilo que veio destruir.
   - *EN:* This one had died by the sword, a straight cut, from someone who learned fencing in Redom. Near him a Tacet had fallen, its back to him, with no Grakh blood at all on its stone fist. A Tacet does not turn its back on what it came to destroy.
@@ -1137,8 +1145,8 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 -   Eram centenas de flechas fincadas num monte que já não tinha forma. Por baixo delas, o mesmo resto de luz da lama da conjuradora ia desfazendo o que sobrava, e em mais de um século eu nunca tinha visto carne se desfazer assim.
   - *EN:* There were hundreds of arrows stuck in a mound that no longer had a shape. Beneath them, the same last of light as in the conjurer’s mud was undoing whatever remained, and in more than a century I had never seen flesh come apart like that.
 - **Um martelo de guerra** (x 9, y 31) · pista: frente
--   Um martelo de Redom, com pó de pedra nas juntas da cabeça. Alguém em Redom tinha aprendido depressa onde um Tacet quebra. Nós, que os fizemos, nunca quisemos saber.
-  - *EN:* A Redom hammer, with stone dust in the joints of its head. Someone in Redom had learned quickly where a Tacet breaks. We, who made them, never wanted to know.
+-   Um martelo de Redom, de aço bem forjado, com pó de bronze na face. Alguém em Redom tinha aprendido depressa onde um Tacet quebra. Nós, que os fizemos, nunca quisemos saber.
+  - *EN:* A Redom hammer, well-forged steel, with bronze dust on its face. Someone in Redom had learned quickly where a Tacet breaks. We, who made them, never wanted to know.
 - **Pergunta:** Os Tacets… *(certa: grakh)*
 -   [grakh] lutaram ao lado dos Grakh, contra Redom.
   - *EN:* fought beside the Grakh, against Redom.
@@ -1170,8 +1178,8 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 -   🎙 fio-1 · A brasa dele estava indo embora. Se eu puxasse demais, ela se desfazia. De menos, ela ia.
   - *EN:* His ember was leaving. If I pulled too hard, it would come apart. Too little, and it would go.
 - **Fase 2 · hino** · cartão: “Toque nos sinais” / “ou aperte a tecla embaixo de cada um · não toque no dos Tacets”
--   🎙 fio-2 · O hino do meu povo veio do outro lado, rasgado, ao contrário, e cada pedaço dele era um sinal que eu tinha de segurar antes que apagasse.
-  - *EN:* My people’s hymn came from the other side, torn, backwards, and every piece of it was a sign I had to catch before it went out.
+-   🎙 fio-2 · Uma música veio do outro lado, na minha memória. A música que nossos bardos fizeram para mim. Cada verso dela era um sinal que eu tinha que continuar.
+  - *EN:* A song came from the other side, in my memory. The song our bards made for me. Every verse of it was a sign I had to keep going on.
 - **Fase 3 · ceder** · cartão: “Segure e solte na batida” / “o choro do pequeno marca a batida”
 -   🎙 fio-3 · A brasa não aguentava ser puxada sem parar. Era preciso ceder, no tempo certo, e o pequeno lá fora marcava o tempo chorando.
   - *EN:* The ember could not bear being pulled without rest. I had to give, at the right time, and the little one outside kept the time with his crying.
@@ -1231,12 +1239,12 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* They dive to wrecks, keep what shines and trade little with those on land. Like the Nymae of the Shore, they speak of the Godmother, a figure of the sea’s power and its tricks, lowering their voices when they do.
 
 **Verthane** · *O povo do juramento* (imagem `codex-verthane.jpg`)
-- O povo mais antigo do mundo de baixo. Baixos e densos, sem pelos, de pele cinza-mineral que endurece com os anos até parecer ardósia, e olhos sem branco, como pedra molhada. Vivem séculos e enrijecem devagar; um Verthane muito velho mal se move, e a palavra dele vale mais que um exército.
-  - *EN:* The oldest people of the world below. Short and dense, hairless, with mineral-grey skin that hardens with the years until it looks like slate, and eyes with no white, like wet stone. They live for centuries and stiffen slowly; a very old Verthane can barely move, and his word is worth more than an army.
+- O povo mais antigo do mundo de baixo. Baixos e densos, sem pelos, de pele cinza-mineral que endurece com os anos até parecer ardósia, e olhos sem branco, como pedra molhada. Vivem séculos e enrijecem devagar; um Verthane muito velho mal se move, qualquer palavra deles vale mais que um juramento.
+  - *EN:* The oldest people of the world below. Short and dense, hairless, with mineral-grey skin that hardens with the years until it looks like slate, and eyes with no white, like wet stone. They live for centuries and stiffen slowly; a very old Verthane can barely move, and any word of theirs is worth more than an oath.
 - Não constroem: escavam. A capital, Karn-Vehl, é cavada em torno de um poço sem fundo aparente, e as paredes trazem os juramentos de todos os clãs, em camadas sobre camadas. Dizem que cada juramento cumprido deixa uma linha nova na pele; o juramento quebrado apodrece a pedra por dentro, e isso é a morte.
   - *EN:* They do not build: they dig. Their capital, Karn-Vehl, is carved around a well with no visible bottom, and its walls are covered in the oaths of every clan, layer upon layer. Every kept oath is said to leave a new line on the skin; a broken one rots the stone from within, and that is death.
-- Vendem a Redom o metal e a gema mais finos do mundo em troca dos grãos da superfície, num pacto tão antigo quanto desconfiado. Poucos, fora das profundezas, já viram um deles.
-  - *EN:* They sell Redom the finest metal and gems in the world in exchange for surface grain, under a pact as old as it is mistrustful. Few outside the deep have ever seen one.
+- Vendem a Redom o metal e a gema mais finos do mundo em troca dos grãos da superfície, num pacto tão antigo quanto os Lúmae.
+  - *EN:* They sell Redom the finest metal and gems in the world in exchange for surface grain, under a pact as old as the Lúmae.
 
 **Tacets** · *Servos de bronze e pedra* (imagem `codex-tacets.jpg`)
 - Figuras de bronze com juntas de pedra, feitas pelos Lúmae para varrer, carregar e cuidar das suas cidades. O rosto é liso; os olhos acendem fracos. Andam no compasso de três: três passos e um repouso. Quando atacam, o repouso vira passo, e o compasso quebra para quatro.
