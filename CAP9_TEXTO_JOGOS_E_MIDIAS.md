@@ -1,6 +1,6 @@
-# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v3.5)
+# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v3.6)
 
-*3/dez/2026 · v3.5: os seus textos de a02, e01, f02, do codex Verthane e do campo, a nova `fio-2` e a imagem do Verthane (ver §0.10). v3.4: os seus ajustes de 3/dez e os pontos 1, 2, 3 e 5 do parecer da IA (ver §0.9). v3.3: as três dublagens refeitas (`b03-esperar`, `e02-pano`, `e03-borda`). v3.2: todas as mídias entregues integradas ao pacote. v3.1: conferida a voz do Aheryn contra a da Laura no Cap. VIII (ver §0.8). v3: refeita com a sua revisão do capítulo inteiro (ver §0.3). Antes: v2 (ajustes dos Caps. I, III e VI) e v1 (a partir do `CAP9_AHERYN_BRIEFING_E_ESTRUTURA_v3.md`, com o Cap. VIII e o Cap. V). Nada aqui é aprovado: é a versão para você validar o texto antes de gerar as mídias.*
+*14/dez/2026 · v3.6: interatividade com o Prompt Mestre v8 (ver §0.11). 3/dez · v3.5: os seus textos de a02, e01, f02, do codex Verthane e do campo, a nova `fio-2` e a imagem do Verthane (ver §0.10). v3.4: os seus ajustes de 3/dez e os pontos 1, 2, 3 e 5 do parecer da IA (ver §0.9). v3.3: as três dublagens refeitas (`b03-esperar`, `e02-pano`, `e03-borda`). v3.2: todas as mídias entregues integradas ao pacote. v3.1: conferida a voz do Aheryn contra a da Laura no Cap. VIII (ver §0.8). v3: refeita com a sua revisão do capítulo inteiro (ver §0.3). Antes: v2 (ajustes dos Caps. I, III e VI) e v1 (a partir do `CAP9_AHERYN_BRIEFING_E_ESTRUTURA_v3.md`, com o Cap. VIII e o Cap. V). Nada aqui é aprovado: é a versão para você validar o texto antes de gerar as mídias.*
 
 **Como ler:** a Parte 0 resume as decisões e os jogos; a **Parte 1** é o capítulo inteiro, página por página, na ordem do jogo, com o inglês embaixo de cada linha (o inglês é o original e é o que vai para a dublagem); a **Parte 2**, no fim, tem todos os prompts de imagem, vídeo, som e dublagem, cada um com a página em que entra.
 
@@ -160,6 +160,19 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 - **Ler o campo:** o escudo tem “a marca do punho de um Tacet no metal”; o martelo é “de aço bem forjado” e tem “pó de bronze na face” (a pista dele continua provando que os Tacets lutaram do lado dos Grakh). Mudei também o texto completo de cada um, para o que o jogador lê ao tocar ficar igual ao que volta à cabeça dele.
 - **`fio-2`:** nova fala, “Uma música veio do outro lado, na minha memória. A música que nossos bardos fizeram para mim. Cada verso dela era um sinal que eu tinha que continuar.” O áudio novo está no pacote, normalizado. O inglês que está no jogo e aqui é minha tradução; se a sua gravação diz outra coisa, me avise e eu acerto.
 
+### 0.11 O que mudou na v3.6 (14/dez): interatividade com o Prompt Mestre v8
+Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jogável). O trecho de oito telas sem toque (`e03 → f01`) acabou; o maior trecho agora tem duas telas.
+- **e04a, e04b, e04c · três pensamentos à mesa** (o pensamento que sobe, como no V): "Fomos nós que fizemos os Tacets.", "Golpes limpos." (com o V, lembra o soldado que empurrou a besta), "Dia ser comido. Maior nascer." (com o V, lembra o Ghru). Quem segue o último lê no `f03`: "Agora eu sabia o que ela queria dizer." Gravações `p-tacets`, `p-golpes`, `p-dia`.
+- **b05 · a pedra:** tocar por cima do pano (o texto de antes) ou levar na mão. Sem efeito mágico, como o briefing fecha: o eco é só no `e01` ("estava solta no meu bolso desde o caminho").
+- **d06 · o Gup mostra os dentes:** estalar a língua (só para quem estalou para o menino no V), mostrar as mãos ou ficar quieto. Grava `gupEstalo` para o X.
+- **e06 · a mão do Kronk:** apertar ou deixar onde ele pôs. Grava `maoKronk`.
+- **f03 · "KRONK SER KRONK.":** a mão no braço, "Kronk é nome bastante." ou o silêncio.
+- **b02 · Oyelu** devolve o temperamento dominante ("Vinte anos, e ainda acha graça de tudo.").
+- **O temperamento começa do V:** metade de cada tom do V.
+- **Herança do V corrigida:** com a Shaa viva no V, o `d06` diz "na boca da mãe dele" (gravação `d06-som-viva`); com a Shaa morta antes de olhar a cria, o `f02` diz "como a mãe dele não teve tempo de olhar para ele".
+- **Avisos na voz do Aheryn**, sem "vai lembrar": "Kaimana mergulhou sorrindo.", "Redom viu o barco.", "Oyelu encostou o gelo na nuca e fechou os olhos.", "Kronk parou de mastigar.", "Kronk voltou à carne sem olhar para mim.", e três novos ("Ikk bebeu olhando para mim.", "Kronk repetiu o nome, errado.", "O pequeno guardou o som."). Dez momentos com aviso no capítulo.
+- Motor: uma escolha inteira pode depender do estado (`escolha.se`), e o desfecho de um pensamento pode variar com o estado.
+
 
 ---
 
@@ -258,7 +271,7 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 **Diálogo · rodada kaimana1**
 - — Poucas moedas. Não tem mais guerra em cima da água. Nada desce.
   - *EN:* — Few coins. No more war on top of the water. Nothing comes down.
-- **[gelo]** Fazer o gelo assim mesmo. *(EN: Make the ice anyway.)* · _tom ternura · aviso: “Kaimana vai lembrar disso.” · flag gelo_kaimana_
+- **[gelo]** Fazer o gelo assim mesmo. *(EN: Make the ice anyway.)* · _tom ternura · aviso: “Kaimana mergulhou sorrindo.” · flag gelo_kaimana_
 -   → Concentrei-me e pedi ao frio que congelasse o ar e tomasse forma em minhas mãos. O gelo nasceu na minha palma, do tamanho de um punho, e ela o pegou com as duas mãos e o encostou no rosto. Ela amava essa sensação. Às vezes eu me sentia explorando a Meré, mas imaginava que aquilo devia ser muito prazeroso para ela e para os seus pares.
   - *EN:* I concentrated and asked the cold to freeze the air and take shape in my hands. The ice was born in my palm, the size of a fist, and she took it in both hands and held it to her face. She loved that feeling. Sometimes I felt I was exploiting the Meré, but I imagined it must be very pleasurable to her and to her kind.
 - **[preco]** “Quatro moedas compram quatro dias de água. O gelo custa cinco.” *(EN: “Four coins buy four days of water. The ice costs five.”)* · _tom ironia_
@@ -299,7 +312,7 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 - **[deitar]** Meditar fundo, apagar o que der e deitar no fundo do barco. *(EN: Meditate deep, put out whatever I can and lie in the bottom of the boat.)* · _tom frieza · Luz vai a um valor fixo_
 -   → Apaguei da testa para baixo, uma linha de cada vez, como fiz todos os dias durante um século antes do mar. Deitado, ouvi o navio passar pelo casco, o canto, e depois só a água. Quando me levantei, o mar continuava do mesmo tamanho, e eu me sentia menor.
   - *EN:* I put it out from the forehead down, one line at a time, as I did every day for a century before the sea. Lying there, I heard the ship pass through the hull, the singing, and then only the water. When I got up, the sea was the same size as before, and I felt smaller.
-- **[ficar]** Ficar sentado, aceso, e deixar que olhem. *(EN: Stay sitting, lit, and let them look.)* · _tom ironia · Luz +3 · aviso: “Alguém viu.” · flag navio_viu_
+- **[ficar]** Ficar sentado, aceso, e deixar que olhem. *(EN: Stay sitting, lit, and let them look.)* · _tom ironia · Luz +3 · aviso: “Redom viu o barco.” · flag navio_viu_
 -   → Fiquei onde estava. Um homem no convés me apontou para outro, e o outro me olhou com atenção, me medindo.
   - *EN:* I stayed where I was. A man on deck pointed me out to another, and the other looked at me closely, sizing me up.
 
@@ -367,6 +380,14 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* Oyelu sells water and meat at the end of the third pier. She is old, her arms are scored with brand scars from wrist to shoulder, one for each enemy whose blood she has given to the sun, and she has charged me double what she charges anyone else since the first year.
 - Nunca reclamei, e ela nunca deixou de cobrar. Em vinte anos, foi o mais perto que cheguei de ter uma conhecida.
   - *EN:* I never complained, and she never stopped charging. In twenty years, it was the closest I came to having an acquaintance.
+- *(só se: (st) => tomDom(st) === 'ironia')* — Vinte anos, e ainda acha graça de tudo.
+  - *EN:* — Twenty years, and you still find everything funny.
+- *(só se: (st) => tomDom(st) === 'ternura')* — Vinte anos, e ainda dá o que ninguém pediu.
+  - *EN:* — Twenty years, and you still give what nobody asked for.
+- *(só se: (st) => tomDom(st) === 'frieza')* — Vinte anos, e nunca sorriu pra mim.
+  - *EN:* — Twenty years, and you never once smiled at me.
+- *(só se: (st) => tomDom(st) === 'curiosidade')* — Vinte anos, e ainda pergunta o que não é da sua conta.
+  - *EN:* — Twenty years, and you still ask what is none of your business.
 - *(só se: flag desceu_aceso)* Ela olhou para os meus braços acesos, depois para o meu rosto, e cobrou o triplo.
   - *EN:* She looked at my lit arms, then at my face, and charged triple.
 - *(só se: flag navio_viu)* — Ouro Molhado. Os de Redom falam de um fantasma no mar. — Ela cuspiu de lado. — Falam com medo. Gosto disso.
@@ -381,7 +402,7 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 - **[barganhar]** “Na lua passada, o mesmo valia seis dias.” *(EN: “Last moon, the same bought six days.”)* · _tom ironia_
 -   → — Na lua passada a coluna de Redom ainda não tinha passado pela Garganta para beber as nossas fontes. — Ela empurrou dois odres e a carne. — Agora a água custa o que custa.
   - *EN:* — Last moon Redom’s column had not yet come through the Gorge to drink our springs. — She pushed two skins and the meat toward me. — Now water costs what it costs.
-- **[gelo]** Fazer gelo num pote, debaixo da tábua, e oferecer junto. *(EN: Make ice in a pot, under the plank, and offer it as well.)* · _tom ternura · Luz +4 · riscada se: (st) => st.escolhas.cais !== 'apagar' · aviso: “Oyelu vai lembrar disso.” · flag gelo_oyelu_
+- **[gelo]** Fazer gelo num pote, debaixo da tábua, e oferecer junto. *(EN: Make ice in a pot, under the plank, and offer it as well.)* · _tom ternura · Luz +4 · riscada se: (st) => st.escolhas.cais !== 'apagar' · aviso: “Oyelu encostou o gelo na nuca e fechou os olhos.” · flag gelo_oyelu_
 -   → Pedi o frio à água do odre, e ele veio de má vontade, porque ali tudo é fogo. Ela tocou o gelo com a ponta do dedo e tirou o dedo depressa, depois tocou outra vez. Não cobrou a carne.
   - *EN:* I asked the water in the skin for cold, and it came grudgingly, because everything there is fire. She touched the ice with a fingertip and pulled it back quickly, then touched it again. She did not charge for the meat.
 
@@ -468,13 +489,21 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 -   → Ela encheu de água até a boca.
   - *EN:* She filled it with water to the brim.
 
-#### b05
+#### b05 · escolha
 *imagem `estrada-picos` · som de fundo `deserto`*
 
 - Fui para o poente a pé, do mesmo modo que tinha chegado ao mar: com os pés na areia, que é das poucas coisas que amei no deserto.
   - *EN:* I went west on foot, the same way I had come to the sea: with my feet in the sand, which is one of the few things I loved in the desert.
-- *(só se: (st) => !!(c1(st).pedra && c5(st).despedida !== 'pedra' && !c5(st).deixouPedra && (c5(st).)* {P1} ia no fundo do embrulho, no mesmo pano de sempre. Toquei nela por cima do pano antes de sair.
-  - *EN:* {P1} rode at the bottom of the bundle, in the same old cloth. I touched it through the cloth before leaving.
+- *(só se: (st) => !!(c1(st).pedra && c5(st).despedida !== 'pedra' && !c5(st).deixouPedra && (c5(st).)* {P1} ia no fundo do embrulho, no mesmo pano de sempre.
+  - *EN:* {P1} rode at the bottom of the bundle, in the same old cloth.
+
+**Escolha · A pedra:** *(EN: The stone:)*
+- **[pano]** Tocar {P1} por cima do pano. *(EN: Touch {P1} through the cloth.)* · _tom frieza_
+-   → Toquei nela por cima do pano antes de sair.
+  - *EN:* I touched it through the cloth before leaving.
+- **[mao]** Levar {P1} na mão. *(EN: Carry {P1} in my hand.)* · _tom ternura_
+-   → Tirei-a do pano e a levei na mão pelo caminho.
+  - *EN:* I took it out of the cloth and carried it in my hand along the way.
 
 ### PARTE III · O Compasso
 *EN: Part III · The Count*
@@ -638,7 +667,7 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* — Old one come late.
 - ↳ — Velho querer o quê?
   - *EN:* — Old one want what?
-- **[agua]** Dar a ela o odre de água. *(EN: Give her the skin of water.)* · _tom ternura · flag deu_agua_
+- **[agua]** Dar a ela o odre de água. *(EN: Give her the skin of water.)* · _tom ternura · aviso: “Ikk bebeu olhando para mim.” · flag deu_agua_
 -   → Ela bebeu metade depressa demais, soluçou, e passou o resto para trás, para as crias, sem tirar os olhos de mim.
   - *EN:* She drank half too fast, hiccupped, and passed the rest back to the children, without taking her eyes off me.
 - **[perguntar]** “O que aconteceu aqui?” *(EN: “What happened here?”)* · _tom curiosidade_
@@ -677,8 +706,8 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 - ↳ Por quê? Eu achava que eles caçavam toda magia forte que encontrassem.
   - *EN:* Why? I had thought they hunted every strong magic they came across.
 
-#### d06
-*imagem `gup-kronk` · som de fundo `campo` · 🎙 `d06-som` · 🔊 `choro-gup`*
+#### d06 · escolha
+*imagem `gup-kronk` · som de fundo `campo` · 🎙 `d06-som` 🎙 `d06-som-viva` · 🔊 `choro-gup`*
 
 - Já era quase noite quando ouvi o choro.
   - *EN:* It was nearly night when I heard the crying.
@@ -686,7 +715,10 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* A small Grakh was crouched in the middle of the valley, over a body three times his size. He was crying the way the Grakh cry, outward, loud, angry, and between one sob and the next he said the same word.
 - — Kronk. Kronk. Kronk.
   - *EN:* — Kronk. Kronk. Kronk.
-- Era o som. Eu o tinha ouvido pela primeira vez saindo de uma cria, numa roda de cem Grakh calados, e o tinha ouvido virar nome na boca de uma mãe que morria. Era o Grakh que eu tinha salvado.
+- *(varia conforme o estado; uma das versões abaixo)*
+- ↳ Era o som. Eu o tinha ouvido pela primeira vez saindo de uma cria, numa roda de cem Grakh calados, e o tinha ouvido virar nome na boca da mãe dele. Era o Grakh que eu tinha salvado.
+  - *EN:* It was the sound. I had heard it for the first time coming out of a newborn, in a ring of a hundred silent Grakh, and I had heard it become a name in his mother’s mouth. It was the Grakh I had saved.
+- ↳ Era o som. Eu o tinha ouvido pela primeira vez saindo de uma cria, numa roda de cem Grakh calados, e o tinha ouvido virar nome na boca de uma mãe que morria. Era o Grakh que eu tinha salvado.
   - *EN:* It was the sound. I had heard it for the first time coming out of a newborn, in a ring of a hundred silent Grakh, and I had heard it become a name in the mouth of a dying mother. It was the Grakh I had saved.
 - Ele estava caído de lado, com o rosto para as tendas, e a areia em volta tinha escurecido e já não escurecia mais. Tinha um corte fundo atrás da coxa, e a mão ainda fechada no cabo de uma maça.
   - *EN:* He had fallen on his side, his face toward the tents, and the sand around him had darkened and was darkening no more. There was a deep cut behind his thigh, and his hand was still closed on the haft of a mace.
@@ -698,6 +730,17 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* He was the biggest Grakh I had ever seen, and I had seen him fit in Hessa’s two hands.
 - Ajoelhei do outro lado do corpo. O pequeno parou de chorar e mostrou os dentes para mim.
   - *EN:* I knelt on the other side of the body. The little one stopped crying and bared his teeth at me.
+
+**Escolha · O pequeno mostra os dentes:** *(EN: The little one bares his teeth:)*
+- **[estalar]** Estalar a língua para ele. *(EN: Click my tongue at him.)* · _tom ternura · só aparece se: (st) => !!c5(st).estalou · aviso: “O pequeno guardou o som.” · flag gup_estalo_
+-   → Estalei a língua, duas vezes, baixo. O pequeno fechou a boca. Ficou me olhando, e depois estalou a língua de volta, uma vez só, como quem confere.
+  - *EN:* I clicked my tongue, twice, softly. The little one closed his mouth. He kept looking at me, and then clicked his tongue back, just once, as if checking.
+- **[maos]** Mostrar as mãos abertas. *(EN: Show my open hands.)* · _tom frieza_
+-   → Mostrei as mãos, abertas e vazias. Ele não fechou a boca, mas também não pulou em mim.
+  - *EN:* I showed him my hands, open and empty. He did not close his mouth, but he did not jump at me either.
+- **[quieto]** *(Silêncio)* *(EN: Stay still and wait.)* · _tom curiosidade_
+-   → Fiquei quieto. Ele rosnou mais um pouco e voltou a chorar, sem tirar os olhos de mim.
+  - *EN:* I stayed still. He growled a little longer and went back to crying, without taking his eyes off me.
 
 ### PARTE V · Por Trás da Existência
 *EN: Part V · Behind Existence*
@@ -715,7 +758,9 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* The little one had started again. Kronk. Kronk. Quieter, without anger and without hope, like someone knocking on the door of an empty house.
 - Ali eu vi um propósito: uma chance de deixar a minha existência vazia um pouco menos vazia.
   - *EN:* There I saw a purpose: a chance to make my empty existence a little less empty.
-- *(só se: (st) => !!(c1(st).pedra && c5(st).despedida !== 'pedra' && !c5(st).deixouPedra && (c5(st).)* {P1} pesava no fundo do embrulho. Tirei-a do pano, olhei para ela, guardei-a de volta. Não era hora para pedras.
+- *(só se: (st) => temPedra(st) && pedraMao(st))* {P1} estava solta no meu bolso desde o caminho. Olhei para ela e a guardei no pano. Não era hora para pedras.
+  - *EN:* {P1} had been loose in my pocket since the road. I looked at it and put it back in the cloth. It was no time for stones.
+- *(só se: (st) => temPedra(st) && !pedraMao(st))* {P1} pesava no fundo do embrulho. Tirei-a do pano, olhei para ela, guardei-a de volta. Não era hora para pedras.
   - *EN:* {P1} weighed at the bottom of the bundle. I took it out of its cloth, looked at it, and put it back. It was no time for stones.
 
 **Escolha · O que mais pesou para Aheryn:** *(EN: What weighed most for Aheryn:)*
@@ -771,6 +816,12 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 - Os Tacets não tinham deixado a conjuradora passar por descuido. Foi ela que não os deixou tocá-la.
   - *EN:* The Tacets had not let the conjurer pass by oversight. It was she who would not let them touch her.
 
+*Pensamento que sobe (segurar para seguir; se ninguém segurar, ele afunda) · 🎙 `p-tacets`:*
+- 💭 Fomos nós que fizemos os Tacets.
+  - *EN:* We were the ones who made the Tacets.
+- ↳ (se seguir) E nunca perguntamos de quem eram os fios.
+  - *EN:* And we never asked whose threads they were.
+
 #### e04b
 *imagem `vontade-korath` · som de fundo `mesa` · efeito de tela `mesa`*
 
@@ -778,6 +829,15 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* The second chair belonged to a man, or nearly: something between a man and something else, with skin like white stone, and in armour.
 - Na noite do Apagar, um cavaleiro entrou pelos nossos portões, de armadura completa, num cavalo branco enorme, e derrubou os meus, um por um, com golpes limpos, quase honrados, se é que existe honra numa noite daquelas.
   - *EN:* On the night of the Putting Out, a knight rode in through our gates, in full armour, on an enormous white horse, and cut my people down one by one, with clean strokes, almost honourable, if there is such a thing as honour on a night like that.
+
+*Pensamento que sobe (segurar para seguir; se ninguém segurar, ele afunda) · 🎙 `p-golpes`:*
+- 💭 Golpes limpos.
+  - *EN:* Clean blows.
+- ↳ (se seguir) *(varia conforme o estado; uma das versões abaixo)*
+- ↳ (se seguir) ↳ Como os do soldado que empurrou a besta para baixo, nas Goelas.
+  - *EN:* Like those of the soldier who pushed the crossbow down, at the Gullets.
+- ↳ (se seguir) ↳ Redom ainda reza para ele.
+  - *EN:* Redom still prays to him.
 
 #### e04c
 *imagem `vontade-thrym` · som de fundo `mesa` · efeito de tela `mesa`*
@@ -792,6 +852,15 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* It was the same thing. It had come that day, and it had gone.
 - E de dentro dele descia um fio mais grosso que os outros, até o vale, até o peito do Grakh debaixo das minhas mãos.
   - *EN:* And from inside him a thread thicker than the others went down to the valley, to the chest of the Grakh under my hands.
+
+*Pensamento que sobe (segurar para seguir; se ninguém segurar, ele afunda) · 🎙 `p-dia`:*
+- 💭 Dia ser comido. Maior nascer.
+  - *EN:* Day be eaten. Biggest be born.
+- ↳ (se seguir) *(varia conforme o estado; uma das versões abaixo)*
+- ↳ (se seguir) ↳ Ghru dizia isso rindo, com os ombros. Ninguém naquela roda sabia o que estava dizendo. Nem eu.
+  - *EN:* Ghru used to say it laughing, with his shoulders. No one in that ring knew what they were saying. Neither did I.
+- ↳ (se seguir) ↳ Os velhos Grakh dizem isso rindo. Não sabem o que estão dizendo.
+  - *EN:* The old Grakh say it laughing. They do not know what they are saying.
 
 #### e04d
 *imagem `vontade-vespera` · som de fundo `mesa` · efeito de tela `mesa`*
@@ -817,7 +886,7 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 - A que tinha o rosto do meu povo virou o rosto para mim. Os olhos dela se abriram em alarme. E eu voltei a mim, ao meu corpo, que parecia queimar de dentro para fora.
   - *EN:* The one with the face of my people turned her face toward me. Her eyes went wide in alarm. And I came back to myself, to my body, which felt as if it were burning from the inside out.
 
-#### e06
+#### e06 · escolha
 *imagem `kronk-respira` · vídeo `kronk-respira.mp4` · som de fundo `campo` · 🎙 `e06-respira` · 🔊 `kronk-respira`*
 
 - Debaixo das minhas mãos, o peito do Kronk subiu. Desceu. Subiu.
@@ -831,7 +900,17 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* Kronk’s huge hand let go of the haft of the mace and gripped mine. On the day he was born, I did not touch that hand. This time it was the hand that found me.
 - ↳ A mão enorme do Kronk soltou o cabo da maça e apertou a minha, como tinha apertado o meu dedo no dia em que nasceu.
   - *EN:* Kronk’s huge hand let go of the haft of the mace and gripped mine, the way it had gripped my finger on the day he was born.
-- Depois disso, não me lembro de mais nada até o amanhecer.
+
+**Escolha · A mão dele na minha:** *(EN: His hand in mine:)*
+- **[apertar]** Apertar a mão dele. *(EN: Squeeze his hand.)* · _tom ternura_
+-   → Apertei. Os meus dedos nem davam a volta nos dele.
+  - *EN:* I squeezed. My fingers did not even reach around his.
+-   → Depois disso, não me lembro de mais nada até o amanhecer.
+  - *EN:* After that, I remember nothing until dawn.
+- **[deixar]** Deixar a mão onde ele a pôs. *(EN: Leave my hand where he put it.)* · _tom frieza_
+-   → Deixei a mão onde ele a tinha posto, e foi o bastante para os dois.
+  - *EN:* I left my hand where he had put it, and it was enough for both of us.
+-   → Depois disso, não me lembro de mais nada até o amanhecer.
   - *EN:* After that, I remember nothing until dawn.
 
 ### PARTE VI · A Brasa
@@ -864,15 +943,18 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* The Grakh was sitting cross-legged in the middle of the valley, the cut on his thigh bound with a strip of hide, eating dried meat taken from the pack of some dead Redom soldier. The little one was asleep in his lap.
 - Comia sem parar, enchendo os dois estômagos. Parou quando me viu.
   - *EN:* He was eating without stopping, filling both his stomachs. He stopped when he saw me.
-- Olhou para mim de cima a baixo, sem pressa, como a mãe dele olhou para ele no dia em que nasceu.
+- *(varia conforme o estado; uma das versões abaixo)*
+- ↳ Olhou para mim de cima a baixo, sem pressa, como a mãe dele olhou para ele no dia em que nasceu.
   - *EN:* He looked me over from top to bottom, taking his time, the way his mother had looked at him the day he was born.
+- ↳ Olhou para mim de cima a baixo, sem pressa, como a mãe dele não teve tempo de olhar para ele no dia em que nasceu.
+  - *EN:* He looked me over from top to bottom, taking his time, the way his mother had no time to look at him the day he was born.
 - A barriga dele roncou alto. GRRUM. O pequeno acordou, olhou para ele e voltou a dormir.
   - *EN:* His belly rumbled loudly. GRRUM. The little one woke, looked at him, and went back to sleep.
 - — VELHO MORTO FICAR VIVO?
   - *EN:* — DEAD OLD ONE COME ALIVE?
 
 **Diálogo · rodada k1**
-- **[nome]** “Meu nome é Aheryn.” *(EN: “My name is Aheryn.”)* · _tom ternura · flag disse_nome9_
+- **[nome]** “Meu nome é Aheryn.” *(EN: “My name is Aheryn.”)* · _tom ternura · aviso: “Kronk repetiu o nome, errado.” · flag disse_nome9_
 -   → *(a resposta ao nome; o recado de Hessa depende do Cap. V)*
 -   → *(varia conforme o estado; uma das versões abaixo)*
 -   → ↳ — AHERYN. — Ele repetiu, mastigando. — HESSA DIZER ESSE SOM UMA VEZ. KRONK PEQUENO.
@@ -948,7 +1030,7 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* When the meat was gone, he struck his own chest with an open hand.
 - ↳ — KRONK MORRER. KRONK SABER. LÁ NÃO TER CHEIRO, NENHUM. KRONK SER BRASA. FOGO GRANDE, MAIOR QUE TUDO. KRONK DENTRO. — Franziu a testa. — VELHO PUXAR KRONK PARA FORA. VELHO VER O FOGO?
   - *EN:* — KRONK DIE. KRONK KNOW. THERE NOT HAVE SMELL, NONE. KRONK BE EMBER. BIG FIRE, BIGGER THAN EVERYTHING. KRONK INSIDE. — He frowned. — OLD ONE PULL KRONK OUT. OLD ONE SEE THE FIRE?
-- **[tudo]** Tentar explicar tudo o que viu à mesa. *(EN: Try to explain everything you saw at the table.)* · _tom curiosidade · aviso: “Kronk vai lembrar disso.” · flag contou_tudo_
+- **[tudo]** Tentar explicar tudo o que viu à mesa. *(EN: Try to explain everything you saw at the table.)* · _tom curiosidade · aviso: “Kronk parou de mastigar.” · flag contou_tudo_
 -   → Contei. A mesa, as quatro cadeiras, a que apagava, o homem da armadura, a mulher de escamas, e o maior de todos, que ria, de cujo peito descia um fio grosso até o dele.
   - *EN:* I told him. The table, the four chairs, the one who put out, the man in armour, the woman with scales, and the biggest of them all, who laughed, from whose chest a thick thread came down to his.
 -   → Ele ouviu até o fim, mastigando. Quando acabei, apontou para o lugar onde a coisa grande tinha caído na véspera. Ali agora só havia flechas e um resto de luz fraca na areia.
@@ -966,7 +1048,7 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* — I did not see any fire. I saw a thread coming down from someone very big, who seemed to be of your kind. The thread led to you. I pulled you back along it.
 -   → — KRONK NÃO VER FIO. QUE FIO? — Deu de ombros. — KRONK SER O FOGO.
   - *EN:* — KRONK NOT SEE THREAD. WHAT THREAD? — He shrugged. — KRONK BE THE FIRE.
-- **[nada]** Não contar nada. *(EN: Tell him nothing.)* · _tom frieza · aviso: “Kronk vai lembrar disso.” · flag nao_contou_
+- **[nada]** Não contar nada. *(EN: Tell him nothing.)* · _tom frieza · aviso: “Kronk voltou à carne sem olhar para mim.” · flag nao_contou_
 -   → — Não vi nada. Eu estava ocupado puxando você.
   - *EN:* — I saw nothing. I was busy pulling you.
 -   → Ele me olhou como os Grakh olham para a carne antes de comer, para saber se está boa. Não disse mais nada.
@@ -977,10 +1059,10 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* He wiped his mouth with the back of his hand and jutted his chin at me.
 - — VELHO SER QUEM?
   - *EN:* — OLD ONE BE WHO?
-- **[nome3]** “Aheryn.” *(EN: “Aheryn.”)* · _tom ternura · flag disse_nome9_
+- **[nome3]** “Aheryn.” *(EN: “Aheryn.”)* · _tom ternura · aviso: “Kronk repetiu o nome, errado.” · flag disse_nome9_
 -   → *(a mesma resposta ao nome da rodada k1, com o recado de Hessa)*
 
-#### f03
+#### f03 · escolha
 *imagem `ikk-crias` · som de fundo `amanhecer`*
 
 - *(só se: (st) => c6(st).dorghVivo !== false && aoLado(st).includes('dorgh'))* Kronk foi até o Grakh de moicano e ficou de pé ao lado dele.
@@ -1007,8 +1089,21 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
   - *EN:* Later I learned his name was Rruk.
 - Era a segunda vez que eu ouvia aquilo. Na primeira, eu também estava ajoelhado na areia.
   - *EN:* It was the second time I had heard it. The first time, I had been kneeling in the sand as well.
+- *(só se: flag pensou_dia)* Agora eu sabia o que ela queria dizer.
+  - *EN:* Now I knew what it meant.
 - — MAIOR MORRER. — Kronk apontou para o monte de flechas. — KRONK NÃO SER MAIOR. KRONK SER KRONK.
   - *EN:* — BIGGEST DIE. — Kronk pointed at the mound of arrows. — KRONK NOT BE BIGGEST. KRONK BE KRONK.
+
+**Escolha · Kronk ser Kronk:** *(EN: Kronk be Kronk:)*
+- **[braco]** Pôr a mão no braço dele. *(EN: Put my hand on his arm.)* · _tom ternura_
+-   → Pus a mão no braço dele. Ele olhou a minha mão e não a tirou.
+  - *EN:* I put my hand on his arm. He looked at my hand and did not move it.
+- **[basta]** “Kronk é nome bastante.” *(EN: “Kronk is name enough.”)* · _tom ironia_
+-   → — KRONK SABER. — E voltou a mastigar.
+  - *EN:* — KRONK KNOW. — And he went back to chewing.
+- **[calar]** *(Silêncio)* *(EN: Stay silent.)* · _tom frieza_
+-   → Não disse nada. Ele esperou um pouco, depois foi buscar mais carne.
+  - *EN:* I said nothing. He waited a little, then went to fetch more meat.
 
 #### f04 · diálogo
 *imagem `poco-grupo` · som de fundo `amanhecer`*
@@ -1708,5 +1803,9 @@ Crie (ou reaproveite) estas referências antes das imagens. Cada uma numa imagem
 | `fio-3` | fase 3 | The ember could not bear being pulled without rest. I had to give, at the right time, and the little one outside kept the time with his crying. | Ternura no fim. |
 | `fio-4` | fase 4 | Then I saw the table, and the ember lay upon it. | Assombro, baixo. |
 | `fio-falha` | ao cair | The ember slipped out of my hands. | Frustrado, curto. Depois um respiro. |
+| `p-tacets` | e04a, pensamento (v3.6) | We were the ones who made the Tacets. | Baixo, quase uma confissão. **Gravada.** |
+| `p-golpes` | e04b, pensamento (v3.6) | Clean blows. | Seco, amargo. **Gravada.** |
+| `p-dia` | e04c, pensamento (v3.6) | Day be eaten. Biggest be born. | Imitando de leve o jeito Grakh. **Gravada.** |
+| `d06-som-viva` | d06, só com a Shaa viva no V (v3.6) | It was the sound. I had heard it for the first time coming out of a newborn, in a ring of a hundred silent Grakh, and I had heard it become a name in his mother's mouth. It was the Grakh I had saved. | Igual à `d06-som`. **Gravada.** |
 
 *Total: 32 falas (saíram `f05-quatro` e `f05-direcao`, com a página f05; `p-lua` virou `p-anos`). Os IDs `e02-pano` e `e03-borda` ficaram com o nome antigo para não mexer no código; o texto é o novo.*

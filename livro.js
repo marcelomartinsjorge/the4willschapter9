@@ -365,7 +365,8 @@ function posPensa(seed) {
 }
 const listaDe = (x) => [].concat(x || []);
 function desfechoPensa(th, como, novo) {
-  const t = como === 'seguiu' ? th.mais : como === 'bebeu' ? th.beber : th.conter;
+  const t0 = como === 'seguiu' ? th.mais : como === 'bebeu' ? th.beber : th.conter;
+  const t = typeof t0 === 'function' ? t0(st) : t0;   // v3.6: o desfecho pode depender do estado (o Cap. V jogado ou não)
   listaDe(t).forEach((x) => { txt.insertAdjacentHTML('beforeend', pHTML(sub(tr(x)), (novo ? 'novo ' : '') + (como === 'seguiu' ? 'pensado' : como === 'bebeu' ? 'gole' : ''))); });
   if (novo) panel.scrollTop = panel.scrollHeight;
 }
@@ -618,7 +619,7 @@ function render(dir = 1) {
   let portao = false;
   if (cena) $('#cena').onclick = () => verCena(cena);
   let livre = true;
-  if (p.escolha) livre = renderEscolha(p);
+  if (p.escolha && !(p.escolha.se && !p.escolha.se(st))) livre = renderEscolha(p);   // v3.6: escolha inteira condicional
   if (p.dialogo) livre = renderDialogo(p);
   if (p.minijogo) livre = renderMinijogo(p);
   if (p.abertura) livre = renderAbertura(p);
@@ -830,7 +831,7 @@ function renderMinijogo(p) {
 // ---------------------------------------------------------------- navegação
 function irProxima() {
   const p = P[st.i];
-  if (p && p.escolha && !st.escolhas[p.escolha.id] && !p._revelado) { p._revelado = true; setNext(false); abreEscolha(p); box.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); return; }
+  if (p && p.escolha && !(p.escolha.se && !p.escolha.se(st)) && !st.escolhas[p.escolha.id] && !p._revelado) { p._revelado = true; setNext(false); abreEscolha(p); box.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); return; }
   cuesPend.forEach((c) => c.tocar()); cuesPend = [];
   if (p && p.aoSair && !st.feitos['out:' + p.id]) { st.feitos['out:' + p.id] = 1; p.aoSair(st); }
   if (p && p.fim) return resumo();
