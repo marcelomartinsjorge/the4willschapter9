@@ -181,7 +181,7 @@ window.LIVRO = {
   cantil: 4,
   odreSo: (st) => st.escolhas.odre === 'vinho',   // o odre só aparece no topo se Aheryn levou vinho dos Atracadouros
   limiteSobrio: 1,
-  proximo: { titulo: 'Capítulo X', tituloEn: 'Chapter X', url: '' },
+  proximo: { titulo: 'Capítulo X', tituloEn: 'Chapter X', url: 'https://marcelomartinsjorge.github.io/the4willschapter10/' },
   revelaUrl: 'https://marcelomartinsjorge.github.io/the4willschapter8/',   // o cartão da Laura na tela final leva ao Cap. VIII
 
   inicio: (st) => {
