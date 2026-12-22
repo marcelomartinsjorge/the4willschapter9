@@ -8,6 +8,21 @@
    cena precisa de som, toca uma reserva sintetizada).
    O roteiro vem de window.LIVRO (capitulo9.js); os jogos, de window.JOGOS9.
    ========================================================================== */
+// v3.8 (do Cap. V v2615) · app fora da tela: o relógio e os temporizadores dos jogos e da narração congelam e continuam de onde pararam
+(() => {
+  const real = performance.now.bind(performance), raf = window.requestAnimationFrame.bind(window), setT = window.setTimeout.bind(window), clrT = window.clearTimeout.bind(window);
+  let fora = 0, desde = document.hidden ? real() : null, seq = 1e6; const vivos = new Map();
+  const agora = () => (desde != null ? desde : real()) - fora;
+  try { performance.now = agora; } catch (e) { return; }
+  window.requestAnimationFrame = (cb) => raf(() => cb(agora()));   // o quadro usa o mesmo relógio que o jogo
+  const arma = (id, o) => { o.ini = real(); o.nat = setT(() => { vivos.delete(id); o.fn(...o.args); }, o.resta); };
+  window.setTimeout = (fn, ms, ...args) => { if (typeof fn !== 'function') return setT(fn, ms); const id = ++seq, o = { fn, args, resta: Math.max(0, +ms || 0), nat: null, ini: 0 }; vivos.set(id, o); if (desde == null) arma(id, o); return id; };
+  window.clearTimeout = (id) => { const o = vivos.get(id); if (o) { clrT(o.nat); vivos.delete(id); } else clrT(id); };
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) { if (desde == null) { desde = real(); vivos.forEach((o) => { clrT(o.nat); o.resta = Math.max(0, o.resta - (desde - o.ini)); }); } }
+    else if (desde != null) { fora += real() - desde; desde = null; vivos.forEach((o, id) => arma(id, o)); }
+  });
+})();
 (() => {
 'use strict';
 const L = window.LIVRO, CFG = window.CHAPTER_CONFIG || {}, CODEX = CFG.codex || {}, ZONES = Object.assign({}, CFG.zones || {}, L.zonas || {});
@@ -16,10 +31,11 @@ const $ = (s, r = document) => r.querySelector(s);
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const H264 = !!document.createElement('video').canPlayType('video/mp4; codecs="avc1.42E01E"');
 const vsrc = (u) => (H264 || !/\.mp4$/.test(u) ? u : u.replace(/\.mp4$/, '.webm'));
-const SAVE_KEY = 'livro_' + L.id;
+const T9 = !!window.__TESTE9;   // ?teste=1: a gaveta que leva direto a cada jogo, com salvamento à parte e sem estatística
+const SAVE_KEY = 'livro_' + L.id + (T9 ? '_teste' : '');
 let LANG = 'en'; try { LANG = localStorage.getItem('livro_lang') || 'en'; } catch (e) {}
 const EN = window.LIVRO_EN || {};
-const tr = (t) => (LANG === 'en' && t != null ? (EN[t] != null ? EN[t] : t) : t);
+const tr = (t) => { return LANG === 'en' && t != null ? (EN[t] != null ? EN[t] : t) : t; };
 const UI = window.LIVRO_UI;
 const U = (k) => UI[LANG][k];
 
@@ -135,6 +151,15 @@ const A = {
 const bgWrap = $('#bg');
 let bgKey = '';
 const resolveFundo = (p) => (st.fundoPag && st.fundoPag[p.id]) || (typeof p.fundo === 'function' ? p.fundo(st) : p.fundo);
+// v3.8 · onde está o assunto de cada imagem (0 a 1, na largura e na altura). No celular, o recorte segue o assunto; no computador vale o foco de sempre
+const ASSUNTO = { 'mar-noite-barco': [.27, .6], 'barco-amanhecer': [.36, .4], kaimana: [.68, .4], 'navio-redom': [.6, .5], 'navio-besta': [.5, .4], oyelu: [.3, .35], 'barco-cais': [.5, .5], 'estrada-picos': [.58, .55], 'coluna-tacets': [.45, .5], 'crista-vale': [.52, .5], 'batalha-longe': [.37, .4], 'eclipse-longe': [.5, .3], 'vale-tarde': [.45, .6], ikk: [.27, .35], campo: [.45, .5], 'gup-kronk': [.6, .35], 'aheryn-ajoelhado': [.48, .4], 'mesa-figuras': [.5, .35], 'vontade-aelith': [.5, .25], 'vontade-korath': [.48, .25], 'vontade-thrym': [.5, .3], 'vontade-vespera': [.62, .25], 'kronk-respira': [.4, .45], 'aheryn-poco': [.68, .35], 'kronk-come': [.5, .35], 'ikk-crias': [.36, .35], 'poco-grupo': [.4, .5], partida: [.55, .4], 'zumbido-longe': [.76, .4] };
+function focoCel(f, el) {
+  const pe = matchMedia('(max-width: 820px) and (orientation: portrait)').matches, dt = matchMedia('(max-height: 480px) and (orientation: landscape)').matches, base = f.foco || '50% 40%';
+  const nome = f.img && f.img.split('/').pop().replace('.jpg', ''), a = !f.video && !f.clip && ASSUNTO[nome]; let pos = base;
+  if ((pe || dt) && a) { const w = pe ? innerWidth : innerWidth * .48, h = pe ? innerHeight * .62 : innerHeight, vis = Math.min(1, w / h / 1.79), x = vis < 1 ? clamp((a[0] - vis / 2) / (1 - vis), 0, 1) : .5; pos = (x * 100).toFixed(0) + '% ' + (a[1] * 100) + '%'; }
+  if (el.tagName === 'VIDEO') el.style.objectPosition = pos; else el.style.backgroundPosition = pos;
+}
+addEventListener('resize', () => { const f = typeof P !== 'undefined' && P[st.i] && resolveFundo(P[st.i]), el = document.querySelector('#bg .bgl.on .img'); if (f && el) focoCel(f, el); });
 function setFundo(f) {
   if (!f) return; const key = JSON.stringify(f); if (key === bgKey) return; bgKey = key;
   const layer = document.createElement('div');
@@ -148,6 +173,7 @@ function setFundo(f) {
     v.style.objectPosition = f.foco || '50% 40%'; v.className = 'img';
     if (f.img) v.poster = f.img; layer.appendChild(v); v.play().catch(() => {});
   } else { const im = document.createElement('div'); im.className = 'img'; im.style.backgroundImage = `url("${src}")`; layer.appendChild(im); }
+  { const im = layer.querySelector('.img'); if (im && !f.retrato) focoCel(f, im); }
   bgWrap.appendChild(layer);
   document.body.classList.toggle('lado-dir', f.lado === 'dir');
   Clima.set(f.clima || null);
@@ -500,6 +526,7 @@ function aberturaGole(p) {
 
 // ---------------------------------------------------------------- estatísticas (Supabase)
 function registrar(escolha, opcao) {
+  if (T9) return;
   fetch(`${SUPA.url}/rest/v1/livro_escolhas?on_conflict=sessao,capitulo,escolha`, {
     method: 'POST', headers: { apikey: SUPA.key, 'Content-Type': 'application/json', Prefer: 'resolution=ignore-duplicates,return=minimal' },
     body: JSON.stringify({ capitulo: L.id, escolha: String(escolha).slice(0, 40), opcao: String(opcao).slice(0, 40), sessao: st.sessao }),
@@ -799,8 +826,18 @@ function verCena(src) {
 // ---------------------------------------------------------------- minijogos (window.JOGOS9)
 let overlay = $('#mg');
 function renovaOverlay() { const n = overlay.cloneNode(false); n.className = ''; n.innerHTML = ''; overlay.replaceWith(n); overlay = n; }
-function abreOverlay(cls) { renovaOverlay(); overlay.className = 'show ' + cls; document.body.classList.add('mg-on'); desenhaCantil(); return overlay; }
-function fechaOverlay() { renovaOverlay(); document.body.classList.remove('mg-on'); desenhaCantil(); }
+// v3.8: com um jogo aberto o vídeo do fundo para; com o app fora da tela, param os vídeos e o som, e tudo volta de onde estava
+const fundoVideos = (toca) => document.querySelectorAll('#bg video').forEach((v) => { if (toca) v.play().catch(() => {}); else v.pause(); });
+let videosJogo = [];
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { fundoVideos(false); videosJogo = [...document.querySelectorAll('video')].filter((v) => !v.closest('#bg') && !v.paused && !v.ended); videosJogo.forEach((v) => v.pause()); if (A.ctx && A.ctx.state === 'running') A.ctx.suspend().catch(() => {}); }
+  else { if (!document.body.classList.contains('mg-on')) fundoVideos(true); videosJogo.forEach((v) => { if (v.isConnected) v.play().catch(() => {}); }); videosJogo = []; if (A.ctx && A.on && A.ctx.state === 'suspended') A.ctx.resume().catch(() => {}); }
+});
+// v3.8 (M3): no celular em pé, a imagem e o vídeo vão até o painel, mesmo quando o texto é curto
+{ const mede = () => { const r = panel.getBoundingClientRect(); document.documentElement.style.setProperty('--faixa', Math.max(innerHeight * .62, r.height ? r.top + 28 : 0).toFixed(0) + 'px'); };
+  if (window.ResizeObserver) new ResizeObserver(mede).observe(panel); addEventListener('resize', mede); mede(); }
+function abreOverlay(cls) { fundoVideos(false); renovaOverlay(); overlay.className = 'show ' + cls; document.body.classList.add('mg-on'); desenhaCantil(); return overlay; }
+function fechaOverlay() { renovaOverlay(); document.body.classList.remove('mg-on'); desenhaCantil(); if (!document.hidden) fundoVideos(true); }
 // o que os jogos recebem: idioma, áudio, estado, tradução e as ferramentas do livro
 const ctxJogo = (p) => ({ lang: LANG, A, st, tr, U, p, paras, mudaLuz, beber, sobrio, toast: (t) => toast(tr(t)), registrar, salvar, esc, linkify, vsrc, L, narrate: (n, fila) => { if (A.ctx && A.on) A.narrate(vozUrl(n), null, fila); },
   // a instrução do jogo, como ícone no centro (some no primeiro toque)
@@ -858,6 +895,7 @@ panel.addEventListener('touchend', (e) => {
 
 // ---------------------------------------------------------------- resumo final (estilo Telltale)
 function guardaEstado() {
+  if (T9) return;   // o teste não mexe no que os outros capítulos leem
   try {
     const todos = JSON.parse(localStorage.getItem('aqv_estado') || '{}');
     todos.v = 1;
@@ -901,6 +939,7 @@ function calculaPontos() {
   return st.pontos;
 }
 async function enviaPontos(pt) {
+  if (T9) return null;
   const j = jogadorId(); if (!j) return null;
   const rpc = (cap, pontos, detalhes) => fetch(`${SUPA.url}/rest/v1/rpc/livro_salva_pontos`, {
     method: 'POST', headers: { apikey: SUPA.key, 'Content-Type': 'application/json' },

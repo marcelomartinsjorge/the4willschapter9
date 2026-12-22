@@ -1,6 +1,6 @@
-# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v3.6)
+# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v3.9)
 
-*14/dez/2026 · v3.6: interatividade com o Prompt Mestre v8 (ver §0.11). 3/dez · v3.5: os seus textos de a02, e01, f02, do codex Verthane e do campo, a nova `fio-2` e a imagem do Verthane (ver §0.10). v3.4: os seus ajustes de 3/dez e os pontos 1, 2, 3 e 5 do parecer da IA (ver §0.9). v3.3: as três dublagens refeitas (`b03-esperar`, `e02-pano`, `e03-borda`). v3.2: todas as mídias entregues integradas ao pacote. v3.1: conferida a voz do Aheryn contra a da Laura no Cap. VIII (ver §0.8). v3: refeita com a sua revisão do capítulo inteiro (ver §0.3). Antes: v2 (ajustes dos Caps. I, III e VI) e v1 (a partir do `CAP9_AHERYN_BRIEFING_E_ESTRUTURA_v3.md`, com o Cap. VIII e o Cap. V). Nada aqui é aprovado: é a versão para você validar o texto antes de gerar as mídias.*
+*22/dez/2026 · v3.9: clareza, celular, os três jogos refeitos e o número 3 (ver §0.12). 14/dez · v3.6: interatividade com o Prompt Mestre v8 (ver §0.11). 3/dez · v3.5: os seus textos de a02, e01, f02, do codex Verthane e do campo, a nova `fio-2` e a imagem do Verthane (ver §0.10). v3.4: os seus ajustes de 3/dez e os pontos 1, 2, 3 e 5 do parecer da IA (ver §0.9). v3.3: as três dublagens refeitas (`b03-esperar`, `e02-pano`, `e03-borda`). v3.2: todas as mídias entregues integradas ao pacote. v3.1: conferida a voz do Aheryn contra a da Laura no Cap. VIII (ver §0.8). v3: refeita com a sua revisão do capítulo inteiro (ver §0.3). Antes: v2 (ajustes dos Caps. I, III e VI) e v1 (a partir do `CAP9_AHERYN_BRIEFING_E_ESTRUTURA_v3.md`, com o Cap. VIII e o Cap. V). Nada aqui é aprovado: é a versão para você validar o texto antes de gerar as mídias.*
 
 **Como ler:** a Parte 0 resume as decisões e os jogos; a **Parte 1** é o capítulo inteiro, página por página, na ordem do jogo, com o inglês embaixo de cada linha (o inglês é o original e é o que vai para a dublagem); a **Parte 2**, no fim, tem todos os prompts de imagem, vídeo, som e dublagem, cada um com a página em que entra.
 
@@ -56,7 +56,7 @@
 11. **O odre:** só existe se ele levar vinho de cacto (4 goles). Beber ajuda a ficar apagado no compasso e custa detalhe.
 12. **Nomes:** Kaimana (a Meré, a mesma do terceiro ano no mar), Oyelu (a Queimada que vende água), **Ouro Molhado**, a fonte de Kesh e **Rruk** (o velho, quando não é o Tukk).
 13. **O ouro vem das Merés.** Com a trégua entre a Orla e Redom, nenhum dos dois afunda o outro: menos naufrágio, menos ouro.
-14. **Redom:** velas e bandeiras **vermelhas**; a moeda tem a espada de Redom, sem cor. Os navios levam soldados ao sul e voltam vazios para buscar mais (é a coluna dos dois mil).
+14. **Redom:** velas e bandeiras **vermelhas**; a moeda tem a espada de Redom, sem cor. Os navios levam soldados ao sul, para patrulhar a Orla depois da trégua. **Não são** a coluna dos dois mil, que vai por terra com a Laura.
 15. **Kronk volta sem mudança visível.**
 
 ### 0.3 O que mudou com a sua revisão (v3)
@@ -78,19 +78,19 @@
 | Abertura | intertítulo | Os vinte e um anos no mar: os pensamentos acendem a Luz ano a ano | Abertura jogável (toque por ano) |
 | I · O Sal | “Quem mora na água não deixa pegada.” (ditado das Merés) | O barco sem nome; Kaimana e as quatro moedas; o rumor da Madrinha; o barco fantasma; o navio de Redom e, para quem fica aceso, a besta e a onda | — |
 | II · Ouro Molhado | “O sol come quem não paga.” | Os Atracadouros; meditar antes do cais; Oyelu, Redom que bebe, os homens de pedra; o barco; o odre | — |
-| III · O Compasso | inscrição das Cidades-Espelho | Ouvir com o corpo inteiro; a fila sem fim; três noites seguindo; da crista, a Pira e Redom | **O compasso** |
+| III · O Compasso | inscrição das Cidades-Espelho | Ouvir com o corpo inteiro; a fila sem fim; as noites seguindo; da crista, a Pira e Redom | **O compasso** |
 | IV · A Boca Seca Bebe | as crônicas da Capital | A batalha de longe; o eclipse sem aviso; a espera e “Desci.”; Ikk; o campo; o choro de Gup | **Ler o campo** |
 | V · Por Trás da Existência | louvor, 4º verso | O propósito; o motivo; a luz toda; o jogo; a mesa; as Quatro Vontades, uma por página; o Kronk respira | **Por trás da existência** |
 | VI · A Brasa | louvor, 2º verso | O cabelo branco e o zumbido; “VELHO MORTO FICAR VIVO?”; o recado de Hessa; “KRONK SER KRONK”; o norte pelo atalho; a partida | — |
 
 39 páginas (a03b só aparece numa rota), cerca de 30 a 40 minutos.
 
-### 0.5 Os jogos
-**O compasso** (Pensamento, ao contrário) · *Fantasia:* seguir centenas de Tacets de noite sem ser visto. *Ação:* segurar para se concentrar e ouvir, soltar para esvaziar a cabeça, escolher o lado na bifurcação. *O que faz pensar:* quanto mais ele se concentra, mais claro fica de que lado vem o compasso, e mais a luz sobe; quando um deles brilha na fila, é preciso já estar abaixo da linha. O som do jogo já é “um, dois, três e o silêncio”. *Falha:* visto, o compasso quebra para quatro, ele se deita esvaziando a cabeça e recomeça só aquela bifurcação. **Sem prazo escondido** (v3.4): quem demora na bifurcação continua ouvindo, mas outros Tacets da fila vão olhando para trás, sempre com o brilho de aviso antes. Seis bifurcações, de 1 a 2 minutos.
+### 0.5 Os jogos (refeitos na v3.9)
+**O compasso** · *Fantasia:* seguir centenas de Tacets de noite sem ser visto. Dos dois lados vem um som: os Tacets andam três passos e fazem um silêncio; o eco das dunas não faz silêncio. *Ação:* segurar para ouvir (e a luz cresce na areia até a crista), soltar quando os olhos de um deles brilham, tocar no lado certo. Os quatro pontos de cada lado mostram o mesmo a quem joga sem som. São cinco dunas; na última, os passos param de repente. *Falha:* visto, o compasso quebra para quatro, ele se deita e recomeça só aquela duna.
 
-**Ler o campo** (Olhar) · *Fantasia:* ler os mortos com a última luz do dia. *Ação:* tocar em oito pontos da imagem, com seis olhares (cinco com vinho), e depois dizer o que entendeu em duas perguntas (de que lado lutaram os Tacets; por que não tocaram a conjuradora). **Depois de cada resposta certa** (v3.4), ele aponta qual dos indícios que leu mostra aquilo; vale qualquer um que sustente a conclusão, e há “Não sei dizer”. Se não tiver lido nenhum indício útil, segue no palpite, sem castigo. Na resposta errada, volta à cabeça um indício que ele leu e que a contradiz. *Falha:* não há; errar faz o Aheryn olhar de novo e corrigir.
+**Ler o campo** · *Fantasia:* ler os mortos com a última luz do dia. O sol dá quatro olhares (três com vinho). Depois ele pode acender a própria luz e olhar mais, mas o tempo passa e o Kronk esfria. No fim, duas perguntas, cada uma com a prova. *O que pesa:* até 3 olhares, a pele do Kronk ainda está quente e o último jogo fica mais fácil; 4 ou 5, normal; 6 ou mais, a pele esfriou e o último jogo fica mais duro. *Falha:* não há.
 
-**Por trás da existência** (Momento único, o ápice) · cinco fases, cada uma com o cartão de instrução e a voz do Aheryn: **1. Segurar a brasa** (a luz dentro da faixa que anda) · **2. O hino rasga** (os sinais Lúmae; o sinal dos Tacets tira um pedaço) · **3. Ceder** (segurar e soltar na batida do choro do Gup) · **4. A mesa** (quatro raias, uma por cadeira: nas duas vivas os sinais caem rápidos; nas duas apagadas eles esperam, e tocá-los dispara os lampejos da Madrinha e do Maior) · **5. O pulso** (tudo junto; o último gesto é soltar na batida do ronco: GRRUM). Música: a faixa que você mandou (`fio-musica.mp3`), que abaixa sempre que entra uma voz ou um lampejo. Os lampejos ficam na tela até o jogador tocar. *Falha:* a brasa escorrega e a fase recomeça, com janelas 10% maiores a cada derrota, até três. Cerca de 2:30 a 3:00.
+**Por trás da existência** · cinco momentos, cinco verbos: **1. sustentar** a brasa entre dois anéis · **2. repetir** o verso, pulando o sinal de bronze · **3. ceder** no choro do Gup · **4. seguir** os fios embaraçados até quem os segura (os Tacets, a lama, a brasa do Kronk) · **5. puxar** o Kronk entre os puxões da coisa grande, e soltar no GRRUM. *Falha:* a brasa escorrega e só aquele momento recomeça, um pouco mais fácil.
 
 ### 0.6 O que o capítulo grava para o Cap. X (`aqv_estado.cap9`)
 `barco` (vender, afundar, amarrar), `odre`, `motivo` (pergunta, afeto, chega), `kronkSabe` (tudo, fio, nada; na v3.2 o valor do meio era `fogo`), `disseNome`, `recadoHessa`, `ikkViuLuz`, `deuAgua`, `gelo` (Kaimana, Oyelu), `navioViu` (o barco fantasma e a besta), `madrinhaRumor`, `tentouDescer`, `viu` (o que olhou na batalha), a Luz final, o temperamento e os resultados dos jogos. Fixos: o cabelo branco, o zumbido, Dorgh morto, Ikk viva.
@@ -173,6 +173,15 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
 - **Avisos na voz do Aheryn**, sem "vai lembrar": "Kaimana mergulhou sorrindo.", "Redom viu o barco.", "Oyelu encostou o gelo na nuca e fechou os olhos.", "Kronk parou de mastigar.", "Kronk voltou à carne sem olhar para mim.", e três novos ("Ikk bebeu olhando para mim.", "Kronk repetiu o nome, errado.", "O pequeno guardou o som."). Dez momentos com aviso no capítulo.
 - Motor: uma escolha inteira pode depender do estado (`escolha.se`), e o desfecho de um pensamento pode variar com o estado.
 
+### 0.12 O que mudou na v3.9 (22/dez)
+Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e aplicado. Nenhuma fala gravada mudou.
+- **Clareza (C1 a C14):** a coluna passou pela Oyelu há quatro dias; na rota B do VIII a conjuradora luta e morre no fundo do poço seco; os Tacets olham para o nascente; a água para de se erguer quando ela cai; a frase dos velhos ele ouviu muitas vezes; o nome, sílaba por sílaba; o Kronk come numa ordem só e põe a mão na barriga; o diário na data certa; o aviso da Kaimana; o pescoço é do Kronk; quem ergue a besta; “naquela noite”; botões na voz dele; a água da Ikk conforme o que ele levou e disse.
+- **O número 3 (N1 a N8):** de 21 textos para os que são fato: o compasso, o terceiro ano, a terceira cadeira.
+- **Os três jogos (J1 a J3):** ver §0.5.
+- **O Tinido:** no pensamento “Golpes limpos.”, ele agora lembra o Tinido pelo nome.
+- **Computador (M1):** o painel foi para a direita em `a01`, `e01` e `f03`.
+- **Tela final (T1):** cinco escolhas e quatro notas.
+- **Consertos:** o cais (`b01`) não trava mais; tudo pausa com a tela bloqueada; o segundo dedo não solta a luz; no celular em pé o texto cobre no máximo 55% da tela.
 
 ---
 
@@ -207,8 +216,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
   - *EN:* The third year. A Meré came up beside the boat to see what was shining. The Merés, like the Verthane, are among the peoples I have known least in more than a century of life. I wanted to study her, to talk to her, and even so I stayed still all night. So did she.
 - O sétimo ano. Deixei a cabeça trabalhar do anoitecer ao amanhecer, e a luz ficou acesa a noite inteira, a primeira noite assim desde a minha partida da Pira. Nada aconteceu.
   - *EN:* The seventh year. I let my head work from dusk to dawn, and the light stayed on the whole night, the first night like that since I left the Pyre. Nothing happened.
-- *(este ano a Luz cai antes de subir)* O décimo segundo ano. Uma tempestade me jogou de volta na costa. Passei três dias escuro, deitado no barco, até a maré me levar de volta para o meio do mar.
-  - *EN:* The twelfth year. A storm threw me back onto the coast. I spent three days dark, lying in the boat, until the tide carried me back out to the open sea.
+- *(este ano a Luz cai antes de subir)* O décimo segundo ano. Uma tempestade me jogou de volta na costa. Passei dias escuro, deitado no barco, até a maré me levar de volta para o meio do mar.
+  - *EN:* The twelfth year. A storm threw me back onto the coast. I spent days dark, lying in the boat, until the tide carried me back out to the open sea.
 - O décimo sexto ano. Passou o primeiro navio de Redom, longe, de vela vermelha. Eu não esperava ver um deles naquela parte do mundo, que era dos Queimados e do povo da Orla. Só de pensar nisso as mãos acenderam, mas o navio estava longe demais para notar uma luz pequena num barco pequeno.
   - *EN:* The sixteenth year. The first Redom ship went by, far off, under a red sail. I had not expected to see one of theirs in that part of the world, which belonged to the Burned and to the Shore folk. Just thinking about it lit my hands, but the ship was too far away to notice a small light on a small boat.
 - O vigésimo primeiro ano. A mesma paisagem, a mesma solidão. Os pensamentos vinham como as ondas, sem controle, e com eles as perguntas velhas: por que eu me recuso a morrer, se é para viver assim? Eu brilhava como um farol no meio do mar.
@@ -271,7 +280,7 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
 **Diálogo · rodada kaimana1**
 - — Poucas moedas. Não tem mais guerra em cima da água. Nada desce.
   - *EN:* — Few coins. No more war on top of the water. Nothing comes down.
-- **[gelo]** Fazer o gelo assim mesmo. *(EN: Make the ice anyway.)* · _tom ternura · aviso: “Kaimana mergulhou sorrindo.” · flag gelo_kaimana_
+- **[gelo]** Fazer o gelo assim mesmo. *(EN: Make the ice anyway.)* · _tom ternura · aviso: “Kaimana encostou o gelo no rosto e sorriu.” · flag gelo_kaimana_
 -   → Concentrei-me e pedi ao frio que congelasse o ar e tomasse forma em minhas mãos. O gelo nasceu na minha palma, do tamanho de um punho, e ela o pegou com as duas mãos e o encostou no rosto. Ela amava essa sensação. Às vezes eu me sentia explorando a Meré, mas imaginava que aquilo devia ser muito prazeroso para ela e para os seus pares.
   - *EN:* I concentrated and asked the cold to freeze the air and take shape in my hands. The ice was born in my palm, the size of a fist, and she took it in both hands and held it to her face. She loved that feeling. Sometimes I felt I was exploiting the Meré, but I imagined it must be very pleasurable to her and to her kind.
 - **[preco]** “Quatro moedas compram quatro dias de água. O gelo custa cinco.” *(EN: “Four coins buy four days of water. The ice costs five.”)* · _tom ironia_
@@ -303,8 +312,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
 #### a03 · escolha
 *imagem `navio-redom` · som de fundo `mar`*
 
-- À tarde passou um navio de Redom, mais perto do que qualquer outro tinha passado. Era a terceira vela vermelha daquela semana. Quando cheguei ao mar, não se via nenhuma.
-  - *EN:* In the afternoon a Redom ship went by, closer than any had come before. It was the third red sail that week. When I first came to the sea, there were none to be seen.
+- À tarde passou um navio de Redom, mais perto do que qualquer outro tinha passado. Era a quinta vela vermelha daquela semana. Quando cheguei ao mar, não se via nenhuma.
+  - *EN:* In the afternoon a Redom ship went by, closer than any had come before. It was the fifth red sail that week. When I first came to the sea, there were none to be seen.
 - Os homens no convés cantavam. Não ouvi a letra. Vi os remos subirem todos ao mesmo tempo e lembrei de uma coisa que tinha pensado no deserto, num tempo em que eu era mais feliz: nada vivo anda no mesmo passo se não houver alguém gritando com ele.
   - *EN:* The men on deck were singing. I could not hear the words. I saw the oars rise all at the same moment and remembered something I had thought in the desert, at a time when I was happier: nothing alive moves in step unless someone is shouting at it.
 
@@ -319,8 +328,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
 #### a03b · diálogo
 *imagem `navio-besta` · som de fundo `mar`*
 
-- Depois ergueu uma besta e mirou em mim.
-  - *EN:* Then he raised a crossbow and aimed it at me.
+- O que me media ergueu uma besta e mirou em mim.
+  - *EN:* The one sizing me up raised a crossbow and aimed it at me.
 - — Que porra é você? O que um velho que brilha está fazendo sozinho num barco desses, no meio do mar?
   - *EN:* — What the hell are you? What is a glowing old man doing alone in a tub like that, out in the middle of the sea?
 
@@ -376,8 +385,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
 #### b02 · diálogo
 *imagem `oyelu` · som de fundo `porto`*
 
-- Oyelu vende água e carne na ponta do terceiro cais. É velha, tem os braços riscados de cicatrizes de brasa do pulso ao ombro, uma para cada inimigo cujo sangue deu ao sol, e me cobra o dobro do que cobra dos outros desde o primeiro ano.
-  - *EN:* Oyelu sells water and meat at the end of the third pier. She is old, her arms are scored with brand scars from wrist to shoulder, one for each enemy whose blood she has given to the sun, and she has charged me double what she charges anyone else since the first year.
+- Oyelu vende água e carne na ponta do último cais. É velha, tem os braços riscados de cicatrizes de brasa do pulso ao ombro, uma para cada inimigo cujo sangue deu ao sol, e me cobra o dobro do que cobra dos outros desde o primeiro ano.
+  - *EN:* Oyelu sells water and meat at the end of the last pier. She is old, her arms are scored with brand scars from wrist to shoulder, one for each enemy whose blood she has given to the sun, and she has charged me double what she charges anyone else since the first year.
 - Nunca reclamei, e ela nunca deixou de cobrar. Em vinte anos, foi o mais perto que cheguei de ter uma conhecida.
   - *EN:* I never complained, and she never stopped charging. In twenty years, it was the closest I came to having an acquaintance.
 - *(só se: (st) => tomDom(st) === 'ironia')* — Vinte anos, e ainda acha graça de tudo.
@@ -388,8 +397,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
   - *EN:* — Twenty years, and you never once smiled at me.
 - *(só se: (st) => tomDom(st) === 'curiosidade')* — Vinte anos, e ainda pergunta o que não é da sua conta.
   - *EN:* — Twenty years, and you still ask what is none of your business.
-- *(só se: flag desceu_aceso)* Ela olhou para os meus braços acesos, depois para o meu rosto, e cobrou o triplo.
-  - *EN:* She looked at my lit arms, then at my face, and charged triple.
+- *(só se: flag desceu_aceso)* Ela olhou para os meus braços acesos, depois para o meu rosto, e cobrou mais ainda.
+  - *EN:* She looked at my lit arms, then at my face, and charged even more.
 - *(só se: flag navio_viu)* — Ouro Molhado. Os de Redom falam de um fantasma no mar. — Ela cuspiu de lado. — Falam com medo. Gosto disso.
   - *EN:* — Wet Gold. The Redom men talk about a ghost out at sea. — She spat to one side. — They talk about it scared. I like that.
 
@@ -407,8 +416,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
   - *EN:* I asked the water in the skin for cold, and it came grudgingly, because everything there is fire. She touched the ice with a fingertip and pulled it back quickly, then touched it again. She did not charge for the meat.
 
 **Diálogo · rodada oyelu2**
-- — A coluna de Redom passou faz um mês. Dois mil, dos fortes. Beberam a fonte de Kesh até a lama e não pediram. Beberam como se tudo fosse deles.
-  - *EN:* — Redom’s column came through a month ago. Two thousand, strong ones. They drank Kesh’s spring down to the mud and did not ask. They drank as if all of it were theirs.
+- — A coluna de Redom passou faz quatro dias. Dois mil, dos fortes. Beberam a fonte de Kesh até a lama e não pediram. Beberam como se tudo fosse deles.
+  - *EN:* — Redom’s column came through four days ago. Two thousand, strong ones. They drank Kesh’s spring down to the mud and did not ask. They drank as if all of it were theirs.
 - **[aliados]** “Vocês são homens, eles também. Nunca pensaram em fazer um acordo com eles?” *(EN: “You are men, and so are they. Did you never think of making some agreement with them?”)* · _tom curiosidade_
 -   → — Eles rezam para um homem de ferro e uma mulher de balança. Nós damos sangue ao sol. — Ela mostrou os braços. — Para Redom, isto aqui é coisa de bicho. E nós trocamos com os Grakh. Quem vende ao Grakh, para Redom, é Grakh.
   - *EN:* — They pray to a man of iron and a woman with scales. We give blood to the sun. — She showed me her arms. — To Redom, this is animal business. And we trade with the Grakh. Whoever sells to the Grakh, to Redom, is Grakh.
@@ -534,16 +543,16 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
 - *(varia conforme o estado; uma das versões abaixo)*
 - ↳ Uma vez um deles virou o rosto para trás e me achou aceso. O compasso quebrou para quatro, e eu me deitei na areia, esvaziando a cabeça, até ele voltar ao três.
   - *EN:* Once one of them turned its face back and found me lit. The count broke into four, and I lay in the sand, emptying my mind, until it went back to three.
-- ↳ Segui-os por três noites, sempre a uma duna de distância, e nenhum deles virou o rosto para mim.
-  - *EN:* I followed them for three nights, always a dune behind, and not one of them turned its face toward me.
+- ↳ Segui-os noite após noite, sempre a uma duna de distância, e nenhum deles virou o rosto para mim.
+  - *EN:* I followed them night after night, always a dune behind, and not one of them turned its face toward me.
 - ↳ Perdi-os em duas bifurcações e só os achei pelas pegadas, antes que o vento as apagasse.
   - *EN:* I lost them at two forks and found them again only by their footprints, before the wind could wipe them out.
 
 #### c02 · escolha
 *imagem `crista-vale` · som de fundo `deserto` · dá para beber*
 
-- Na terceira manhã os Tacets pararam numa depressão entre as dunas, todos ao mesmo tempo, e ficaram de pé, imóveis, virados para o sul.
-  - *EN:* On the third morning the Tacets stopped in a hollow between the dunes, all at the same moment, and stood there, motionless, facing south.
+- Numa manhã, os Tacets pararam numa depressão entre as dunas, todos ao mesmo tempo, e ficaram de pé, imóveis, virados para o nascente.
+  - *EN:* One morning the Tacets stopped in a hollow between the dunes, all at the same moment, and stood there, motionless, facing east.
 - Do alto da duna eu vi para onde olhavam. Adiante havia um poço com acampamentos em volta, pequenos e espalhados. O que restava da Pira. Do outro lado, vinda do rumo das Goelas, uma coluna de poeira longa e reta, de gente que marchava no passo de dois, esquerda e direita, sem repouso, que é como os homens marcham. Era Redom.
   - *EN:* From the top of the dune I saw what they were looking at. Ahead there was a well with camps around it, small and scattered. Whatever was left of the Pyre. On the far side, coming from the direction of the Gullets, a long straight column of dust, of people marching in a count of two, left and right, with no rest, which is how men march. It was Redom.
 - Eram os dois mil de que Oyelu tinha falado, e eu acreditei, daquela distância, que fossem mesmo dos fortes.
@@ -559,10 +568,10 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
 
 **Escolha · Da crista:** *(EN: From the crest:)*
 - **[descer]** Descer até a Pira e avisá-los. *(EN: Go down to the Pyre and warn them.)* · _tom ternura · flag tentou_descer_
--   → Dei três passos duna abaixo. Para que me ouvissem eu teria de chegar perto, e para chegar perto, de dia, entre dois exércitos e centenas de olhos de pedra, teria de ser outra coisa que não um Lúmae.
-  - *EN:* I took three steps down the dune. For them to hear me I would have to get close, and to get close, by day, between two armies and hundreds of stone eyes, I would have to be something other than a Lúmae.
--   → Voltei para a crista. Foram os três passos mais compridos que dei em um século.
-  - *EN:* I went back to the crest. They were the longest three steps I had taken in a century.
+-   → Desci meia duna. Para que me ouvissem eu teria de chegar perto, e para chegar perto, de dia, entre dois exércitos e centenas de olhos de pedra, teria de ser outra coisa que não um Lúmae.
+  - *EN:* I went halfway down the dune. For them to hear me I would have to get close, and to get close, by day, between two armies and hundreds of stone eyes, I would have to be something other than a Lúmae.
+-   → Voltei para a crista. Foi a meia duna mais comprida que desci em um século.
+  - *EN:* I went back to the crest. It was the longest half a dune I had gone down in a century.
 - **[ficar]** Ficar e olhar. *(EN: Stay and watch.)* · _tom frieza_
 -   → Fiquei. É o que eu sei fazer melhor: estar longe e ver.
   - *EN:* I stayed. It is what I do best: be far away and see.
@@ -586,18 +595,23 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
   - *EN:* Redom came down the crest in a charge, and the water came in the middle of it. The water of the largest well rose all at once, climbed past the height of the dunes and swallowed half the charge.
 - Água não sobe contra o próprio peso. Alguém estava conjurando, pedindo a ela, e não pedia com cortesia.
   - *EN:* Water does not rise against its own weight. Someone was conjuring, asking it, and not asking politely.
-- Os Tacets se moveram então, todos de uma vez, e o compasso que eu ouvia havia três noites quebrou para quatro. O silêncio entre os passos virou passo. Era o ataque.
-  - *EN:* Then the Tacets moved, all at once, and the count I had been hearing for three nights broke into four. The silence between the steps became a step. It was the attack.
+- Os Tacets se moveram então, todos de uma vez, e o compasso que eu tinha seguido pelas dunas quebrou para quatro. O silêncio entre os passos virou passo. Era o ataque.
+  - *EN:* Then the Tacets moved, all at once, and the count I had followed across the dunes broke into four. The silence between the steps became a step. It was the attack.
 
 **Escolha · De tão longe, Aheryn olha para:** *(EN: From so far off, Aheryn watches:)*
 - **[bronze]** Os Tacets. *(EN: The Tacets.)* · _tom curiosidade · flag viu_bronze_
 -   → Desceram a duna contra a linha de Redom sem desviar um passo. Passaram ao lado dos acampamentos da Pira sem se virar para eles. E a linha de Redom, que dali era um risco escuro na areia, começou a se dobrar.
   - *EN:* They went down the dune against Redom’s line without turning a step aside. They passed beside the Pyre’s camps without turning toward them. And Redom’s line, which from there was a dark stroke on the sand, began to bend.
 - **[agua]** A água. *(EN: The water.)* · _tom curiosidade · riscada se: (st) => (st.turvo || 0) <= 1 · flag viu_conjuradora_
--   → No alto da crista, onde a água tinha batido, uma figura pequena girava os braços, e a água girava com ela, em cordas, em chicotes, derrubando a gente de Redom aos dez. Em mais de um século, eu não tinha visto conjuradora com tanto domínio da concentração.
+-   → *(varia conforme o estado; uma das versões abaixo)*
+-   → ↳ No alto da crista, onde a água tinha batido, uma figura pequena girava os braços, e a água girava com ela, em cordas, em chicotes, derrubando a gente de Redom aos dez. Em mais de um século, eu não tinha visto conjuradora com tanto domínio da concentração.
   - *EN:* At the top of the crest, where the water had struck, a small figure was swinging her arms, and the water swung with her, in ropes, in whips, knocking down Redom’s people ten at a time. In more than a century, I had not seen a conjurer with such command of focus.
--   → E os Tacets passavam por ela, a um palmo, e não a tocavam.
+-   → ↳ E os Tacets passavam por ela, a um palmo, e não a tocavam.
   - *EN:* And the Tacets passed her, a hand’s breadth away, and did not touch her.
+-   → ↳ Dentro do poço que tinha secado, uma figura pequena girava os braços, e a água girava com ela, em cordas, em chicotes, derrubando a gente de Redom aos dez. Em mais de um século, eu não tinha visto conjuradora com tanto domínio da concentração.
+  - *EN:* Down in the well that had run dry, a small figure was swinging her arms, and the water swung with her, in ropes, in whips, knocking down Redom’s people ten at a time. In more than a century, I had not seen a conjurer with such command of focus.
+-   → ↳ E os Tacets contornavam a boca do poço, a um palmo, e não desciam até ela.
+  - *EN:* And the Tacets went around the mouth of the well, a hand’s breadth away, and did not go down to her.
 - **[grakh]** Os Grakh. *(EN: The Grakh.)* · _tom ternura · flag viu_grande_
 -   → Os Grakh subiram a duna atrás dos Tacets, entrando pelos buracos que eles abriam. Na frente ia o maior deles, e mesmo dali se via que os outros abriam caminho para ele. Lá no meio da linha de Redom, um ponto parou de lutar com os outros e foi na direção dele.
   - *EN:* The Grakh came up the dune behind the Tacets, pouring through the holes they made. At the front went the biggest of them, and even from there you could see the others making way for him. Out in the middle of Redom’s line, one point stopped fighting the others and went toward him.
@@ -623,8 +637,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
 #### d03
 *imagem `vale-tarde` · som de fundo `deserto` · 🎙 `d03-crista` 🎙 `d03-desci`*
 
-- Quando a batalha acabou, uma fila curta de soldados saiu do vale a pé, para o lado das Goelas, carregando outros nos poucos cavalos que sobravam. Daquela distância eu não podia contá-los. Eram menos de cem.
-  - *EN:* When the battle ended, a short line of soldiers left the valley on foot, toward the Gullets, carrying others on the few horses that were left. From that distance I could not count them. They were fewer than a hundred.
+- Quando a batalha acabou, a água não se ergueu mais. Quem a conjurava tinha caído. Uma fila curta de soldados saiu do vale a pé, para o lado das Goelas, carregando outros nos poucos cavalos que sobravam. Daquela distância eu não podia contá-los. Eram menos de cem.
+  - *EN:* When the battle ended, the water did not rise again. Whoever had conjured it had fallen. A short line of soldiers left the valley on foot, toward the Gullets, carrying others on the few horses that were left. From that distance I could not count them. They were fewer than a hundred.
 - Esperei o tempo de os Tacets esfriarem. Eu precisava ter certeza de que nenhum, meio quebrado, ia se levantar quando eu chegasse perto. Quando me levantei da crista, o sol já estava baixo.
   - *EN:* I waited long enough for the Tacets to cool. I had to be sure that none of them, half broken, would get up when I came near. When I rose from the crest, the sun was already low.
 - Eu já tinha esperado assim uma vez, uma noite inteira, enquanto as luzes da minha cidade se apagavam de dentro para fora. Daquela vez, quando desci, só sobravam os Tacets entre os mortos. Desta vez, não sobrava nenhum de pé.
@@ -663,14 +677,16 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
 
 **Diálogo · rodada ikk2**
 - *(varia conforme o estado; uma das versões abaixo)*
+- ↳ — Água onde?
+  - *EN:* — Water where?
 - ↳ — Velho chegar tarde.
   - *EN:* — Old one come late.
 - ↳ — Velho querer o quê?
   - *EN:* — Old one want what?
-- **[agua]** Dar a ela o odre de água. *(EN: Give her the skin of water.)* · _tom ternura · aviso: “Ikk bebeu olhando para mim.” · flag deu_agua_
+- **[agua]** Dar a ela a água que me restava. *(EN: Give her what water I had left.)* **ou, conforme a escolha anterior,** Dar a ela o odre de água. *(EN: Give her the skin of water.)* · _tom ternura · aviso: “Ikk bebeu olhando para mim.” · flag deu_agua_
 -   → Ela bebeu metade depressa demais, soluçou, e passou o resto para trás, para as crias, sem tirar os olhos de mim.
   - *EN:* She drank half too fast, hiccupped, and passed the rest back to the children, without taking her eyes off me.
-- **[perguntar]** “O que aconteceu aqui?” *(EN: “What happened here?”)* · _tom curiosidade_
+- **[perguntar]** “A água é para depois. O que aconteceu aqui?” *(EN: “The water can wait. What happened here?”)* **ou, conforme a escolha anterior,** “O que aconteceu aqui?” *(EN: “What happened here?”)* · _tom curiosidade_
 -   → — Redom vir. Pedra vir. Água vir. Maior vir. — Ela apontou o vale com a ponta da flecha. — Todo mundo morrer. Ikk ter medo.
   - *EN:* — Redom come. Stone come. Water come. Biggest come. — She pointed at the valley with the arrowhead. — Everyone die. Ikk have fear.
 - **[cala]** *(Silêncio)* · _tom frieza_
@@ -711,8 +727,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
 
 - Já era quase noite quando ouvi o choro.
   - *EN:* It was nearly night when I heard the crying.
-- Um Grakh pequeno estava agachado no meio do vale, em cima de um corpo três vezes maior que ele. Chorava como os Grakh choram, para fora, alto, com raiva, e entre um choro e outro dizia a mesma palavra.
-  - *EN:* A small Grakh was crouched in the middle of the valley, over a body three times his size. He was crying the way the Grakh cry, outward, loud, angry, and between one sob and the next he said the same word.
+- Um Grakh pequeno estava agachado no meio do vale, em cima de um corpo muitas vezes maior que ele. Chorava como os Grakh choram, para fora, alto, com raiva, e entre um choro e outro dizia a mesma palavra.
+  - *EN:* A small Grakh was crouched in the middle of the valley, over a body many times his size. He was crying the way the Grakh cry, outward, loud, angry, and between one sob and the next he said the same word.
 - — Kronk. Kronk. Kronk.
   - *EN:* — Kronk. Kronk. Kronk.
 - *(varia conforme o estado; uma das versões abaixo)*
@@ -724,8 +740,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
   - *EN:* He had fallen on his side, his face toward the tents, and the sand around him had darkened and was darkening no more. There was a deep cut behind his thigh, and his hand was still closed on the haft of a mace.
 - *(só se: (st) => esc5(st, 'dente') === 'presente')* No pescoço dele, preso numa corda, havia um dente que eu conhecia. Muito tempo antes, a mãe dele o pôs num couro diante de mim, e eu disse que ela ficasse com ele.
   - *EN:* Around his neck, tied on a cord, was a tooth I knew. Long before, his mother had set it on a hide in front of me, and I had told her to keep it.
-- *(só se: (st) => c6(st).dorghVivo !== false && aoLado(st).includes('dorgh'))* A poucos passos, de costas, com três lanças de Redom no peito, estava um Grakh de moicano preto, cicatriz comprida no rosto e o braço marcado por um golpe que tinha fechado havia muito.
-  - *EN:* A few steps away, on his back, with three Redom spears in his chest, lay a Grakh with a black mohawk, a long scar down his face and an arm marked by a blow that had closed long ago.
+- *(só se: (st) => c6(st).dorghVivo !== false && aoLado(st).includes('dorgh'))* A poucos passos, de costas, com duas lanças de Redom no peito, estava um Grakh de moicano preto, cicatriz comprida no rosto e o braço marcado por um golpe que tinha fechado havia muito.
+  - *EN:* A few steps away, on his back, with two Redom spears in his chest, lay a Grakh with a black mohawk, a long scar down his face and an arm marked by a blow that had closed long ago.
 - Era o maior Grakh que eu já tinha visto, e eu o tinha visto caber nas duas mãos de Hessa.
   - *EN:* He was the biggest Grakh I had ever seen, and I had seen him fit in Hessa’s two hands.
 - Ajoelhei do outro lado do corpo. O pequeno parou de chorar e mostrou os dentes para mim.
@@ -752,8 +768,12 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
 #### e01 · escolha
 *imagem `aheryn-ajoelhado` · som de fundo `campo` · dá para beber*
 
-- Encostei dois dedos no pescoço dele. Lá dentro, muito fundo, alguma coisa ainda batia, de longe em longe, como o último espasmo de um peixe já pescado.
-  - *EN:* I put two fingers to his throat. Inside, very deep, something was still beating, now and then, like the last twitch of a fish already caught.
+- Encostei dois dedos no pescoço do Kronk. Lá dentro, muito fundo, alguma coisa ainda batia, de longe em longe, como o último espasmo de um peixe já pescado.
+  - *EN:* I put two fingers to Kronk’s throat. Inside, very deep, something was still beating, now and then, like the last twitch of a fish already caught.
+- *(só se: (st) => (st.jogos.campo || {}).tempo === 0)* A pele ainda estava quente.
+  - *EN:* The skin was still warm.
+- *(só se: (st) => (st.jogos.campo || {}).tempo === 2)* A pele já tinha esfriado, como a areia.
+  - *EN:* The skin had already gone cold, like the sand.
 - O pequeno tinha recomeçado. Kronk. Kronk. Mais baixo, sem raiva e sem esperança, como quem bate na porta de uma casa vazia.
   - *EN:* The little one had started again. Kronk. Kronk. Quieter, without anger and without hope, like someone knocking on the door of an empty house.
 - Ali eu vi um propósito: uma chance de deixar a minha existência vazia um pouco menos vazia.
@@ -811,8 +831,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
   - *EN:* The same symmetry, the same lines beneath the skin of the forehead, the throat, the chest. But her lines were dark, translucent and unlit, and I had seen them like that before.
 - Na noite do Apagar, enquanto eu me escondia, uma figura assim andou pelas ruas da nossa cidade sem pressa nenhuma, e as luzes se apagavam em volta dela, uma a uma, de dentro para fora. Quem estava perto parava de acender. Pensar deixava de servir. Era a que apagava, o avesso de toda magia.
   - *EN:* On the night of the Putting Out of the Lights, while I hid, a figure like that walked through the streets of our city in no hurry at all, and the lights went out around her, one by one, from the inside. Whoever was near stopped being able to light. Thinking stopped being of any use. She was the one who put out, the reverse of all magic.
-- Ela estava sentada à mesa, com o rosto de todos os meus mortos. Os fios que saíam das mãos dela desciam até o vale, até cada um dos Tacets que eu tinha seguido por três noites.
-  - *EN:* She sat at the table with the face of all my dead. The threads that came from her hands went down to the valley, to every one of the Tacets I had followed for three nights.
+- Ela estava sentada à mesa, com o rosto de todos os meus mortos. Os fios que saíam das mãos dela desciam até o vale, até cada um dos Tacets que eu tinha seguido no escuro.
+  - *EN:* She sat at the table with the face of all my dead. The threads that came from her hands went down to the valley, to every one of the Tacets I had followed in the dark.
 - Os Tacets não tinham deixado a conjuradora passar por descuido. Foi ela que não os deixou tocá-la.
   - *EN:* The Tacets had not let the conjurer pass by oversight. It was she who would not let them touch her.
 
@@ -834,8 +854,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
 - 💭 Golpes limpos.
   - *EN:* Clean blows.
 - ↳ (se seguir) *(varia conforme o estado; uma das versões abaixo)*
-- ↳ (se seguir) ↳ Como os do soldado que empurrou a besta para baixo, nas Goelas.
-  - *EN:* Like those of the soldier who pushed the crossbow down, at the Gullets.
+- ↳ (se seguir) ↳ Como os do Tinido, que empurrou a besta para baixo, nas Goelas.
+  - *EN:* Like those of the Tinn, who pushed the crossbow down, at the Gullets.
 - ↳ (se seguir) ↳ Redom ainda reza para ele.
   - *EN:* Redom still prays to him.
 
@@ -867,8 +887,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
 
 - A quarta tinha escamas que pegavam uma luz que não havia ali, entre Nymae e Meré.
   - *EN:* The fourth had scales that caught a light that was not there, between Nymae and Meré.
-- Na noite do Apagar, os nossos deixaram entrar uma mulher pela porta pequena, uma que trazia água. Naquele dia, a água das fontes ficou amarga de veneno.
-  - *EN:* On the night of the Putting Out, our people let a woman in through the small door, one who brought water. That day the water in the fountains turned bitter with poison.
+- Na noite do Apagar, os nossos deixaram entrar uma mulher pela porta pequena, uma que trazia água. Naquela noite, a água das fontes ficou amarga de veneno.
+  - *EN:* On the night of the Putting Out, our people let a woman in through the small door, one who brought water. That night the water in the fountains turned bitter with poison.
 - Os olhos dela também estavam apagados. Quando olhei, o vale voltou de relance: a Nymae com o chicote de água, caindo de cara na lama, para não se levantar mais. A conjuradora.
   - *EN:* Her eyes were dark too. When I looked, the valley came back in a flash: the Nymae with the whip of water, falling face down in the mud, never to get up again. The conjurer.
 
@@ -967,8 +987,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
   - *EN:* He shrugged and went back to the meat.
 -   → ↳ Ele parou de mastigar.
   - *EN:* He stopped chewing.
--   → ↳ — AHERYN. — Disse separando as duas sílabas, como Hessa. — HESSA MORRER. ANTES, FALAR COMPRIDO PARA AHERYN. KRONK GUARDAR O SOM. IGUAL GUARDAR CHEIRO.
-  - *EN:* — AHERYN. — He said it with the two syllables apart, the way Hessa did. — HESSA DIE. BEFORE, SPEAK LONG FOR AHERYN. KRONK KEEP THE SOUND. SAME AS KEEP SMELL.
+-   → ↳ — AHERYN. — Disse sílaba por sílaba, como Hessa. — HESSA MORRER. ANTES, FALAR COMPRIDO PARA AHERYN. KRONK GUARDAR O SOM. IGUAL GUARDAR CHEIRO.
+  - *EN:* — AHERYN. — He said it syllable by syllable, the way Hessa did. — HESSA DIE. BEFORE, SPEAK LONG FOR AHERYN. KRONK KEEP THE SOUND. SAME AS KEEP SMELL.
 -   → ↳ — AHERYN. — Não conhecia o som. Olhou o meu cabelo branco, depois os meus pulsos. — VELHO. VELHO DA LUZ. HESSA FALAR DE VELHO DA LUZ PRO KRONK PEQUENO. HESSA MORRER, FALAR COMPRIDO PARA VELHO. KRONK GUARDAR O SOM. IGUAL GUARDAR CHEIRO.
   - *EN:* — AHERYN. — He did not know the sound. He looked at my white hair, then at my wrists. — OLD ONE. OLD ONE OF THE LIGHT. HESSA TELL OF OLD ONE OF THE LIGHT TO KRONK SMALL. HESSA DIE, SPEAK LONG FOR OLD ONE. KRONK KEEP THE SOUND. SAME AS KEEP SMELL.
 -   → ↳ Fechou os olhos, e da boca dele saiu, na língua inteira dos homens, com a voz grossa dele e as pausas de outra pessoa:
@@ -1010,8 +1030,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
 - **[onde]** “Onde você esteve, depois da batalha e antes de acordar?” *(EN: “Where were you, after the battle and before you woke?”)* · _tom curiosidade_
 -   → Ele pensou. Pensar custava a ele, e ele pagava sem reclamar.
   - *EN:* He thought. Thinking cost him, and he paid without complaint.
--   → — KRONK NÃO SABER. LÁ NÃO TER CHEIRO. LÁ KRONK NÃO TER NARIZ, NEM SER KRONK. — Bateu no próprio peito com a mão aberta. — KRONK SER BRASA. FOGO GRANDE, MAIOR QUE TUDO. KRONK DENTRO DO FOGO. FOGO QUENTE. DEPOIS VELHO PUXAR KRONK PRO CORPO DE KRONK.
-  - *EN:* — KRONK NOT KNOW. THERE NOT HAVE SMELL. THERE KRONK NOT HAVE NOSE, NOT BE KRONK. — He struck his own chest with an open hand. — KRONK BE EMBER. BIG FIRE, BIGGER THAN EVERYTHING. KRONK INSIDE THE FIRE. FIRE HOT. AFTER, OLD ONE PULL KRONK TO KRONK BODY.
+-   → — KRONK NÃO SABER. LÁ NÃO TER CHEIRO. LÁ KRONK NÃO TER NARIZ, NEM SER KRONK. — Pôs a mão aberta na barriga. — KRONK SER BRASA. FOGO GRANDE, MAIOR QUE TUDO. KRONK DENTRO DO FOGO. FOGO QUENTE. DEPOIS VELHO PUXAR KRONK PRO CORPO DE KRONK.
+  - *EN:* — KRONK NOT KNOW. THERE NOT HAVE SMELL. THERE KRONK NOT HAVE NOSE, NOT BE KRONK. — He laid his open hand on his belly. — KRONK BE EMBER. BIG FIRE, BIGGER THAN EVERYTHING. KRONK INSIDE THE FIRE. FIRE HOT. AFTER, OLD ONE PULL KRONK TO KRONK BODY.
 -   → — Eu puxei você de volta.
   - *EN:* — I pulled you back.
 -   → — VELHO PUXAR. — Ele me olhou com alguma coisa parecida com censura. — FOGO ERA BOM.
@@ -1026,15 +1046,15 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
 - *(varia conforme o estado; uma das versões abaixo)*
 - ↳ — VELHO VER O FOGO?
   - *EN:* — OLD ONE SEE THE FIRE?
-- ↳ Quando acabou a carne, ele bateu no próprio peito com a mão aberta.
-  - *EN:* When the meat was gone, he struck his own chest with an open hand.
+- ↳ Depois pôs a mão aberta na barriga.
+  - *EN:* Then he laid his open hand on his belly.
 - ↳ — KRONK MORRER. KRONK SABER. LÁ NÃO TER CHEIRO, NENHUM. KRONK SER BRASA. FOGO GRANDE, MAIOR QUE TUDO. KRONK DENTRO. — Franziu a testa. — VELHO PUXAR KRONK PARA FORA. VELHO VER O FOGO?
   - *EN:* — KRONK DIE. KRONK KNOW. THERE NOT HAVE SMELL, NONE. KRONK BE EMBER. BIG FIRE, BIGGER THAN EVERYTHING. KRONK INSIDE. — He frowned. — OLD ONE PULL KRONK OUT. OLD ONE SEE THE FIRE?
-- **[tudo]** Tentar explicar tudo o que viu à mesa. *(EN: Try to explain everything you saw at the table.)* · _tom curiosidade · aviso: “Kronk parou de mastigar.” · flag contou_tudo_
+- **[tudo]** Tentar explicar tudo o que vi à mesa. *(EN: Try to explain everything I saw at the table.)* · _tom curiosidade · aviso: “Kronk parou de mastigar.” · flag contou_tudo_
 -   → Contei. A mesa, as quatro cadeiras, a que apagava, o homem da armadura, a mulher de escamas, e o maior de todos, que ria, de cujo peito descia um fio grosso até o dele.
   - *EN:* I told him. The table, the four chairs, the one who put out, the man in armour, the woman with scales, and the biggest of them all, who laughed, from whose chest a thick thread came down to his.
--   → Ele ouviu até o fim, mastigando. Quando acabei, apontou para o lugar onde a coisa grande tinha caído na véspera. Ali agora só havia flechas e um resto de luz fraca na areia.
-  - *EN:* He listened to the end, chewing. When I finished, he pointed at the place where the big thing had fallen the day before. Now there was only arrows there and a last of faint light in the sand.
+-   → Ele ouviu até o fim, com a carne parada na mão. Quando acabei, apontou para o lugar onde a coisa grande tinha caído na véspera. Ali agora só havia flechas e um resto de luz fraca na areia.
+  - *EN:* He listened to the end, the meat forgotten in his hand. When I finished, he pointed at the place where the big thing had fallen the day before. Now there was only arrows there and a last of faint light in the sand.
 -   → — MAIOR?
   - *EN:* — BIGGEST?
 -   → — O Maior.
@@ -1043,7 +1063,7 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
   - *EN:* — BIGGEST SIT AT THE TABLE. — He thought about it. — BIGGEST SIT. GRAKH FIGHT.
 -   → E não disse mais nada sobre aquilo.
   - *EN:* And he said nothing more about it.
-- **[parte]** Contar só do fio que puxou. *(EN: Tell him only about the thread you pulled.)* · _tom ternura · flag contou_parte_
+- **[parte]** Contar só do fio que puxei. *(EN: Tell him only about the thread I pulled.)* · _tom ternura · flag contou_parte_
 -   → — Fogo eu não vi. Vi um fio descendo de alguém muito grande, que parecia ser da sua espécie. O fio levava até você. Puxei você por ele.
   - *EN:* — I did not see any fire. I saw a thread coming down from someone very big, who seemed to be of your kind. The thread led to you. I pulled you back along it.
 -   → — KRONK NÃO VER FIO. QUE FIO? — Deu de ombros. — KRONK SER O FOGO.
@@ -1087,8 +1107,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
   - *EN:* — Day be eaten. Biggest be born.
 - *(só se: (st) => !tukk(st))* Depois soube que se chamava Rruk.
   - *EN:* Later I learned his name was Rruk.
-- Era a segunda vez que eu ouvia aquilo. Na primeira, eu também estava ajoelhado na areia.
-  - *EN:* It was the second time I had heard it. The first time, I had been kneeling in the sand as well.
+- Eu tinha ouvido aquela frase muitas vezes, sempre com riso. Sem riso, só uma vez antes, e também estava ajoelhado na areia.
+  - *EN:* I had heard that line many times, always with a laugh. Without one, only once before, and I had been kneeling in the sand then as well.
 - *(só se: flag pensou_dia)* Agora eu sabia o que ela queria dizer.
   - *EN:* Now I knew what it meant.
 - — MAIOR MORRER. — Kronk apontou para o monte de flechas. — KRONK NÃO SER MAIOR. KRONK SER KRONK.
@@ -1184,8 +1204,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
 - **[diario]** Escrever no diário. *(EN: Write in the diary.)* · _tom curiosidade · Luz +6 · só aparece se: (st) => !!c1(st).diario_
 -   → Escrevi de pé, com a pouca luz que eu tinha:
   - *EN:* I wrote it standing up, with what little light I had:
--   → “Vi a mesa. Eram quatro seres, feitos de uma energia poderosa, de vontade. Uma delas tem o rosto do meu povo. O Grakh que ajudei a nascer morreu ontem e almoçou hoje. Vamos para o norte. Pela primeira vez em um século, não vou sozinho. Talvez eu esteja feliz.”
-  - *EN:* “I saw the table. There were four beings, made of a powerful energy, of will. One of them has the face of my people. The Grakh I helped to be born died yesterday and ate lunch today. We are going north. For the first time in a century, I am not going alone. Perhaps I am happy.”
+-   → “Vi a mesa. Eram quatro seres, feitos de uma energia poderosa, de vontade. Uma delas tem o rosto do meu povo. O Grakh que ajudei a nascer morreu num dia e almoçou no outro. Vamos para o norte. Pela primeira vez em um século, não vou sozinho. Talvez eu esteja feliz.”
+  - *EN:* “I saw the table. There were four beings, made of a powerful energy, of will. One of them has the face of my people. The Grakh I helped to be born died one day and ate lunch the next. We are going north. For the first time in a century, I am not going alone. Perhaps I am happy.”
 
 #### f07
 *imagem `zumbido-longe` · som de fundo `amanhecer` · 🎙 `f07-zumbido` 🎙 `f07-cidade` · 🔊 `zumbido-torres`*
@@ -1204,44 +1224,64 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
   - *EN:* In the line, one of them sometimes turned its face back. Before it did, its eyes glinted.
 - 🎙 cp-3 · Agora era as duas coisas, e a noite toda.
   - *EN:* Now it was both things, and all night long.
-- A duna se abre em dois caminhos
-  - *EN:* The dune splits into two paths
+- Os passos pararam.
+  - *EN:* The steps stopped.
 - O compasso continuou à frente.
   - *EN:* The count went on ahead.
-- O compasso ficou de lado. Voltei pelo meu rastro.
-  - *EN:* The count was off to one side. I went back along my own tracks.
+- Era só o eco. Voltei pelo meu rastro.
+  - *EN:* It was only the echo. I went back along my own tracks.
 - (visto) Um deles virou o rosto para trás, e eu estava aceso.
   - *EN:* One of them turned its face back, and I was lit.
 - (visto) O compasso quebrou para quatro. Esvaziei a cabeça e me deitei na areia até ele voltar ao três.
   - *EN:* The count broke into four. I emptied my mind and lay in the sand until it went back to three.
+- (botão) Esquerda
+  - *EN:* Left
+- (botão) Direita
+  - *EN:* Right
 - (botão) Levantar e seguir
   - *EN:* Get up and follow
 
 **Ler o campo** (pontos na imagem `campo.jpg`, x/y em % da imagem)
-- **Um Tacet, desmontado** (x 26, y 71) · pista: frente
+- **Um Tacet, desmontado** (x 26, y 71)
 -   Tinham-no desmontado a martelo, junta por junta, pelos pontos fracos que os nossos engenheiros nunca imaginaram que alguém fosse procurar. Caíra de frente para a crista onde estivera Redom, ainda com o braço estendido para ela.
   - *EN:* They had taken it apart with hammers, joint by joint, at the weak points our engineers never imagined anyone would look for. It had fallen facing the crest where Redom had stood, its arm still reaching toward it.
-- **Um soldado de Redom** (x 33, y 46) · pista: frente
+-   (quando serve de prova) O Tacet desmontado tinha caído de frente para a crista de Redom, ainda com o braço estendido para ela.
+  - *EN:* The Tacet taken apart had fallen facing Redom’s crest, its arm still reaching toward it.
+- **Um soldado de Redom** (x 33, y 46)
 -   O escudo dele estava dobrado ao meio, e o braço junto, com a marca do punho de um Tacet no metal. Uma maça Grakh racha um escudo; dobrá-lo assim pede o peso de um Tacet, e eu conheço esse peso, porque os vi carregar colunas inteiras na minha cidade.
   - *EN:* His shield was folded in half, and the arm with it, with the mark of a Tacet’s fist in the metal. A Grakh mace cracks a shield; folding one like that takes the weight of a Tacet, and I know that weight, because I saw them carry whole columns in my city.
-- **Um Grakh morto** (x 67, y 73) · pista: lado
+-   (quando serve de prova) O escudo de Redom estava dobrado ao meio e tinha a marca do punho de um Tacet no metal.
+  - *EN:* The Redom shield was folded in half and bore the mark of a Tacet’s fist in the metal.
+- **Um Grakh morto** (x 67, y 73)
 -   Este morrera de espada, um corte reto, de quem aprendeu esgrima em Redom. Perto dele caíra um Tacet, de costas para ele, sem sangue Grakh nenhum no punho de pedra. Um Tacet não dá as costas àquilo que veio destruir.
   - *EN:* This one had died by the sword, a straight cut, from someone who learned fencing in Redom. Near him a Tacet had fallen, its back to him, with no Grakh blood at all on its stone fist. A Tacet does not turn its back on what it came to destroy.
-- **As pegadas dos Tacets** (x 59, y 39) · pista: lado
+-   (quando serve de prova) O Tacet caído junto do Grakh estava de costas para ele, sem sangue Grakh no punho.
+  - *EN:* The Tacet fallen beside the Grakh had its back to him, with no Grakh blood on its fist.
+- **As pegadas dos Tacets** (x 59, y 39)
 -   As pegadas vinham do poente em linha reta até onde a linha de Redom tinha estado, e passavam pelos acampamentos da Pira sem desviar um passo para eles.
   - *EN:* The footprints came from the west in a straight line to where Redom’s line had been, and went past the Pyre’s camps without turning a step toward them.
-- **Os acampamentos da Pira** (x 92, y 30) · pista: lado
+-   (quando serve de prova) As pegadas dos Tacets passavam pelos acampamentos da Pira sem desviar um passo para eles.
+  - *EN:* The Tacets’ footprints went past the Pyre’s camps without turning a step toward them.
+- **Os acampamentos da Pira** (x 92, y 30)
 -   As tendas continuavam de pé, e nenhuma pegada de Tacet chegava até elas. O que tinha caído ali caíra de flecha e de espada, que são armas de homens.
   - *EN:* The tents were still standing, and no Tacet footprint came anywhere near them. What had fallen there had fallen to arrows and swords, which are the weapons of men.
-- **Onde a conjuradora caiu** (x 47, y 27) · pista: palmo
+-   (quando serve de prova) As tendas da Pira estavam de pé, e nenhuma pegada de Tacet chegava até elas.
+  - *EN:* The Pyre’s tents were standing, and no Tacet footprint came near them.
+- **Onde a conjuradora caiu** (x 47, y 27)
 -   Onde ela tinha caído havia lama salgada, uma roupa vazia e um resto de luz que se apagava na areia enquanto eu olhava. As pegadas dos Tacets passavam a um palmo dali, de um lado e do outro, e nenhuma tinha pisado nela.
   - *EN:* Where she had fallen there was salted mud, an empty garment and a last of light going out in the sand as I watched. The Tacets’ footprints passed a hand’s breadth away, on one side and the other, and not one had stepped on her.
-- **O monte de flechas** (x 78, y 47) · pista: —
+-   (quando serve de prova) As pegadas dos Tacets passavam a um palmo da conjuradora, dos dois lados, e nenhuma pisou nela.
+  - *EN:* The Tacets’ footprints passed a hand’s breadth from the conjurer, on both sides, and not one stepped on her.
+- **O monte de flechas** (x 78, y 47)
 -   Eram centenas de flechas fincadas num monte que já não tinha forma. Por baixo delas, o mesmo resto de luz da lama da conjuradora ia desfazendo o que sobrava, e em mais de um século eu nunca tinha visto carne se desfazer assim.
   - *EN:* There were hundreds of arrows stuck in a mound that no longer had a shape. Beneath them, the same last of light as in the conjurer’s mud was undoing whatever remained, and in more than a century I had never seen flesh come apart like that.
-- **Um martelo de guerra** (x 9, y 31) · pista: frente
+-   (quando serve de prova) O monte de flechas se desfazia em luz, e aquilo não dizia nada sobre os Tacets.
+  - *EN:* The mound of arrows was coming apart in light, and that said nothing about the Tacets.
+- **Um martelo de guerra** (x 9, y 31)
 -   Um martelo de Redom, de aço bem forjado, com pó de bronze na face. Alguém em Redom tinha aprendido depressa onde um Tacet quebra. Nós, que os fizemos, nunca quisemos saber.
   - *EN:* A Redom hammer, well-forged steel, with bronze dust on its face. Someone in Redom had learned quickly where a Tacet breaks. We, who made them, never wanted to know.
+-   (quando serve de prova) O martelo era de Redom, de aço bem forjado, e tinha pó de bronze na face.
+  - *EN:* The hammer was Redom’s, well-forged steel, and it had bronze dust on its face.
 - **Pergunta:** Os Tacets… *(certa: grakh)*
 -   [grakh] lutaram ao lado dos Grakh, contra Redom.
   - *EN:* fought beside the Grakh, against Redom.
@@ -1251,6 +1291,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
   - *EN:* passed through the valley without fighting anyone.
 -   (se errar) Olhei outra vez para o que tinha lido. Não era isso. Os mortos de Redom diziam outra coisa.
   - *EN:* I looked again at what I had read. It was not that. Redom’s dead said something else.
+-   (a prova) O que eu tinha visto que mostrava isso?
+  - *EN:* What had I seen that showed it?
 - **Pergunta:** E a conjuradora… *(certa: deixaram)*
 -   [deixaram] os Tacets passaram por ela e não a tocaram.
   - *EN:* the Tacets passed her and did not touch her.
@@ -1263,45 +1305,104 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
   - *EN:* No conjurer commands the Tacets. Not even we did, in the end.
 -   (se errar) ↳ Os Tacets veem tudo o que acende. Ela acendia como uma fogueira.
   - *EN:* The Tacets see everything that lights. She lit up like a bonfire.
-- O sol tocou as dunas.
+-   (a prova) E o que mostrava isso?
+  - *EN:* And what showed it?
+- (sol) A luz do sol
+  - *EN:* The sunlight
+- (tua) A minha luz
+  - *EN:* My own light
+- (dica) O sol ainda me dava alguns olhares.
+  - *EN:* The sun would still give me a few looks.
+- (basta) Já vi o bastante
+  - *EN:* I have seen enough
+- (acender) Acender a minha luz e olhar mais
+  - *EN:* Light my own light and look further
+- (onde) A minha luz alcança pouco. Escolhi para onde levá-la.
+  - *EN:* My light does not reach far. I chose where to take it.
+- (esfria) Enquanto eu lia, a areia esfriava.
+  - *EN:* While I read, the sand was going cold.
+- (esfria2) Já era quase noite.
+  - *EN:* It was nearly night.
+- (antes) Juntei o que tinha visto.
+  - *EN:* I put together what I had seen.
+- (antes) Faltava quem erguia a água.
+  - *EN:* There was still the one who had raised the water.
+- (fim) O sol tocou as dunas.
   - *EN:* The sun touched the dunes.
-- (botão) Seguir
+- (naoSei) Não sei dizer
+  - *EN:* I cannot say
+- (provaFraca) Aquilo era verdade, mas não dizia nada sobre isso.
+  - *EN:* That was true, but it said nothing about this.
+- (semProva) Eu não tinha olhado para o que provava isso. Era o que o vale parecia, e só.
+  - *EN:* I had not looked at what proved it. It was what the valley seemed, nothing more.
+- (palpite) Fiquei com o que o vale parecia, sem ter como provar.
+  - *EN:* I kept to what the valley seemed, with no way to prove it.
+- (seguir) Seguir
   - *EN:* Go on
 
 **Por trás da existência** (cinco fases)
-- **Fase 1 · puxar** · cartão: “Segure a brasa” / “mantenha a luz na faixa”
+- **Fase 1 · puxar** · cartão: “Segure a brasa” / “segurar faz o anel crescer · mantenha-o entre os outros dois” *(EN: “Hold the ember” / “holding makes the ring grow · keep it between the other two”)*
 -   🎙 fio-1 · A brasa dele estava indo embora. Se eu puxasse demais, ela se desfazia. De menos, ela ia.
   - *EN:* His ember was leaving. If I pulled too hard, it would come apart. Too little, and it would go.
-- **Fase 2 · hino** · cartão: “Toque nos sinais” / “ou aperte a tecla embaixo de cada um · não toque no dos Tacets”
+- **Fase 2 · hino** · cartão: “Continue o verso” / “repita os sinais na ordem · pule o de bronze” *(EN: “Continue the verse” / “repeat the signs in order · skip the bronze one”)*
 -   🎙 fio-2 · Uma música veio do outro lado, na minha memória. A música que nossos bardos fizeram para mim. Cada verso dela era um sinal que eu tinha que continuar.
   - *EN:* A song came from the other side, in my memory. The song our bards made for me. Every verse of it was a sign I had to keep going on.
-- **Fase 3 · ceder** · cartão: “Segure e solte na batida” / “o choro do pequeno marca a batida”
+- **Fase 3 · ceder** · cartão: “Segure e solte no choro” / “solte quando o anel fechar” *(EN: “Hold, and let go on the cry” / “let go when the ring closes”)*
 -   🎙 fio-3 · A brasa não aguentava ser puxada sem parar. Era preciso ceder, no tempo certo, e o pequeno lá fora marcava o tempo chorando.
   - *EN:* The ember could not bear being pulled without rest. I had to give, at the right time, and the little one outside kept the time with his crying.
-- **Fase 4 · mesa** · cartão: “Toque em cada raia” / “nas duas raias vivas, quando o sinal chega à linha · nas duas apagadas, quando quiser”
+- **Fase 4 · mesa** · cartão: “Siga o fio” / “toque em quem o segura · segurar acende o caminho e gasta a brasa” *(EN: “Follow the thread” / “touch the one who holds it · holding lights the way and spends the ember”)*
 -   🎙 fio-4 · Então eu vi a mesa, e a brasa estava em cima dela.
   - *EN:* Then I saw the table, and the ember lay upon it.
-- **Fase 5 · pulso** · cartão: “Tudo de uma vez” / “segure na faixa, toque nos sinais, solte na batida”
+- **Fase 5 · pulso** · cartão: “Puxe-o de volta” / “segure para puxar · solte antes de o anel vermelho fechar” *(EN: “Pull him back” / “hold to pull · let go before the red ring closes”)*
 -   🎙 fio-5 · Do outro lado, alguma coisa grande respondeu.
   - *EN:* On the other side, something big answered.
-- (raia) a que apagava
-  - *EN:* the one who put out
-- (raia) o cavaleiro dos portões
-  - *EN:* the knight at the gates
-- (raia) a da porta pequena
-  - *EN:* the one at the small door
-- (raia) o que ria
-  - *EN:* the one who laughed
-- (queda) A brasa escorregou das minhas mãos.
-  - *EN:* The ember slipped out of my hands.
-- (queda) Lá fora, o pequeno ainda chamava o nome.
-  - *EN:* Outside, the little one was still calling the name.
-- (botão) Buscar a brasa outra vez
-  - *EN:* Reach for the ember again
-- (lampejo da Madrinha) Na crista, a Nymae com o chicote de água caía na lama.
+- (quem está à mesa) a de rosto Lúmae
+  - *EN:* the one with a Lúmae face
+- (quem está à mesa) o de armadura
+  - *EN:* the one in armour
+- (quem está à mesa) o maior de todos
+  - *EN:* the biggest of them
+- (quem está à mesa) a de escamas
+  - *EN:* the one with scales
+- (fio da mesa) Um fio desce até os Tacets. De quem é?
+  - *EN:* One thread runs down to the Tacets. Whose is it?
+- (fio da mesa) Um fio, apagado, desce até a lama do vale.
+  - *EN:* One thread, gone dark, runs down to the mud of the valley.
+- (lampejo lampejo-madrinha) *(varia conforme o estado; uma das versões abaixo)*
+- (lampejo lampejo-madrinha) ↳ Na crista, a Nymae com o chicote de água caía na lama.
   - *EN:* On the crest, the Nymae with the whip of water fell into the mud.
-- (lampejo do Maior) No escuro do eclipse, uma criatura grande demais para ser Grakh ria, coberta de flechas.
+- (lampejo lampejo-madrinha) ↳ No fundo do poço seco, a Nymae com o chicote de água caía na lama.
+  - *EN:* At the bottom of the dry well, the Nymae with the whip of water fell into the mud.
+- (fio da mesa) E o mais grosso desce até a brasa do Kronk.
+  - *EN:* And the thickest runs down to Kronk’s ember.
+- (lampejo lampejo-maior) No escuro do eclipse, uma criatura grande demais para ser Grakh ria, coberta de flechas.
   - *EN:* In the dark of the eclipse, a creature too big to be a Grakh was laughing, covered in arrows.
+- (ouve) Escute o verso
+  - *EN:* Listen to the verse
+- (continua) Agora você
+  - *EN:* Now you
+- (cedo) cedo demais
+  - *EN:* too soon
+- (solte) solte no choro
+  - *EN:* let go on the cry
+- (segure) segure antes do choro
+  - *EN:* hold before the cry
+- (solta5) solte antes que ele puxe
+  - *EN:* let go before it pulls
+- (final) segure, e solte quando o anel fechar
+  - *EN:* hold, and let go when the ring closes
+- (progT) a brasa
+  - *EN:* the ember
+- (tensaoT) o que resta dela
+  - *EN:* what is left of it
+- (falha) A brasa escorregou das minhas mãos.
+  - *EN:* The ember slipped out of my hands.
+- (falha) Lá fora, o pequeno ainda chamava o nome.
+  - *EN:* Outside, the little one was still calling the name.
+- (tentar) Buscar a brasa outra vez
+  - *EN:* Reach for the ember again
+- (grrum) GRRUM
+  - *EN:* GRRUM
 
 **Goles do odre** (só se levou vinho)
 - 1º · O vinho de Oyelu desceu queimando. A luz, que estava nos pulsos, foi para algum lugar mais fundo.
@@ -1390,22 +1491,12 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
   - *EN:* Kronk does not know what you saw. He did not say he believes you.
 - Kronk ainda não perguntou o que você viu.
   - *EN:* Kronk has not yet asked what you saw.
-- Ikk viu a luz e lembrou da história dos velhos.
-  - *EN:* Ikk saw the light and remembered the old ones’ story.
-- Kaimana ganhou o gelo mesmo sem ouro para pagar.
-  - *EN:* Kaimana got the ice even without gold to pay for it.
-- Oyelu tocou o gelo duas vezes. Não cobrou a carne.
-  - *EN:* Oyelu touched the ice twice. She did not charge for the meat.
 - O barco: vendido a Oyelu pela metade do que valia.
   - *EN:* The boat: sold to Oyelu for half its worth.
 - O barco: no fundo da Baía da Maré.
   - *EN:* The boat: at the bottom of Tide Bay.
-- O barco: amarrado no terceiro cais, esperando por você.
-  - *EN:* The boat: tied to the third pier, waiting for you.
-- Em Redom, os marinheiros falam de um barco fantasma, e um deles mirou uma besta em você.
-  - *EN:* In Redom, the sailors talk about a ghost boat, and one of them aimed a crossbow at you.
-- Você deu três passos na direção da Pira antes da batalha.
-  - *EN:* You took three steps toward the Pyre before the battle.
+- O barco: amarrado no último cais, esperando por você.
+  - *EN:* The boat: tied to the last pier, waiting for you.
 - O preço: o cabelo mais branco, e um zumbido que vai e vem.
   - *EN:* The price: whiter hair, and a hum that comes and goes.
 - Irônico até à mesa: viu as Vontades e ainda guardou uma piada para depois.
@@ -1446,24 +1537,14 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
   - *EN:* Sank it
 - Deixou amarrado
   - *EN:* Left it tied up
-- Vinho de cacto
-  - *EN:* Cactus wine
-- Só água
-  - *EN:* Only water
 - Tentou explicar tudo
   - *EN:* Tried to explain everything
 - Contou só do fio
   - *EN:* Told him only about the thread
 - Não contou nada
   - *EN:* Told him nothing
-- Mostrou as mãos vazias
-  - *EN:* Showed empty hands
-- Falou do jeito dela
-  - *EN:* Spoke her way
-- Lembrou dos Grakh, e a luz veio
-  - *EN:* Remembered the Grakh, and the light came
-- Deu três passos para descer
-  - *EN:* Took three steps down
+- Desceu meia duna
+  - *EN:* Went halfway down
 - Ficou e olhou
   - *EN:* Stayed and watched
 - Esvaziou a cabeça e apagou
@@ -1476,12 +1557,8 @@ Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jog�
   - *EN:* What weighed most in crossing over
 - O barco de vinte e um anos
   - *EN:* The boat of twenty-one years
-- O que levou no odre
-  - *EN:* What he carried in the skin
 - Antes da batalha, na crista
   - *EN:* Before the battle, on the crest
-- Diante do arco de Ikk
-  - *EN:* Facing Ikk’s bow
 - O que contou ao Kronk sobre a mesa
   - *EN:* What he told Kronk about the table
 - No caminho do norte
@@ -1665,10 +1742,10 @@ Crie (ou reaproveite) estas referências antes das imagens. Cada uma numa imagem
 **27 · `vontade-vespera`** · *e04d. A da porta pequena, que trouxe a água amarga; olhos apagados.*
 > Photorealistic cinematic portrait, seated figure, same void and under-light. The figure (use @Vontade-Vespera) sits perfectly still in her tall chair, larger than life, small dark scales on cheekbones, neck and forearms catching a light that has no source, wet black hair falling straight, webbed hands resting on the table edge; her large dark eyes are dim and lightless. A faint sheen of water on the chair beneath her. Medium shot, profile three-quarters.
 
-**28 · `lampejo-madrinha`** · *Fase 4 do jogo “Por trás da existência”: ao tocar a raia apagada “a da porta pequena”, a tela pisca e mostra isto por dois segundos (fica dessaturado pelo jogo).*
+**28 · `lampejo-madrinha`** · *Fase 4 do jogo “Por trás da existência”: ao seguir o fio apagado até a de escamas, a tela pisca e mostra isto por dois segundos (fica dessaturado pelo jogo).*
 > Photorealistic cinematic still, afternoon in a desert valley, chaos of battle out of focus. The Madrinha (use @Madrinha) falls backwards into salty grey mud on a dune crest, a rope of water collapsing into spray around her raised arm, her expression surprised rather than afraid, a soldier’s sword already gone from the frame; motion blur, spray frozen in the air. No gore. Strong backlight.
 
-**29 · `lampejo-maior`** · *Fase 4 do jogo “Por trás da existência”: raia apagada “o que ria”.*
+**29 · `lampejo-maior`** · *Fase 4 do jogo “Por trás da existência”: ao seguir o fio mais grosso até o maior de todos.*
 > Photorealistic cinematic still, the dusky blue light of a total eclipse over a desert battlefield. The Maior (use @Maior) stands enormous, covered with hundreds of arrow shafts like a hedgehog, head thrown back, laughing, one hand still reaching forward; tiny soldiers below. No gore. Low angle, eerie under-exposure.
 
 **30 · `kronk-respira`** · *e06. “Debaixo das minhas mãos, o peito do Kronk subiu. Desceu. Subiu.” A mão dele pode fechar no dedo do Aheryn (rota do Cap. V). Mostre só o Kronk; a mão do Aheryn entra como ponto de vista.*
@@ -1794,12 +1871,12 @@ Crie (ou reaproveite) estas referências antes das imagens. Cada uma numa imagem
 | `f07-zumbido` | f07, 1º parágrafo | At the back of my ears, the hum came and went. | Final do capítulo, cansado, em paz incômoda. |
 | `f07-cidade` | f07, 2º parágrafo | Up ahead, two weeks’ walk away, there was a whole city that was once my home, and it made the same sound. | Última fala do capítulo. Saudade em “my home”; deixar o fim no ar. |
 | `p-gelo` | f04, pensamento | The White Mantle. | Saudade. Baixo. |
-| `cp-1` | jogo do compasso, 1ª bifurcação | To know where they were going, I had to listen. To listen, I had to focus, and the light came with it. | Dentro do jogo. Curto, claro. |
-| `cp-2` | compasso, 2ª | In the line, one of them sometimes turned its face back. Before it did, its eyes glinted. | Alerta. |
-| `cp-3` | compasso, 3ª | Now it was both things, and all night long. | Cansado, irônico. |
+| `cp-1` | jogo do compasso, 1ª duna | To know where they were going, I had to listen. To listen, I had to focus, and the light came with it. | Dentro do jogo. Curto, claro. |
+| `cp-2` | compasso, 2ª duna | In the line, one of them sometimes turned its face back. Before it did, its eyes glinted. | Alerta. |
+| `cp-3` | compasso, 3ª duna | Now it was both things, and all night long. | Cansado, irônico. |
 | `cp-visto` | compasso, quando é visto | One of them turned its face back, and I was lit. | Susto seco. |
 | `fio-1` | jogo “Por trás da existência”, fase 1 | His ember was leaving. If I pulled too hard, it would come apart. Too little, and it would go. | Concentrado, tenso. |
-| `fio-2` | fase 2 | My people’s hymn came from the other side, torn, backwards, and every piece of it was a sign I had to catch before it went out. | Rápido, sem fôlego. |
+| `fio-2` | fase 2 | A song came from the other side, in my memory. The song our bards made for me. Every verse of it was a sign I had to keep going on. | Rápido, sem fôlego. |
 | `fio-3` | fase 3 | The ember could not bear being pulled without rest. I had to give, at the right time, and the little one outside kept the time with his crying. | Ternura no fim. |
 | `fio-4` | fase 4 | Then I saw the table, and the ember lay upon it. | Assombro, baixo. |
 | `fio-falha` | ao cair | The ember slipped out of my hands. | Frustrado, curto. Depois um respiro. |

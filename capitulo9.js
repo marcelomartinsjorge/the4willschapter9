@@ -78,7 +78,7 @@ const respostaNome = (st) => { const r = recado(st);
     : [T('— AHERYN. — Ele experimentou o som, mastigando. — SOM ESTRANHO.', '— AHERYN. — He tried the sound, chewing. — STRANGE SOUND.'), T('Deu de ombros e voltou à carne.', 'He shrugged and went back to the meat.')];
   return [T('Ele parou de mastigar.', 'He stopped chewing.'),
     sabeNome(st)
-      ? T('— AHERYN. — Disse separando as duas sílabas, como Hessa. — HESSA MORRER. ANTES, FALAR COMPRIDO PARA AHERYN. KRONK GUARDAR O SOM. IGUAL GUARDAR CHEIRO.', '— AHERYN. — He said it with the two syllables apart, the way Hessa did. — HESSA DIE. BEFORE, SPEAK LONG FOR AHERYN. KRONK KEEP THE SOUND. SAME AS KEEP SMELL.')
+      ? T('— AHERYN. — Disse sílaba por sílaba, como Hessa. — HESSA MORRER. ANTES, FALAR COMPRIDO PARA AHERYN. KRONK GUARDAR O SOM. IGUAL GUARDAR CHEIRO.', '— AHERYN. — He said it syllable by syllable, the way Hessa did. — HESSA DIE. BEFORE, SPEAK LONG FOR AHERYN. KRONK KEEP THE SOUND. SAME AS KEEP SMELL.')
       : T('— AHERYN. — Não conhecia o som. Olhou o meu cabelo branco, depois os meus pulsos. — VELHO. VELHO DA LUZ. HESSA FALAR DE VELHO DA LUZ PRO KRONK PEQUENO. HESSA MORRER, FALAR COMPRIDO PARA VELHO. KRONK GUARDAR O SOM. IGUAL GUARDAR CHEIRO.', '— AHERYN. — He did not know the sound. He looked at my white hair, then at my wrists. — OLD ONE. OLD ONE OF THE LIGHT. HESSA TELL OF OLD ONE OF THE LIGHT TO KRONK SMALL. HESSA DIE, SPEAK LONG FOR OLD ONE. KRONK KEEP THE SOUND. SAME AS KEEP SMELL.'),
     T('Fechou os olhos, e da boca dele saiu, na língua inteira dos homens, com a voz grossa dele e as pausas de outra pessoa:', 'He closed his eyes, and out of his mouth came, in the full language of men, in his thick voice and with someone else’s pauses:'),
     r[0],
@@ -124,12 +124,12 @@ window.LIVRO_UI = {
     verbo: { pensamento: 'Pensamento', olhar: 'Olhar', unico: 'Momento único' },
     verboDe: { compasso: 'pensamento', campo: 'olhar', fio: 'unico' },
     dica: {
-      compasso: 'Segure para ouvir: concentrar-se mostra de que lado vem o compasso, e a sua luz sobe com o pensar. Solte para esvaziar a cabeça, e ela desce. Na bifurcação, toque no lado de onde vem o som. Quando um brilho aparecer na fila, esteja apagado.',
-      campo: 'Toque no que brilha para ler os mortos. A luz do dia acaba antes de dar para ler tudo. No fim, diga o que você entendeu.',
-      fio: 'Cinco momentos, um depois do outro, do outro lado da existência. Cada um ensina o que pede antes de pedir.',
+      compasso: 'Dos dois lados vem um som. Os Tacets andam três passos e fazem um silêncio. O eco não faz silêncio. Segure para ouvir e toque no lado deles. Quando os olhos de um deles brilharem, solte.',
+      campo: 'Toque no que brilha para ler os mortos. O sol dá poucos olhares. Depois dele, só a sua luz.',
+      fio: 'Cinco momentos, um depois do outro. Cada um diz o que pede antes de começar.',
     },
     gesto: { compasso: 'Segure para ouvir', campo: 'Toque no que brilha', fio: 'Segure a brasa' },
-    gestoSub: { compasso: 'solte para esvaziar a cabeça', campo: 'o sol está baixando', fio: 'mantenha a luz na faixa' },
+    gestoSub: { compasso: 'três passos e um silêncio são eles', campo: 'o sol está baixando', fio: 'mantenha a luz na faixa' },
     segure: 'segure', teclaSeg: 'ou segure espaço', comecar: 'Toque para começar',
     abBeber: 'Beba', abBeberSub: 'toque no odre ou aperte B', abLuzC1: 'A Luz com que Aheryn deixou o deserto', abLuz: 'A Luz de Aheryn',
     abAcender: 'Mais um ano', abAcenderSub: 'no mar não há quem veja',
@@ -149,12 +149,12 @@ window.LIVRO_UI = {
     verbo: { pensamento: 'Thought', olhar: 'Look', unico: 'One of a kind' },
     verboDe: { compasso: 'pensamento', campo: 'olhar', fio: 'unico' },
     dica: {
-      compasso: 'Hold to listen: focusing shows which side the count is coming from, and your light rises with the thinking. Let go to empty your mind, and it falls. At the fork, tap the side the sound comes from. When a glint shows in the line, be dark.',
-      campo: 'Touch what glows to read the dead. The daylight ends before you can read everything. At the end, say what you understood.',
-      fio: 'Five moments, one after the other, on the other side of existence. Each one teaches what it asks before it asks.',
+      compasso: 'A sound comes from both sides. The Tacets take three steps and leave a silence. The echo leaves none. Hold to listen, and tap their side. When the eyes of one of them glint, let go.',
+      campo: 'Touch what glows to read the dead. The sun gives you few looks. After that, only your own light.',
+      fio: 'Five moments, one after the other. Each one says what it asks before it begins.',
     },
     gesto: { compasso: 'Hold to listen', campo: 'Touch what glows', fio: 'Hold the ember' },
-    gestoSub: { compasso: 'let go to empty your mind', campo: 'the sun is going down', fio: 'keep the light in the band' },
+    gestoSub: { compasso: 'three steps and a silence is them', campo: 'the sun is going down', fio: 'keep the light in the band' },
     segure: 'hold', teclaSeg: 'or hold space', comecar: 'Tap to begin',
     abBeber: 'Drink', abBeberSub: 'tap the skin or press B', abLuzC1: 'The Light Aheryn carried out of the desert', abLuz: 'Aheryn’s Light',
     abAcender: 'One more year', abAcenderSub: 'at sea there is no one to see',
@@ -222,16 +222,14 @@ window.LIVRO = {
       voz: [T('Para saber por onde iam, eu tinha de ouvir. Para ouvir, tinha de me concentrar, e a luz vinha junto.', 'To know where they were going, I had to listen. To listen, I had to focus, and the light came with it.'),
         T('Na fila, um deles virava o rosto para trás, às vezes. Antes, os olhos dele brilhavam.', 'In the line, one of them sometimes turned its face back. Before it did, its eyes glinted.'),
         T('Agora era as duas coisas, e a noite toda.', 'Now it was both things, and all night long.')],
-      bifurca: T('A duna se abre em dois caminhos', 'The dune splits into two paths'),
       esq: T('Esquerda', 'Left'), dir: T('Direita', 'Right'),
       certo: T('O compasso continuou à frente.', 'The count went on ahead.'),
-      errado: T('O compasso ficou de lado. Voltei pelo meu rastro.', 'The count was off to one side. I went back along my own tracks.'),
+      errado: T('Era só o eco. Voltei pelo meu rastro.', 'It was only the echo. I went back along my own tracks.'),
       visto: [T('Um deles virou o rosto para trás, e eu estava aceso.', 'One of them turned its face back, and I was lit.'), T('O compasso quebrou para quatro. Esvaziei a cabeça e me deitei na areia até ele voltar ao três.', 'The count broke into four. I emptied my mind and lay in the sand until it went back to three.')],
       tentar: T('Levantar e seguir', 'Get up and follow'),
-      luzT: T('a sua luz', 'your light'), linhaT: T('eles veem', 'they see'),
+      pararam: T('Os passos pararam.', 'The steps stopped.'),
     },
     campo: {
-      rotulo: T('O sol', 'The sun'),
       pontos: [
         { id: 'bronze', lembra: T('O Tacet desmontado tinha caído de frente para a crista de Redom, ainda com o braço estendido para ela.', 'The Tacet taken apart had fallen facing Redom’s crest, its arm still reaching toward it.'), x: 26, y: 71, w: 30, h: 20, rotulo: T('Um Tacet, desmontado', 'A Tacet, taken apart'), pista: 'frente',
           texto: T('Tinham-no desmontado a martelo, junta por junta, pelos pontos fracos que os nossos engenheiros nunca imaginaram que alguém fosse procurar. Caíra de frente para a crista onde estivera Redom, ainda com o braço estendido para ela.', 'They had taken it apart with hammers, joint by joint, at the weak points our engineers never imagined anyone would look for. It had fallen facing the crest where Redom had stood, its arm still reaching toward it.') },
@@ -250,7 +248,7 @@ window.LIVRO = {
         { id: 'martelo', lembra: T('O martelo era de Redom, de aço bem forjado, e tinha pó de bronze na face.', 'The hammer was Redom’s, well-forged steel, and it had bronze dust on its face.'), x: 9, y: 31, w: 9, h: 19, rotulo: T('Um martelo de guerra', 'A war hammer'), pista: 'frente',
           texto: T('Um martelo de Redom, de aço bem forjado, com pó de bronze na face. Alguém em Redom tinha aprendido depressa onde um Tacet quebra. Nós, que os fizemos, nunca quisemos saber.', 'A Redom hammer, well-forged steel, with bronze dust on its face. Someone in Redom had learned quickly where a Tacet breaks. We, who made them, never wanted to know.') },
       ],
-      olhares: 6, olharesTurvo: 5,
+      sol: T('A luz do sol', 'The sunlight'), tua: T('A minha luz', 'My own light'), dica: T('O sol ainda me dava alguns olhares.', 'The sun would still give me a few looks.'), basta: T('Já vi o bastante', 'I have seen enough'), acender: T('Acender a minha luz e olhar mais', 'Light my own light and look further'), onde: T('A minha luz alcança pouco. Escolhi para onde levá-la.', 'My light does not reach far. I chose where to take it.'), esfria: T('Enquanto eu lia, a areia esfriava.', 'While I read, the sand was going cold.'), esfria2: T('Já era quase noite.', 'It was nearly night.'), antes: [T('Juntei o que tinha visto.', 'I put together what I had seen.'), T('Faltava quem erguia a água.', 'There was still the one who had raised the water.')],
       perguntas: [
         { id: 'lado', pergunta: T('Os Tacets…', 'The Tacets…'), certa: 'grakh',
           opcoes: [{ id: 'grakh', t: T('lutaram ao lado dos Grakh, contra Redom.', 'fought beside the Grakh, against Redom.') },
@@ -275,23 +273,25 @@ window.LIVRO = {
     },
     fio: {
       fases: [
-        { id: 'puxar', titulo: T('Segure a brasa', 'Hold the ember'), sub: T('mantenha a luz na faixa', 'keep the light in the band'),
+        { id: 'puxar', titulo: T('Segure a brasa', 'Hold the ember'), sub: T('segurar faz o anel crescer · mantenha-o entre os outros dois', 'holding makes the ring grow · keep it between the other two'),
           voz: T('A brasa dele estava indo embora. Se eu puxasse demais, ela se desfazia. De menos, ela ia.', 'His ember was leaving. If I pulled too hard, it would come apart. Too little, and it would go.') },
-        { id: 'hino', titulo: T('Toque nos sinais', 'Touch the signs'), sub: T('ou aperte a tecla embaixo de cada um · não toque no dos Tacets', 'or press the key under each one · do not touch the Tacets’ one'),
+        { id: 'hino', titulo: T('Continue o verso', 'Continue the verse'), sub: T('repita os sinais na ordem · pule o de bronze', 'repeat the signs in order · skip the bronze one'),
           voz: T('Uma música veio do outro lado, na minha memória. A música que nossos bardos fizeram para mim. Cada verso dela era um sinal que eu tinha que continuar.', 'A song came from the other side, in my memory. The song our bards made for me. Every verse of it was a sign I had to keep going on.') },
-        { id: 'ceder', titulo: T('Segure e solte na batida', 'Hold, and let go on the beat'), sub: T('o choro do pequeno marca a batida', 'the little one’s crying marks the beat'),
+        { id: 'ceder', titulo: T('Segure e solte no choro', 'Hold, and let go on the cry'), sub: T('solte quando o anel fechar', 'let go when the ring closes'),
           voz: T('A brasa não aguentava ser puxada sem parar. Era preciso ceder, no tempo certo, e o pequeno lá fora marcava o tempo chorando.', 'The ember could not bear being pulled without rest. I had to give, at the right time, and the little one outside kept the time with his crying.') },
-        { id: 'mesa', titulo: T('Toque em cada raia', 'Touch each lane'), sub: T('nas duas raias vivas, quando o sinal chega à linha · nas duas apagadas, quando quiser', 'in the two living lanes, when the sign reaches the line · in the two dark ones, whenever you like'),
+        { id: 'mesa', titulo: T('Siga o fio', 'Follow the thread'), sub: T('toque em quem o segura · segurar acende o caminho e gasta a brasa', 'touch the one who holds it · holding lights the way and spends the ember'),
           voz: T('Então eu vi a mesa, e a brasa estava em cima dela.', 'Then I saw the table, and the ember lay upon it.') },
-        { id: 'pulso', titulo: T('Tudo de uma vez', 'All of it at once'), sub: T('segure na faixa, toque nos sinais, solte na batida', 'hold in the band, touch the signs, let go on the beat'),
+        { id: 'pulso', titulo: T('Puxe-o de volta', 'Pull him back'), sub: T('segure para puxar · solte antes de o anel vermelho fechar', 'hold to pull · let go before the red ring closes'),
           voz: T('Do outro lado, alguma coisa grande respondeu.', 'On the other side, something big answered.') },
       ],
+      ouve: T('Escute o verso', 'Listen to the verse'), continua: T('Agora você', 'Now you'), cedo: T('cedo demais', 'too soon'), solte: T('solte no choro', 'let go on the cry'), segure: T('segure antes do choro', 'hold before the cry'), solta5: T('solte antes que ele puxe', 'let go before it pulls'), final: T('segure, e solte quando o anel fechar', 'hold, and let go when the ring closes'),
+      nomes: [T('a de rosto Lúmae', 'the one with a Lúmae face'), T('o de armadura', 'the one in armour'), T('o maior de todos', 'the biggest of them'), T('a de escamas', 'the one with scales')],
+      rodadas: [{ dono: 0, pede: T('Um fio desce até os Tacets. De quem é?', 'One thread runs down to the Tacets. Whose is it?') },
+        { dono: 3, pede: T('Um fio, apagado, desce até a lama do vale.', 'One thread, gone dark, runs down to the mud of the valley.'), lampejo: 'lampejo-madrinha', som: 'lampejo-agua', txt: (st) => (rota8(st) === 'A' ? T('Na crista, a Nymae com o chicote de água caía na lama.', 'On the crest, the Nymae with the whip of water fell into the mud.') : T('No fundo do poço seco, a Nymae com o chicote de água caía na lama.', 'At the bottom of the dry well, the Nymae with the whip of water fell into the mud.')) },
+        { dono: 2, pede: T('E o mais grosso desce até a brasa do Kronk.', 'And the thickest runs down to Kronk’s ember.'), lampejo: 'lampejo-maior', som: 'lampejo-riso', txt: T('No escuro do eclipse, uma criatura grande demais para ser Grakh ria, coberta de flechas.', 'In the dark of the eclipse, a creature too big to be a Grakh was laughing, covered in arrows.') }],
       progT: T('a brasa', 'the ember'), tensaoT: T('o que resta dela', 'what is left of it'),
-      raias: [T('a que apagava', 'the one who put out'), T('o cavaleiro dos portões', 'the knight at the gates'), T('a da porta pequena', 'the one at the small door'), T('o que ria', 'the one who laughed')],
       falha: [T('A brasa escorregou das minhas mãos.', 'The ember slipped out of my hands.'), T('Lá fora, o pequeno ainda chamava o nome.', 'Outside, the little one was still calling the name.')],
       tentar: T('Buscar a brasa outra vez', 'Reach for the ember again'),
-      lampejoMadrinha: T('Na crista, a Nymae com o chicote de água caía na lama.', 'On the crest, the Nymae with the whip of water fell into the mud.'),
-      lampejoMaior: T('No escuro do eclipse, uma criatura grande demais para ser Grakh ria, coberta de flechas.', 'In the dark of the eclipse, a creature too big to be a Grakh was laughing, covered in arrows.'),
       grrum: T('GRRUM', 'GRRUM'),
     },
   },
@@ -319,7 +319,7 @@ window.LIVRO = {
           { t: T('O primeiro ano. Os Tacets ficaram uma semana na beira, de frente para o barco. Nunca entendi como pensam, nem se pensam: o meu povo os fez sem imaginação, só com o dever de obedecer. Não sei a quem obedeciam naquela praia, nem o que decidiram sozinhos, mas na segunda semana voltaram pelo caminho por onde tínhamos vindo. Deixei os pensamentos soltos por um instante, e um dedo acendeu. Nada aconteceu.', 'The first year. The Tacets stood a week at the edge, facing the boat. I never understood how they think, or whether they think: my people made them without imagination, with nothing but the duty to obey. I do not know whom they were obeying on that beach, or what they decided on their own, but in the second week they went back the way we had come. I let my thoughts loose for a moment, and one finger lit. Nothing happened.') },
           { t: T('O terceiro ano. Uma Meré subiu ao lado do barco para ver o que brilhava. As Merés, como os Verthane, estão entre os povos que eu menos conheci em mais de um século de vida. Tive vontade de estudá-la, de conversar com ela, e mesmo assim fiquei a noite toda imóvel. Ela também.', 'The third year. A Meré came up beside the boat to see what was shining. The Merés, like the Verthane, are among the peoples I have known least in more than a century of life. I wanted to study her, to talk to her, and even so I stayed still all night. So did she.') },
           { t: T('O sétimo ano. Deixei a cabeça trabalhar do anoitecer ao amanhecer, e a luz ficou acesa a noite inteira, a primeira noite assim desde a minha partida da Pira. Nada aconteceu.', 'The seventh year. I let my head work from dusk to dawn, and the light stayed on the whole night, the first night like that since I left the Pyre. Nothing happened.') },
-          { t: T('O décimo segundo ano. Uma tempestade me jogou de volta na costa. Passei três dias escuro, deitado no barco, até a maré me levar de volta para o meio do mar.', 'The twelfth year. A storm threw me back onto the coast. I spent three days dark, lying in the boat, until the tide carried me back out to the open sea.'), apaga: 14 },
+          { t: T('O décimo segundo ano. Uma tempestade me jogou de volta na costa. Passei dias escuro, deitado no barco, até a maré me levar de volta para o meio do mar.', 'The twelfth year. A storm threw me back onto the coast. I spent days dark, lying in the boat, until the tide carried me back out to the open sea.'), apaga: 14 },
           { t: T('O décimo sexto ano. Passou o primeiro navio de Redom, longe, de vela vermelha. Eu não esperava ver um deles naquela parte do mundo, que era dos Queimados e do povo da Orla. Só de pensar nisso as mãos acenderam, mas o navio estava longe demais para notar uma luz pequena num barco pequeno.', 'The sixteenth year. The first Redom ship went by, far off, under a red sail. I had not expected to see one of theirs in that part of the world, which belonged to the Burned and to the Shore folk. Just thinking about it lit my hands, but the ship was too far away to notice a small light on a small boat.') },
           { t: T('O vigésimo primeiro ano. A mesma paisagem, a mesma solidão. Os pensamentos vinham como as ondas, sem controle, e com eles as perguntas velhas: por que eu me recuso a morrer, se é para viver assim? Eu brilhava como um farol no meio do mar.', 'The twenty-first year. The same view, the same solitude. Thoughts came like the waves, beyond control, and with them the old questions: why do I refuse to die, if this is how I live? I shone like a lighthouse in the middle of the sea.') },
         ],
@@ -330,7 +330,7 @@ window.LIVRO = {
     { id: 'parte-I', parte: 'I', zona: 'mar', fundo: { img: IMG('mar-dia'), kb: 'in', dim: .62, clima: null },
       cartao: { num: 'I', nome: T('O Sal', 'The Salt'), epigrafe: T('Quem mora na água não deixa pegada.', 'Whoever lives in the water leaves no footprint.'), fonte: T('ditado das Merés', 'saying of the Merés') } },
 
-    { id: 'a01', zona: 'mar', fundo: { img: IMG('barco-amanhecer'), kb: 'in', dim: .42, foco: '40% 55%', clima: null }, capitular: true,
+    { id: 'a01', zona: 'mar', fundo: { lado: 'dir', img: IMG('barco-amanhecer'), kb: 'in', dim: .42, foco: '40% 55%', clima: null }, capitular: true,
       sons: [{ voz: 'a01-barco', p: 0 }],
       pensa: [{ id: 'anos', voz: 'p-anos', atraso: 9000, luz: 3, tomSeguir: 'curiosidade', t: T('Vinte e um anos.', 'Twenty-one years.'),
         mais: [T('Fazia vinte e um anos que, no meio de uma tarde, o dia tinha sido comido, como dizem os Grakh, e uma criança tinha nascido logo depois, com as minhas mãos em cima dela.', 'It had been twenty-one years since, in the middle of an afternoon, the day was eaten, as the Grakh say, and a child was born soon after, with my hands on him.'),
@@ -361,7 +361,7 @@ window.LIVRO = {
       ],
       dialogo: { interlocutor: 'Kaimana', rodadas: [
         { id: 'kaimana1', antes: [T('— Poucas moedas. Não tem mais guerra em cima da água. Nada desce.', '— Few coins. No more war on top of the water. Nothing comes down.')], opcoes: [
-          { id: 'gelo', tom: 'ternura', flag: 'gelo_kaimana', sfx: 'gelo-nasce', aviso: T('Kaimana mergulhou sorrindo.', 'Kaimana dived smiling.'), txt: T('Fazer o gelo assim mesmo.', 'Make the ice anyway.'),
+          { id: 'gelo', tom: 'ternura', flag: 'gelo_kaimana', sfx: 'gelo-nasce', aviso: T('Kaimana encostou o gelo no rosto e sorriu.', 'Kaimana held the ice to her face and smiled.'), txt: T('Fazer o gelo assim mesmo.', 'Make the ice anyway.'),
             resposta: [T('Concentrei-me e pedi ao frio que congelasse o ar e tomasse forma em minhas mãos. O gelo nasceu na minha palma, do tamanho de um punho, e ela o pegou com as duas mãos e o encostou no rosto. Ela amava essa sensação. Às vezes eu me sentia explorando a Meré, mas imaginava que aquilo devia ser muito prazeroso para ela e para os seus pares.', 'I concentrated and asked the cold to freeze the air and take shape in my hands. The ice was born in my palm, the size of a fist, and she took it in both hands and held it to her face. She loved that feeling. Sometimes I felt I was exploiting the Meré, but I imagined it must be very pleasurable to her and to her kind.')] },
           { id: 'preco', tom: 'ironia', sfx: 'moedas', sfx2: 'gelo-nasce', txt: T('“Quatro moedas compram quatro dias de água. O gelo custa cinco.”', '“Four coins buy four days of water. The ice costs five.”'),
             resposta: [T('— Cinco? — Ela riu, e não sei se achou graça. Cuspiu mais uma moeda, que parecia vir do fundo da garganta. Concentrei-me e pedi ao frio que congelasse o ar e tomasse forma em minhas mãos. O gelo nasceu na minha palma, do tamanho de um punho, e ela o pegou com as duas mãos e o encostou no rosto. Ela amava essa sensação. Às vezes eu me sentia explorando a Meré, mas imaginava que aquilo devia ser muito prazeroso para ela e para os seus pares.', '— Five? — She laughed, and I am not sure she found it funny. She spat out one more coin, which seemed to come from the bottom of her throat. I concentrated and asked the cold to freeze the air and take shape in my hands. The ice was born in my palm, the size of a fist, and she took it in both hands and held it to her face. She loved that feeling. Sometimes I felt I was exploiting the Meré, but I imagined it must be very pleasurable to her and to her kind.')] },
@@ -382,7 +382,7 @@ window.LIVRO = {
 
     { id: 'a03', zona: 'mar', fundo: { img: IMG('navio-redom'), kb: 'in', dim: .45, foco: '58% 45%', clima: null },
       texto: [
-        T('À tarde passou um navio de Redom, mais perto do que qualquer outro tinha passado. Era a terceira vela vermelha daquela semana. Quando cheguei ao mar, não se via nenhuma.', 'In the afternoon a Redom ship went by, closer than any had come before. It was the third red sail that week. When I first came to the sea, there were none to be seen.'),
+        T('À tarde passou um navio de Redom, mais perto do que qualquer outro tinha passado. Era a quinta vela vermelha daquela semana. Quando cheguei ao mar, não se via nenhuma.', 'In the afternoon a Redom ship went by, closer than any had come before. It was the fifth red sail that week. When I first came to the sea, there were none to be seen.'),
         T('Os homens no convés cantavam. Não ouvi a letra. Vi os remos subirem todos ao mesmo tempo e lembrei de uma coisa que tinha pensado no deserto, num tempo em que eu era mais feliz: nada vivo anda no mesmo passo se não houver alguém gritando com ele.', 'The men on deck were singing. I could not hear the words. I saw the oars rise all at the same moment and remembered something I had thought in the desert, at a time when I was happier: nothing alive moves in step unless someone is shouting at it.'),
       ],
       escolha: { id: 'navio', pergunta: T('Com o navio tão perto:', 'With the ship so close:'), opcoes: [
@@ -395,7 +395,7 @@ window.LIVRO = {
     // só para quem ficou aceso diante do navio
     { id: 'a03b', se: (st) => st.escolhas.navio === 'ficar', zona: 'mar', estado: 'alerta', fundo: { img: IMG('navio-besta'), kb: 'in', dim: .42, foco: '55% 35%', clima: null },
       texto: [
-        T('Depois ergueu uma besta e mirou em mim.', 'Then he raised a crossbow and aimed it at me.'),
+        T('O que me media ergueu uma besta e mirou em mim.', 'The one sizing me up raised a crossbow and aimed it at me.'),
         T('— Que porra é você? O que um velho que brilha está fazendo sozinho num barco desses, no meio do mar?', '— What the hell are you? What is a glowing old man doing alone in a tub like that, out in the middle of the sea?'),
       ],
       dialogo: { interlocutor: 'Redom', rodadas: [
@@ -417,7 +417,8 @@ window.LIVRO = {
     { id: 'parte-II', parte: 'II', zona: 'porto', fundo: { img: IMG('atracadouros'), kb: 'in', dim: .62, clima: 'poeira' },
       cartao: { num: 'II', nome: T('Ouro Molhado', 'Wet Gold'), epigrafe: T('O sol come quem não paga.', 'The sun eats whoever does not pay.'), fonte: T('prece dos Queimados', 'prayer of the Burned') } },
 
-    { id: 'b01', zona: 'porto', fundo: { img: IMG('atracadouros'), kb: 'in', dim: .42, foco: '55% 50%', clima: 'poeira' }, capitular: true,
+    { id: 'b01', aoEntrar: (st, h) => { if (st.escolhas.navio === 'ficar' && st.luz < 62) h.mudaLuz(62 - st.luz); },   // v3.8: o navio ainda anda na cabeça, e a luz sobe (sem isto, com a Luz abaixo de 60, as três opções ficavam travadas)
+      zona: 'porto', fundo: { img: IMG('atracadouros'), kb: 'in', dim: .42, foco: '55% 50%', clima: 'poeira' }, capitular: true,
       sons: [{ voz: 'b01-atracadouros', p: 0 }],
       texto: [
         T('Os Atracadouros da Maré ficam onde o mar entra no deserto e desiste. Meia dúzia de cais de pedra preta, barcos puxados para a areia e, atrás de tudo, os Picos de Cinza soltando fumaça para um céu que nunca chove.', 'The Tide Moorings sit where the sea comes into the desert and gives up. Half a dozen piers of black stone, boats dragged up onto the sand and, behind it all, the Ash Peaks breathing smoke into a sky that never rains.'),
@@ -437,14 +438,14 @@ window.LIVRO = {
 
     { id: 'b02', zona: 'porto', fundo: { img: IMG('oyelu'), kb: 'in', dim: .4, foco: '30% 40%', lado: 'dir', clima: 'poeira' }, capitular: true,
       texto: [
-        T('Oyelu vende água e carne na ponta do terceiro cais. É velha, tem os braços riscados de cicatrizes de brasa do pulso ao ombro, uma para cada inimigo cujo sangue deu ao sol, e me cobra o dobro do que cobra dos outros desde o primeiro ano.', 'Oyelu sells water and meat at the end of the third pier. She is old, her arms are scored with brand scars from wrist to shoulder, one for each enemy whose blood she has given to the sun, and she has charged me double what she charges anyone else since the first year.'),
+        T('Oyelu vende água e carne na ponta do último cais. É velha, tem os braços riscados de cicatrizes de brasa do pulso ao ombro, uma para cada inimigo cujo sangue deu ao sol, e me cobra o dobro do que cobra dos outros desde o primeiro ano.', 'Oyelu sells water and meat at the end of the last pier. She is old, her arms are scored with brand scars from wrist to shoulder, one for each enemy whose blood she has given to the sun, and she has charged me double what she charges anyone else since the first year.'),
         T('Nunca reclamei, e ela nunca deixou de cobrar. Em vinte anos, foi o mais perto que cheguei de ter uma conhecida.', 'I never complained, and she never stopped charging. In twenty years, it was the closest I came to having an acquaintance.'),
         // v3.6 · P58: quem o conhece há vinte anos devolve o temperamento (só com um tom claro)
         se((st) => tomDom(st) === 'ironia', T('— Vinte anos, e ainda acha graça de tudo.', '— Twenty years, and you still find everything funny.')),
         se((st) => tomDom(st) === 'ternura', T('— Vinte anos, e ainda dá o que ninguém pediu.', '— Twenty years, and you still give what nobody asked for.')),
         se((st) => tomDom(st) === 'frieza', T('— Vinte anos, e nunca sorriu pra mim.', '— Twenty years, and you never once smiled at me.')),
         se((st) => tomDom(st) === 'curiosidade', T('— Vinte anos, e ainda pergunta o que não é da sua conta.', '— Twenty years, and you still ask what is none of your business.')),
-        se((st) => !!st.f.desceu_aceso, T('Ela olhou para os meus braços acesos, depois para o meu rosto, e cobrou o triplo.', 'She looked at my lit arms, then at my face, and charged triple.')),
+        se((st) => !!st.f.desceu_aceso, T('Ela olhou para os meus braços acesos, depois para o meu rosto, e cobrou mais ainda.', 'She looked at my lit arms, then at my face, and charged even more.')),
         se((st) => !!st.f.navio_viu, T('— Ouro Molhado. Os de Redom falam de um fantasma no mar. — Ela cuspiu de lado. — Falam com medo. Gosto disso.', '— Wet Gold. The Redom men talk about a ghost out at sea. — She spat to one side. — They talk about it scared. I like that.')),
       ],
       dialogo: { interlocutor: 'Oyelu', rodadas: [
@@ -456,7 +457,7 @@ window.LIVRO = {
           { id: 'gelo', tom: 'ternura', luz: 4, flag: 'gelo_oyelu', sfx: 'gelo-nasce', riscavel: true, se: (st) => st.escolhas.cais !== 'apagar', motivo: T('apagado demais para pedir o frio', 'too dark inside to ask for the cold'), aviso: T('Oyelu encostou o gelo na nuca e fechou os olhos.', 'Oyelu pressed the ice to the back of her neck and closed her eyes.'), txt: T('Fazer gelo num pote, debaixo da tábua, e oferecer junto.', 'Make ice in a pot, under the plank, and offer it as well.'),
             resposta: [T('Pedi o frio à água do odre, e ele veio de má vontade, porque ali tudo é fogo. Ela tocou o gelo com a ponta do dedo e tirou o dedo depressa, depois tocou outra vez. Não cobrou a carne.', 'I asked the water in the skin for cold, and it came grudgingly, because everything there is fire. She touched the ice with a fingertip and pulled it back quickly, then touched it again. She did not charge for the meat.')] },
         ] },
-        { id: 'oyelu2', antes: [T('— A coluna de Redom passou faz um mês. Dois mil, dos fortes. Beberam a fonte de Kesh até a lama e não pediram. Beberam como se tudo fosse deles.', '— Redom’s column came through a month ago. Two thousand, strong ones. They drank Kesh’s spring down to the mud and did not ask. They drank as if all of it were theirs.')], opcoes: [
+        { id: 'oyelu2', antes: [T('— A coluna de Redom passou faz quatro dias. Dois mil, dos fortes. Beberam a fonte de Kesh até a lama e não pediram. Beberam como se tudo fosse deles.', '— Redom’s column came through four days ago. Two thousand, strong ones. They drank Kesh’s spring down to the mud and did not ask. They drank as if all of it were theirs.')], opcoes: [
           { id: 'aliados', tom: 'curiosidade', txt: T('“Vocês são homens, eles também. Nunca pensaram em fazer um acordo com eles?”', '“You are men, and so are they. Did you never think of making some agreement with them?”'),
             resposta: [T('— Eles rezam para um homem de ferro e uma mulher de balança. Nós damos sangue ao sol. — Ela mostrou os braços. — Para Redom, isto aqui é coisa de bicho. E nós trocamos com os Grakh. Quem vende ao Grakh, para Redom, é Grakh.', '— They pray to a man of iron and a woman with scales. We give blood to the sun. — She showed me her arms. — To Redom, this is animal business. And we trade with the Grakh. Whoever sells to the Grakh, to Redom, is Grakh.'),
               T('Disse isso sem raiva. Os Queimados não lutam por ninguém. Vendem a quem paga e somem nos Picos quando Redom passa.', 'She said it without anger. The Burned fight for no one. They sell to whoever pays and vanish into the Peaks when Redom comes through.')] },
@@ -540,22 +541,22 @@ window.LIVRO = {
       minijogo: 'compasso',
       depois: (st) => { const r = st.jogos.compasso || {};
         return [r.vistos ? T('Uma vez um deles virou o rosto para trás e me achou aceso. O compasso quebrou para quatro, e eu me deitei na areia, esvaziando a cabeça, até ele voltar ao três.', 'Once one of them turned its face back and found me lit. The count broke into four, and I lay in the sand, emptying my mind, until it went back to three.')
-            : T('Segui-os por três noites, sempre a uma duna de distância, e nenhum deles virou o rosto para mim.', 'I followed them for three nights, always a dune behind, and not one of them turned its face toward me.'),
+            : T('Segui-os noite após noite, sempre a uma duna de distância, e nenhum deles virou o rosto para mim.', 'I followed them night after night, always a dune behind, and not one of them turned its face toward me.'),
           (r.errados || 0) >= 2 ? T('Perdi-os em duas bifurcações e só os achei pelas pegadas, antes que o vento as apagasse.', 'I lost them at two forks and found them again only by their footprints, before the wind could wipe them out.') : null].filter(Boolean); } },
 
     { id: 'c02', zona: 'deserto', fundo: { img: IMG('crista-vale'), kb: 'in', dim: .42, foco: '55% 55%', clima: 'poeira' }, capitular: true, bebe: true,
       pensa: [{ id: 'kronk', voz: 'p-kronk', atraso: 11000, luz: 3, tomSeguir: 'ternura', t: T('Em algum lugar ali embaixo.', 'Somewhere down there.'),
         mais: [T('Em algum lugar daqueles acampamentos havia um Grakh de vinte e um anos com o nome do primeiro som que fez, como todos eles. Mas aquele me importava: foi a minha magia que deixou que ele fizesse esse primeiro som. Agora ele estava entre dois mil homens de Redom e algumas centenas de Tacets, e eu, numa duna.', 'Somewhere in those camps there was a Grakh of twenty-one, named for the first sound he ever made, like all of them. But that one mattered to me: it was my magic that let him make that first sound. Now he was between two thousand Redom men and a few hundred Tacets, and I was on a dune.')] }],
       texto: [
-        T('Na terceira manhã os Tacets pararam numa depressão entre as dunas, todos ao mesmo tempo, e ficaram de pé, imóveis, virados para o sul.', 'On the third morning the Tacets stopped in a hollow between the dunes, all at the same moment, and stood there, motionless, facing south.'),
+        T('Numa manhã, os Tacets pararam numa depressão entre as dunas, todos ao mesmo tempo, e ficaram de pé, imóveis, virados para o nascente.', 'One morning the Tacets stopped in a hollow between the dunes, all at the same moment, and stood there, motionless, facing east.'),
         T('Do alto da duna eu vi para onde olhavam. Adiante havia um poço com acampamentos em volta, pequenos e espalhados. O que restava da Pira. Do outro lado, vinda do rumo das Goelas, uma coluna de poeira longa e reta, de gente que marchava no passo de dois, esquerda e direita, sem repouso, que é como os homens marcham. Era Redom.', 'From the top of the dune I saw what they were looking at. Ahead there was a well with camps around it, small and scattered. Whatever was left of the Pyre. On the far side, coming from the direction of the Gullets, a long straight column of dust, of people marching in a count of two, left and right, with no rest, which is how men march. It was Redom.'),
         T('Eram os dois mil de que Oyelu tinha falado, e eu acreditei, daquela distância, que fossem mesmo dos fortes.', 'These were the two thousand Oyelu had spoken of, and even from that distance I believed they were strong ones.'),
         T('Os Tacets esperavam alguma coisa que eu não sabia o que era.', 'The Tacets were waiting for something I could not name.'),
       ],
       escolha: { id: 'crista', pergunta: T('Da crista:', 'From the crest:'), opcoes: [
         { id: 'descer', tom: 'ternura', flag: 'tentou_descer', txt: T('Descer até a Pira e avisá-los.', 'Go down to the Pyre and warn them.'),
-          resultado: [T('Dei três passos duna abaixo. Para que me ouvissem eu teria de chegar perto, e para chegar perto, de dia, entre dois exércitos e centenas de olhos de pedra, teria de ser outra coisa que não um Lúmae.', 'I took three steps down the dune. For them to hear me I would have to get close, and to get close, by day, between two armies and hundreds of stone eyes, I would have to be something other than a Lúmae.'),
-            T('Voltei para a crista. Foram os três passos mais compridos que dei em um século.', 'I went back to the crest. They were the longest three steps I had taken in a century.')] },
+          resultado: [T('Desci meia duna. Para que me ouvissem eu teria de chegar perto, e para chegar perto, de dia, entre dois exércitos e centenas de olhos de pedra, teria de ser outra coisa que não um Lúmae.', 'I went halfway down the dune. For them to hear me I would have to get close, and to get close, by day, between two armies and hundreds of stone eyes, I would have to be something other than a Lúmae.'),
+            T('Voltei para a crista. Foi a meia duna mais comprida que desci em um século.', 'I went back to the crest. It was the longest half a dune I had gone down in a century.')] },
         { id: 'ficar', tom: 'frieza', txt: T('Ficar e olhar.', 'Stay and watch.'),
           resultado: [T('Fiquei. É o que eu sei fazer melhor: estar longe e ver.', 'I stayed. It is what I do best: be far away and see.')] },
       ] } },
@@ -572,14 +573,17 @@ window.LIVRO = {
           ? T('A água veio antes de qualquer carga. A do poço maior se ergueu toda de uma vez, passou da altura das dunas e foi pelo vale até a crista onde Redom estava formado.', 'The water came before any charge. The water of the largest well rose all at once, climbed past the height of the dunes and went down the valley to the crest where Redom stood in formation.')
           : T('Redom desceu a crista em carga, e a água veio no meio dela. A do poço maior se ergueu toda de uma vez, passou da altura das dunas e engoliu metade da carga.', 'Redom came down the crest in a charge, and the water came in the middle of it. The water of the largest well rose all at once, climbed past the height of the dunes and swallowed half the charge.')),
         T('Água não sobe contra o próprio peso. Alguém estava conjurando, pedindo a ela, e não pedia com cortesia.', 'Water does not rise against its own weight. Someone was conjuring, asking it, and not asking politely.'),
-        T('Os Tacets se moveram então, todos de uma vez, e o compasso que eu ouvia havia três noites quebrou para quatro. O silêncio entre os passos virou passo. Era o ataque.', 'Then the Tacets moved, all at once, and the count I had been hearing for three nights broke into four. The silence between the steps became a step. It was the attack.'),
+        T('Os Tacets se moveram então, todos de uma vez, e o compasso que eu tinha seguido pelas dunas quebrou para quatro. O silêncio entre os passos virou passo. Era o ataque.', 'Then the Tacets moved, all at once, and the count I had followed across the dunes broke into four. The silence between the steps became a step. It was the attack.'),
       ],
       escolha: { id: 'olhar', pergunta: T('De tão longe, Aheryn olha para:', 'From so far off, Aheryn watches:'), opcoes: [
         { id: 'bronze', tom: 'curiosidade', flag: 'viu_bronze', txt: T('Os Tacets.', 'The Tacets.'),
           resultado: [T('Desceram a duna contra a linha de Redom sem desviar um passo. Passaram ao lado dos acampamentos da Pira sem se virar para eles. E a linha de Redom, que dali era um risco escuro na areia, começou a se dobrar.', 'They went down the dune against Redom’s line without turning a step aside. They passed beside the Pyre’s camps without turning toward them. And Redom’s line, which from there was a dark stroke on the sand, began to bend.')] },
         { id: 'agua', tom: 'curiosidade', flag: 'viu_conjuradora', riscavel: true, se: sobrio, motivo: T('os olhos turvos de vinho', 'my eyes blurred with wine'), txt: T('A água.', 'The water.'),
-          resultado: [T('No alto da crista, onde a água tinha batido, uma figura pequena girava os braços, e a água girava com ela, em cordas, em chicotes, derrubando a gente de Redom aos dez. Em mais de um século, eu não tinha visto conjuradora com tanto domínio da concentração.', 'At the top of the crest, where the water had struck, a small figure was swinging her arms, and the water swung with her, in ropes, in whips, knocking down Redom’s people ten at a time. In more than a century, I had not seen a conjurer with such command of focus.'),
-            T('E os Tacets passavam por ela, a um palmo, e não a tocavam.', 'And the Tacets passed her, a hand’s breadth away, and did not touch her.')] },
+          // na rota B do Cap. VIII ela luta e morre no fundo do poço seco
+          resultado: (st) => (rota8(st) === 'A' ? [T('No alto da crista, onde a água tinha batido, uma figura pequena girava os braços, e a água girava com ela, em cordas, em chicotes, derrubando a gente de Redom aos dez. Em mais de um século, eu não tinha visto conjuradora com tanto domínio da concentração.', 'At the top of the crest, where the water had struck, a small figure was swinging her arms, and the water swung with her, in ropes, in whips, knocking down Redom’s people ten at a time. In more than a century, I had not seen a conjurer with such command of focus.'),
+            T('E os Tacets passavam por ela, a um palmo, e não a tocavam.', 'And the Tacets passed her, a hand’s breadth away, and did not touch her.')]
+            : [T('Dentro do poço que tinha secado, uma figura pequena girava os braços, e a água girava com ela, em cordas, em chicotes, derrubando a gente de Redom aos dez. Em mais de um século, eu não tinha visto conjuradora com tanto domínio da concentração.', 'Down in the well that had run dry, a small figure was swinging her arms, and the water swung with her, in ropes, in whips, knocking down Redom’s people ten at a time. In more than a century, I had not seen a conjurer with such command of focus.'),
+              T('E os Tacets contornavam a boca do poço, a um palmo, e não desciam até ela.', 'And the Tacets went around the mouth of the well, a hand’s breadth away, and did not go down to her.')]) },
         { id: 'grakh', tom: 'ternura', flag: 'viu_grande', txt: T('Os Grakh.', 'The Grakh.'),
           resultado: [T('Os Grakh subiram a duna atrás dos Tacets, entrando pelos buracos que eles abriam. Na frente ia o maior deles, e mesmo dali se via que os outros abriam caminho para ele. Lá no meio da linha de Redom, um ponto parou de lutar com os outros e foi na direção dele.', 'The Grakh came up the dune behind the Tacets, pouring through the holes they made. At the front went the biggest of them, and even from there you could see the others making way for him. Out in the middle of Redom’s line, one point stopped fighting the others and went toward him.')] },
       ] } },
@@ -599,7 +603,7 @@ window.LIVRO = {
     { id: 'd03', zona: 'deserto', fundo: { img: IMG('vale-tarde'), kb: 'in', dim: .45, foco: '50% 55%', clima: 'poeira' },
       sons: [{ voz: 'd03-crista', p: 2 }, { voz: 'd03-desci', p: 3 }],
       texto: [
-        T('Quando a batalha acabou, uma fila curta de soldados saiu do vale a pé, para o lado das Goelas, carregando outros nos poucos cavalos que sobravam. Daquela distância eu não podia contá-los. Eram menos de cem.', 'When the battle ended, a short line of soldiers left the valley on foot, toward the Gullets, carrying others on the few horses that were left. From that distance I could not count them. They were fewer than a hundred.'),
+        T('Quando a batalha acabou, a água não se ergueu mais. Quem a conjurava tinha caído. Uma fila curta de soldados saiu do vale a pé, para o lado das Goelas, carregando outros nos poucos cavalos que sobravam. Daquela distância eu não podia contá-los. Eram menos de cem.', 'When the battle ended, the water did not rise again. Whoever had conjured it had fallen. A short line of soldiers left the valley on foot, toward the Gullets, carrying others on the few horses that were left. From that distance I could not count them. They were fewer than a hundred.'),
         T('Esperei o tempo de os Tacets esfriarem. Eu precisava ter certeza de que nenhum, meio quebrado, ia se levantar quando eu chegasse perto. Quando me levantei da crista, o sol já estava baixo.', 'I waited long enough for the Tacets to cool. I had to be sure that none of them, half broken, would get up when I came near. When I rose from the crest, the sun was already low.'),
         T('Eu já tinha esperado assim uma vez, uma noite inteira, enquanto as luzes da minha cidade se apagavam de dentro para fora. Daquela vez, quando desci, só sobravam os Tacets entre os mortos. Desta vez, não sobrava nenhum de pé.', 'I had waited like that once before, a whole night long, while the lights of my city went out from the inside. That time, when I went down, only the Tacets were left among the dead. This time, not one of them was left standing.'),
         T('Desci.', 'I went down.'),
@@ -622,10 +626,10 @@ window.LIVRO = {
               T('— Velho da luz. — Disse para os de trás, depois para mim. — Velhos contar. Humano da luz fazer Kronk nascer.', '— Old one of the light. — She said it to the ones behind her, then to me. — Old ones tell. Human of the light make Kronk be born.'),
               T('Pelo jeito eu tinha mais um título, agora entre os Grakh. Entre os poucos que tinham sobrado.', 'It seemed I had one more title, now among the Grakh. Among the few who were left.')] },
         ] },
-        { id: 'ikk2', antes: (st) => [st.escolhas.ikk1 === 'luz' ? T('— Velho chegar tarde.', '— Old one come late.') : T('— Velho querer o quê?', '— Old one want what?')], opcoes: [
-          { id: 'agua', tom: 'ternura', flag: 'deu_agua', aviso: T('Ikk bebeu olhando para mim.', 'Ikk drank looking at me.'), txt: T('Dar a ela o odre de água.', 'Give her the skin of water.'),
+        { id: 'ikk2', antes: (st) => [st.escolhas.ikk1 === 'lingua' ? T('— Água onde?', '— Water where?') : st.escolhas.ikk1 === 'luz' ? T('— Velho chegar tarde.', '— Old one come late.') : T('— Velho querer o quê?', '— Old one want what?')], opcoes: [
+          { id: 'agua', tom: 'ternura', flag: 'deu_agua', aviso: T('Ikk bebeu olhando para mim.', 'Ikk drank looking at me.'), txt: (st) => (st.escolhas.odre === 'vinho' ? T('Dar a ela a água que me restava.', 'Give her what water I had left.') : T('Dar a ela o odre de água.', 'Give her the skin of water.')),
             resposta: [T('Ela bebeu metade depressa demais, soluçou, e passou o resto para trás, para as crias, sem tirar os olhos de mim.', 'She drank half too fast, hiccupped, and passed the rest back to the children, without taking her eyes off me.')] },
-          { id: 'perguntar', tom: 'curiosidade', txt: T('“O que aconteceu aqui?”', '“What happened here?”'),
+          { id: 'perguntar', tom: 'curiosidade', txt: (st) => (st.escolhas.ikk1 === 'lingua' ? T('“A água é para depois. O que aconteceu aqui?”', '“The water can wait. What happened here?”') : T('“O que aconteceu aqui?”', '“What happened here?”')),
             resposta: [T('— Redom vir. Pedra vir. Água vir. Maior vir. — Ela apontou o vale com a ponta da flecha. — Todo mundo morrer. Ikk ter medo.', '— Redom come. Stone come. Water come. Biggest come. — She pointed at the valley with the arrowhead. — Everyone die. Ikk have fear.')] },
           { id: 'cala', silencio: true, tom: 'frieza',
             resposta: [T('Fiquei calado, e ela contou do mesmo jeito.', 'I kept quiet, and she told me anyway.'),
@@ -651,13 +655,13 @@ window.LIVRO = {
       sons: [{ sfx: 'choro-gup', p: 1, v: .55 }, { voz: 'd06-som', p: 3, se: (st) => !shaaViva(st) }, { voz: 'd06-som-viva', p: 3, se: shaaViva }],
       texto: [
         T('Já era quase noite quando ouvi o choro.', 'It was nearly night when I heard the crying.'),
-        T('Um Grakh pequeno estava agachado no meio do vale, em cima de um corpo três vezes maior que ele. Chorava como os Grakh choram, para fora, alto, com raiva, e entre um choro e outro dizia a mesma palavra.', 'A small Grakh was crouched in the middle of the valley, over a body three times his size. He was crying the way the Grakh cry, outward, loud, angry, and between one sob and the next he said the same word.'),
+        T('Um Grakh pequeno estava agachado no meio do vale, em cima de um corpo muitas vezes maior que ele. Chorava como os Grakh choram, para fora, alto, com raiva, e entre um choro e outro dizia a mesma palavra.', 'A small Grakh was crouched in the middle of the valley, over a body many times his size. He was crying the way the Grakh cry, outward, loud, angry, and between one sob and the next he said the same word.'),
         T('— Kronk. Kronk. Kronk.', '— Kronk. Kronk. Kronk.'),
         (st) => (shaaViva(st) ? T('Era o som. Eu o tinha ouvido pela primeira vez saindo de uma cria, numa roda de cem Grakh calados, e o tinha ouvido virar nome na boca da mãe dele. Era o Grakh que eu tinha salvado.', 'It was the sound. I had heard it for the first time coming out of a newborn, in a ring of a hundred silent Grakh, and I had heard it become a name in his mother’s mouth. It was the Grakh I had saved.')
           : T('Era o som. Eu o tinha ouvido pela primeira vez saindo de uma cria, numa roda de cem Grakh calados, e o tinha ouvido virar nome na boca de uma mãe que morria. Era o Grakh que eu tinha salvado.', 'It was the sound. I had heard it for the first time coming out of a newborn, in a ring of a hundred silent Grakh, and I had heard it become a name in the mouth of a dying mother. It was the Grakh I had saved.')),   // v3.6: com a Shaa viva no V, ela não morria quando disse o nome (gravação d06-som-viva)
         T('Ele estava caído de lado, com o rosto para as tendas, e a areia em volta tinha escurecido e já não escurecia mais. Tinha um corte fundo atrás da coxa, e a mão ainda fechada no cabo de uma maça.', 'He had fallen on his side, his face toward the tents, and the sand around him had darkened and was darkening no more. There was a deep cut behind his thigh, and his hand was still closed on the haft of a mace.'),
         se(denteFicou, T('No pescoço dele, preso numa corda, havia um dente que eu conhecia. Muito tempo antes, a mãe dele o pôs num couro diante de mim, e eu disse que ela ficasse com ele.', 'Around his neck, tied on a cord, was a tooth I knew. Long before, his mother had set it on a hide in front of me, and I had told her to keep it.')),
-        se(dorghAqui, T('A poucos passos, de costas, com três lanças de Redom no peito, estava um Grakh de moicano preto, cicatriz comprida no rosto e o braço marcado por um golpe que tinha fechado havia muito.', 'A few steps away, on his back, with three Redom spears in his chest, lay a Grakh with a black mohawk, a long scar down his face and an arm marked by a blow that had closed long ago.')),
+        se(dorghAqui, T('A poucos passos, de costas, com duas lanças de Redom no peito, estava um Grakh de moicano preto, cicatriz comprida no rosto e o braço marcado por um golpe que tinha fechado havia muito.', 'A few steps away, on his back, with two Redom spears in his chest, lay a Grakh with a black mohawk, a long scar down his face and an arm marked by a blow that had closed long ago.')),
         T('Era o maior Grakh que eu já tinha visto, e eu o tinha visto caber nas duas mãos de Hessa.', 'He was the biggest Grakh I had ever seen, and I had seen him fit in Hessa’s two hands.'),
         T('Ajoelhei do outro lado do corpo. O pequeno parou de chorar e mostrou os dentes para mim.', 'I knelt on the other side of the body. The little one stopped crying and bared his teeth at me.'),
       ],
@@ -675,9 +679,12 @@ window.LIVRO = {
     { id: 'parte-V', parte: 'V', zona: 'campo', fundo: { img: IMG('veias-noite'), kb: 'in', dim: .65, clima: 'estrelas' },
       cartao: { num: 'V', nome: T('Por Trás da Existência', 'Behind Existence'), epigrafe: T('Dumael, dumael, corvethune sæl’orin.', 'Dumael, dumael, corvethune sæl’orin.'), fonte: T('louvor Lúmae, quarto verso', 'Lúmae hymn, fourth verse') } },
 
-    { id: 'e01', zona: 'campo', fundo: { img: IMG('aheryn-ajoelhado'), kb: 'in', dim: .4, foco: '45% 45%', clima: 'estrelas' }, capitular: true, bebe: true,
+    { id: 'e01', zona: 'campo', fundo: { lado: 'dir', img: IMG('aheryn-ajoelhado'), kb: 'in', dim: .4, foco: '45% 45%', clima: 'estrelas' }, capitular: true, bebe: true,
       texto: [
-        T('Encostei dois dedos no pescoço dele. Lá dentro, muito fundo, alguma coisa ainda batia, de longe em longe, como o último espasmo de um peixe já pescado.', 'I put two fingers to his throat. Inside, very deep, something was still beating, now and then, like the last twitch of a fish already caught.'),
+        T('Encostei dois dedos no pescoço do Kronk. Lá dentro, muito fundo, alguma coisa ainda batia, de longe em longe, como o último espasmo de um peixe já pescado.', 'I put two fingers to Kronk’s throat. Inside, very deep, something was still beating, now and then, like the last twitch of a fish already caught.'),
+        // quanto ele demorou lendo o campo (jogos.campo.tempo): 0 cedo, 1 normal, 2 tarde
+        se((st) => (st.jogos.campo || {}).tempo === 0, T('A pele ainda estava quente.', 'The skin was still warm.')),
+        se((st) => (st.jogos.campo || {}).tempo === 2, T('A pele já tinha esfriado, como a areia.', 'The skin had already gone cold, like the sand.')),
         T('O pequeno tinha recomeçado. Kronk. Kronk. Mais baixo, sem raiva e sem esperança, como quem bate na porta de uma casa vazia.', 'The little one had started again. Kronk. Kronk. Quieter, without anger and without hope, like someone knocking on the door of an empty house.'),
         T('Ali eu vi um propósito: uma chance de deixar a minha existência vazia um pouco menos vazia.', 'There I saw a purpose: a chance to make my empty existence a little less empty.'),
         se((st) => temPedra(st) && pedraMao(st), T('{P1} estava solta no meu bolso desde o caminho. Olhei para ela e a guardei no pano. Não era hora para pedras.', '{P1} had been loose in my pocket since the road. I looked at it and put it back in the cloth. It was no time for stones.')),
@@ -722,13 +729,13 @@ window.LIVRO = {
         T('A primeira que reconheci tinha o rosto do meu povo.', 'The first one I recognised had the face of my people.'),
         T('A mesma simetria, as mesmas linhas debaixo da pele da testa, do pescoço, do peito. Mas as linhas dela estavam escuras, translúcidas e apagadas, e eu já as tinha visto assim.', 'The same symmetry, the same lines beneath the skin of the forehead, the throat, the chest. But her lines were dark, translucent and unlit, and I had seen them like that before.'),
         T('Na noite do Apagar, enquanto eu me escondia, uma figura assim andou pelas ruas da nossa cidade sem pressa nenhuma, e as luzes se apagavam em volta dela, uma a uma, de dentro para fora. Quem estava perto parava de acender. Pensar deixava de servir. Era a que apagava, o avesso de toda magia.', 'On the night of the Putting Out of the Lights, while I hid, a figure like that walked through the streets of our city in no hurry at all, and the lights went out around her, one by one, from the inside. Whoever was near stopped being able to light. Thinking stopped being of any use. She was the one who put out, the reverse of all magic.'),
-        T('Ela estava sentada à mesa, com o rosto de todos os meus mortos. Os fios que saíam das mãos dela desciam até o vale, até cada um dos Tacets que eu tinha seguido por três noites.', 'She sat at the table with the face of all my dead. The threads that came from her hands went down to the valley, to every one of the Tacets I had followed for three nights.'),
+        T('Ela estava sentada à mesa, com o rosto de todos os meus mortos. Os fios que saíam das mãos dela desciam até o vale, até cada um dos Tacets que eu tinha seguido no escuro.', 'She sat at the table with the face of all my dead. The threads that came from her hands went down to the valley, to every one of the Tacets I had followed in the dark.'),
         T('Os Tacets não tinham deixado a conjuradora passar por descuido. Foi ela que não os deixou tocá-la.', 'The Tacets had not let the conjurer pass by oversight. It was she who would not let them touch her.'),
       ] },
 
     { id: 'e04b', zona: 'mesa', classe: 'mesa', fundo: { img: IMG('vontade-korath'), kb: 'in', dim: .3, foco: '50% 35%', clima: null },
       pensa: [{ id: 'golpes', voz: 'p-golpes', atraso: 10000, luz: 3, tomSeguir: 'frieza', t: T('Golpes limpos.', 'Clean blows.'),
-        mais: (st) => [jogouV(st) ? T('Como os do soldado que empurrou a besta para baixo, nas Goelas.', 'Like those of the soldier who pushed the crossbow down, at the Gullets.')
+        mais: (st) => [jogouV(st) ? T('Como os do Tinido, que empurrou a besta para baixo, nas Goelas.', 'Like those of the Tinn, who pushed the crossbow down, at the Gullets.')
           : T('Redom ainda reza para ele.', 'Redom still prays to him.')] }],
       texto: [
         T('A segunda cadeira era de um homem, ou quase: alguma coisa entre homem e outra coisa, de pele que lembrava pedra branca, e de armadura.', 'The second chair belonged to a man, or nearly: something between a man and something else, with skin like white stone, and in armour.'),
@@ -750,7 +757,7 @@ window.LIVRO = {
     { id: 'e04d', zona: 'mesa', classe: 'mesa', fundo: { img: IMG('vontade-vespera'), kb: 'in', dim: .3, foco: '50% 35%', clima: null },
       texto: [
         T('A quarta tinha escamas que pegavam uma luz que não havia ali, entre Nymae e Meré.', 'The fourth had scales that caught a light that was not there, between Nymae and Meré.'),
-        T('Na noite do Apagar, os nossos deixaram entrar uma mulher pela porta pequena, uma que trazia água. Naquele dia, a água das fontes ficou amarga de veneno.', 'On the night of the Putting Out, our people let a woman in through the small door, one who brought water. That day the water in the fountains turned bitter with poison.'),
+        T('Na noite do Apagar, os nossos deixaram entrar uma mulher pela porta pequena, uma que trazia água. Naquela noite, a água das fontes ficou amarga de veneno.', 'On the night of the Putting Out, our people let a woman in through the small door, one who brought water. That night the water in the fountains turned bitter with poison.'),
         T('Os olhos dela também estavam apagados. Quando olhei, o vale voltou de relance: a Nymae com o chicote de água, caindo de cara na lama, para não se levantar mais. A conjuradora.', 'Her eyes were dark too. When I looked, the valley came back in a flash: the Nymae with the whip of water, falling face down in the mud, never to get up again. The conjurer.'),
       ] },
 
@@ -812,7 +819,7 @@ window.LIVRO = {
             resposta: (st) => respostaNome(st) },
           { id: 'onde', tom: 'curiosidade', txt: T('“Onde você esteve, depois da batalha e antes de acordar?”', '“Where were you, after the battle and before you woke?”'),
             resposta: [T('Ele pensou. Pensar custava a ele, e ele pagava sem reclamar.', 'He thought. Thinking cost him, and he paid without complaint.'),
-              T('— KRONK NÃO SABER. LÁ NÃO TER CHEIRO. LÁ KRONK NÃO TER NARIZ, NEM SER KRONK. — Bateu no próprio peito com a mão aberta. — KRONK SER BRASA. FOGO GRANDE, MAIOR QUE TUDO. KRONK DENTRO DO FOGO. FOGO QUENTE. DEPOIS VELHO PUXAR KRONK PRO CORPO DE KRONK.', '— KRONK NOT KNOW. THERE NOT HAVE SMELL. THERE KRONK NOT HAVE NOSE, NOT BE KRONK. — He struck his own chest with an open hand. — KRONK BE EMBER. BIG FIRE, BIGGER THAN EVERYTHING. KRONK INSIDE THE FIRE. FIRE HOT. AFTER, OLD ONE PULL KRONK TO KRONK BODY.'),
+              T('— KRONK NÃO SABER. LÁ NÃO TER CHEIRO. LÁ KRONK NÃO TER NARIZ, NEM SER KRONK. — Pôs a mão aberta na barriga. — KRONK SER BRASA. FOGO GRANDE, MAIOR QUE TUDO. KRONK DENTRO DO FOGO. FOGO QUENTE. DEPOIS VELHO PUXAR KRONK PRO CORPO DE KRONK.', '— KRONK NOT KNOW. THERE NOT HAVE SMELL. THERE KRONK NOT HAVE NOSE, NOT BE KRONK. — He laid his open hand on his belly. — KRONK BE EMBER. BIG FIRE, BIGGER THAN EVERYTHING. KRONK INSIDE THE FIRE. FIRE HOT. AFTER, OLD ONE PULL KRONK TO KRONK BODY.'),
               T('— Eu puxei você de volta.', '— I pulled you back.'),
               T('— VELHO PUXAR. — Ele me olhou com alguma coisa parecida com censura. — FOGO ERA BOM.', '— OLD ONE PULL. — He looked at me with something close to reproach. — FIRE WAS GOOD.')] },
           { id: 'comer', tom: 'ironia', txt: T('“Coma. Depois conversamos.”', '“Eat. We will talk afterwards.”'),
@@ -820,15 +827,15 @@ window.LIVRO = {
               T('Comemos juntos, calados.', 'We ate together, in silence.')] },
         ] },
         { id: 'k2', antes: (st) => (st.escolhas.k1 === 'onde' ? [T('— VELHO VER O FOGO?', '— OLD ONE SEE THE FIRE?')]
-          : [T('Quando acabou a carne, ele bateu no próprio peito com a mão aberta.', 'When the meat was gone, he struck his own chest with an open hand.'),
+          : [T('Depois pôs a mão aberta na barriga.', 'Then he laid his open hand on his belly.'),
             T('— KRONK MORRER. KRONK SABER. LÁ NÃO TER CHEIRO, NENHUM. KRONK SER BRASA. FOGO GRANDE, MAIOR QUE TUDO. KRONK DENTRO. — Franziu a testa. — VELHO PUXAR KRONK PARA FORA. VELHO VER O FOGO?', '— KRONK DIE. KRONK KNOW. THERE NOT HAVE SMELL, NONE. KRONK BE EMBER. BIG FIRE, BIGGER THAN EVERYTHING. KRONK INSIDE. — He frowned. — OLD ONE PULL KRONK OUT. OLD ONE SEE THE FIRE?')]), opcoes: [
-          { id: 'tudo', tom: 'curiosidade', flag: 'contou_tudo', aviso: T('Kronk parou de mastigar.', 'Kronk stopped chewing.'), txt: T('Tentar explicar tudo o que viu à mesa.', 'Try to explain everything you saw at the table.'),
+          { id: 'tudo', tom: 'curiosidade', flag: 'contou_tudo', aviso: T('Kronk parou de mastigar.', 'Kronk stopped chewing.'), txt: T('Tentar explicar tudo o que vi à mesa.', 'Try to explain everything I saw at the table.'),
             resposta: [T('Contei. A mesa, as quatro cadeiras, a que apagava, o homem da armadura, a mulher de escamas, e o maior de todos, que ria, de cujo peito descia um fio grosso até o dele.', 'I told him. The table, the four chairs, the one who put out, the man in armour, the woman with scales, and the biggest of them all, who laughed, from whose chest a thick thread came down to his.'),
-              T('Ele ouviu até o fim, mastigando. Quando acabei, apontou para o lugar onde a coisa grande tinha caído na véspera. Ali agora só havia flechas e um resto de luz fraca na areia.', 'He listened to the end, chewing. When I finished, he pointed at the place where the big thing had fallen the day before. Now there was only arrows there and a last of faint light in the sand.'),
+              T('Ele ouviu até o fim, com a carne parada na mão. Quando acabei, apontou para o lugar onde a coisa grande tinha caído na véspera. Ali agora só havia flechas e um resto de luz fraca na areia.', 'He listened to the end, the meat forgotten in his hand. When I finished, he pointed at the place where the big thing had fallen the day before. Now there was only arrows there and a last of faint light in the sand.'),
               T('— MAIOR?', '— BIGGEST?'), T('— O Maior.', '— The Biggest.'),
               T('— MAIOR SENTAR NA MESA. — Ele pensou nisso. — MAIOR SENTAR. GRAKH LUTAR.', '— BIGGEST SIT AT THE TABLE. — He thought about it. — BIGGEST SIT. GRAKH FIGHT.'),
               T('E não disse mais nada sobre aquilo.', 'And he said nothing more about it.')] },
-          { id: 'parte', tom: 'ternura', flag: 'contou_parte', txt: T('Contar só do fio que puxou.', 'Tell him only about the thread you pulled.'),
+          { id: 'parte', tom: 'ternura', flag: 'contou_parte', txt: T('Contar só do fio que puxei.', 'Tell him only about the thread I pulled.'),
             resposta: [T('— Fogo eu não vi. Vi um fio descendo de alguém muito grande, que parecia ser da sua espécie. O fio levava até você. Puxei você por ele.', '— I did not see any fire. I saw a thread coming down from someone very big, who seemed to be of your kind. The thread led to you. I pulled you back along it.'),
               T('— KRONK NÃO VER FIO. QUE FIO? — Deu de ombros. — KRONK SER O FOGO.', '— KRONK NOT SEE THREAD. WHAT THREAD? — He shrugged. — KRONK BE THE FIRE.')] },
           { id: 'nada', tom: 'frieza', flag: 'nao_contou', aviso: T('Kronk voltou à carne sem olhar para mim.', 'Kronk went back to his meat without looking at me.'), txt: T('Não contar nada.', 'Tell him nothing.'),
@@ -841,7 +848,7 @@ window.LIVRO = {
       ] },
       depois: [] },
 
-    { id: 'f03', zona: 'amanhecer', fundo: { img: IMG('ikk-crias'), kb: 'in', dim: .42, foco: '40% 45%', clima: 'poeira' },
+    { id: 'f03', zona: 'amanhecer', fundo: { lado: 'dir', img: IMG('ikk-crias'), kb: 'in', dim: .42, foco: '40% 45%', clima: 'poeira' },
       texto: [
         se(dorghAqui, T('Kronk foi até o Grakh de moicano e ficou de pé ao lado dele.', 'Kronk went to the Grakh with the mohawk and stood beside him.')),
         se(dorghAqui, T('— DORGH. — Disse para mim, apontando. Depois não disse mais nada, e pelo silêncio entendi que não era um morto qualquer.', '— DORGH. — He said it to me, pointing. Then he said nothing more, and from the silence I understood this was no ordinary dead man.')),
@@ -853,7 +860,7 @@ window.LIVRO = {
           : T('Um dos velhos, de dreads grisalhos e mãos cinzentas de cinza, olhou para Kronk de pé, depois para mim, e disse, sem riso:', 'One of the old ones, grey in his dreadlocks, his hands grey with ash, looked at Kronk on his feet, then at me, and said, without a laugh:')),
         T('— Dia ser comido. Maior nascer.', '— Day be eaten. Biggest be born.'),
         se((st) => !tukk(st), T('Depois soube que se chamava Rruk.', 'Later I learned his name was Rruk.')),
-        T('Era a segunda vez que eu ouvia aquilo. Na primeira, eu também estava ajoelhado na areia.', 'It was the second time I had heard it. The first time, I had been kneeling in the sand as well.'),
+        T('Eu tinha ouvido aquela frase muitas vezes, sempre com riso. Sem riso, só uma vez antes, e também estava ajoelhado na areia.', 'I had heard that line many times, always with a laugh. Without one, only once before, and I had been kneeling in the sand then as well.'),
         se((st) => !!st.f.pensou_dia, T('Agora eu sabia o que ela queria dizer.', 'Now I knew what it meant.')),   // v3.6: quem seguiu o pensamento da e04c
         T('— MAIOR MORRER. — Kronk apontou para o monte de flechas. — KRONK NÃO SER MAIOR. KRONK SER KRONK.', '— BIGGEST DIE. — Kronk pointed at the mound of arrows. — KRONK NOT BE BIGGEST. KRONK BE KRONK.'),
       ],
@@ -910,7 +917,7 @@ window.LIVRO = {
           resultado: [T('Deixei a cabeça trabalhar, e a luz veio com ela. As crias olhavam para os meus pulsos e depois umas para as outras. À noite, sentavam perto de mim por causa do frio. Diziam que era por causa do frio.', 'I let my mind work, and the light came with it. The children looked at my wrists and then at each other. At night they sat close to me because of the cold. They said it was because of the cold.')] },
         { id: 'diario', se: temDiario, tom: 'curiosidade', luz: 6, txt: T('Escrever no diário.', 'Write in the diary.'),
           resultado: [T('Escrevi de pé, com a pouca luz que eu tinha:', 'I wrote it standing up, with what little light I had:'),
-            T('“Vi a mesa. Eram quatro seres, feitos de uma energia poderosa, de vontade. Uma delas tem o rosto do meu povo. O Grakh que ajudei a nascer morreu ontem e almoçou hoje. Vamos para o norte. Pela primeira vez em um século, não vou sozinho. Talvez eu esteja feliz.”', '“I saw the table. There were four beings, made of a powerful energy, of will. One of them has the face of my people. The Grakh I helped to be born died yesterday and ate lunch today. We are going north. For the first time in a century, I am not going alone. Perhaps I am happy.”')] },
+            T('“Vi a mesa. Eram quatro seres, feitos de uma energia poderosa, de vontade. Uma delas tem o rosto do meu povo. O Grakh que ajudei a nascer morreu num dia e almoçou no outro. Vamos para o norte. Pela primeira vez em um século, não vou sozinho. Talvez eu esteja feliz.”', '“I saw the table. There were four beings, made of a powerful energy, of will. One of them has the face of my people. The Grakh I helped to be born died one day and ate lunch the next. We are going north. For the first time in a century, I am not going alone. Perhaps I am happy.”')] },
       ] },
     },
 
@@ -938,8 +945,8 @@ window.LIVRO = {
 
   pontos: (st) => {
     const cp = st.jogos.compasso || {}, cm = st.jogos.campo || {}, fi = st.jogos.fio || {};
-    const pC = Math.max(0, Math.round((cp.certos || 0) * 1600 + (cp.vistos ? 0 : 2400) - (cp.vistos || 0) * 600 + Math.max(0, 70 - (cp.pico || 70)) * 20));
-    const pM = Math.max(0, Math.round((cm.lidas || 0) * 600 + (cm.certas || 0) * 1800 - (cm.erros || 0) * 500));
+    const pC = Math.max(0, Math.round((cp.certos || 0) * 1920 + (cp.vistos ? 0 : 2400) - (cp.vistos || 0) * 600 + Math.max(0, 70 - (cp.pico || 70)) * 20));
+    const pM = Math.max(0, Math.round(Math.min(6, cm.lidas || 0) * 600 + (cm.certas || 0) * 1800 - (cm.erros || 0) * 500));
     const pF = Math.max(3000, Math.round(20000 - (fi.derrotas || 0) * 2500 - (fi.bronze || 0) * 300 + Math.min(2000, (fi.perfeitas || 0) * 60)));
     const partes = [['compasso', pC], ['campo', pM], ['fio', pF]];
     return { total: partes.reduce((a, [, v]) => a + v, 0), partes };
@@ -966,12 +973,7 @@ window.LIVRO = {
     notas.push(st.f.contou_tudo ? t(T('Kronk sabe da mesa, e de quem estava sentado nela.', 'Kronk knows about the table, and who sat at it.'))
       : st.f.contou_parte ? t(T('Kronk sabe que você o puxou por um fio que só você viu.', 'Kronk knows you pulled him back by a thread only you could see.'))
         : st.f.nao_contou ? t(T('Kronk não sabe o que você viu. Não disse que acredita.', 'Kronk does not know what you saw. He did not say he believes you.')) : t(T('Kronk ainda não perguntou o que você viu.', 'Kronk has not yet asked what you saw.')));
-    if (st.f.ikk_luz) notas.push(t(T('Ikk viu a luz e lembrou da história dos velhos.', 'Ikk saw the light and remembered the old ones’ story.')));
-    if (st.f.gelo_kaimana) notas.push(t(T('Kaimana ganhou o gelo mesmo sem ouro para pagar.', 'Kaimana got the ice even without gold to pay for it.')));
-    if (st.f.gelo_oyelu) notas.push(t(T('Oyelu tocou o gelo duas vezes. Não cobrou a carne.', 'Oyelu touched the ice twice. She did not charge for the meat.')));
-    notas.push({ vender: t(T('O barco: vendido a Oyelu pela metade do que valia.', 'The boat: sold to Oyelu for half its worth.')), afundar: t(T('O barco: no fundo da Baía da Maré.', 'The boat: at the bottom of Tide Bay.')), amarrar: t(T('O barco: amarrado no terceiro cais, esperando por você.', 'The boat: tied to the third pier, waiting for you.')) }[st.escolhas.barco] || '');
-    if (st.f.navio_viu) notas.push(t(T('Em Redom, os marinheiros falam de um barco fantasma, e um deles mirou uma besta em você.', 'In Redom, the sailors talk about a ghost boat, and one of them aimed a crossbow at you.')));
-    if (st.f.tentou_descer) notas.push(t(T('Você deu três passos na direção da Pira antes da batalha.', 'You took three steps toward the Pyre before the battle.')));
+    notas.push({ vender: t(T('O barco: vendido a Oyelu pela metade do que valia.', 'The boat: sold to Oyelu for half its worth.')), afundar: t(T('O barco: no fundo da Baía da Maré.', 'The boat: at the bottom of Tide Bay.')), amarrar: t(T('O barco: amarrado no último cais, esperando por você.', 'The boat: tied to the last pier, waiting for you.')) }[st.escolhas.barco] || '');
     notas.push(t(T('O preço: o cabelo mais branco, e um zumbido que vai e vem.', 'The price: whiter hair, and a hum that comes and goes.')));
     const PERFIL = {
       ironia: T('Irônico até à mesa: viu as Vontades e ainda guardou uma piada para depois.', 'Wry even at the table: he saw the Wills and still kept a joke for later.'),
@@ -989,18 +991,14 @@ window.LIVRO = {
     };
     const MOTIVO = { afeto: T('Afeição por Hessa, pelos Grakh, pelo Kronk', 'Affection for Hessa, the Grakh and Kronk'), gup: T('O pequeno que chamava o nome', 'The little one calling the name'), pergunta: T('A pergunta', 'The question'), chega: T('Um século de fuga', 'A century of running') };
     const BARCO = { vender: T('Vendeu a Oyelu', 'Sold it to Oyelu'), afundar: T('Afundou', 'Sank it'), amarrar: T('Deixou amarrado', 'Left it tied up') };
-    const ODRE = { vinho: T('Vinho de cacto', 'Cactus wine'), agua: T('Só água', 'Only water') };
     const KRONK = { tudo: T('Tentou explicar tudo', 'Tried to explain everything'), parte: T('Contou só do fio', 'Told him only about the thread'), nada: T('Não contou nada', 'Told him nothing') };
-    const IKK = { maos: T('Mostrou as mãos vazias', 'Showed empty hands'), lingua: T('Falou do jeito dela', 'Spoke her way'), luz: T('Lembrou dos Grakh, e a luz veio', 'Remembered the Grakh, and the light came') };
-    const CRISTA = { descer: T('Deu três passos para descer', 'Took three steps down'), ficar: T('Ficou e olhou', 'Stayed and watched') };
+    const CRISTA = { descer: T('Desceu meia duna', 'Went halfway down'), ficar: T('Ficou e olhou', 'Stayed and watched') };
     const CAMINHO = { apagar: T('Esvaziou a cabeça e apagou', 'Emptied his mind and went dark'), acesa: T('Manteve a cabeça acesa', 'Kept his mind lit'), diario: T('Escreveu no diário', 'Wrote in the diary') };
     const linhas = [];
     const add = (id, mapa, q) => { if (st.escolhas[id] && mapa[st.escolhas[id]]) linhas.push({ id, opcao: st.escolhas[id], q: t(q), a: t(mapa[st.escolhas[id]]) }); };
     add('motivo', MOTIVO, T('O que mais pesou para atravessar', 'What weighed most in crossing over'));
     add('barco', BARCO, T('O barco de vinte e um anos', 'The boat of twenty-one years'));
-    add('odre', ODRE, T('O que levou no odre', 'What he carried in the skin'));
     add('crista', CRISTA, T('Antes da batalha, na crista', 'Before the battle, on the crest'));
-    add('ikk1', IKK, T('Diante do arco de Ikk', 'Facing Ikk’s bow'));
     add('k2', KRONK, T('O que contou ao Kronk sobre a mesa', 'What he told Kronk about the table'));
     add('caminho', CAMINHO, T('No caminho do norte', 'On the road north'));
     return { frase, revela, notas: notas.filter(Boolean), perfil: t(PERFIL[tomDom(st)]), linhas };

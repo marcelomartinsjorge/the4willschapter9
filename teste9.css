@@ -1,0 +1,7 @@
+/* ?teste=1 · a gaveta. Não é carregada sem ele */
+#t9 { position: fixed; left: 0; top: 44%; z-index: 300; font-family: var(--sans); }
+#t9b { font-size: 11px; background: #6b4a16; color: #fff; border: 0; border-radius: 0 8px 8px 0; opacity: .75; writing-mode: vertical-rl; padding: 10px 4px; }
+#t9m { position: absolute; left: 26px; top: -150px; width: 230px; max-height: 76vh; overflow: auto; padding: 8px; background: #0f0c08; border: 1px solid #6b4a16; display: grid; gap: 5px; } #t9m[hidden] { display: none; }
+#t9m button { padding: 10px; text-align: left; background: #241b10; color: #fff; border: 0; font-size: 14px; }
+#t9f { position: fixed; right: 6px; bottom: 6px; z-index: 300; font: 12px monospace; color: #9f9; background: rgba(0,0,0,.7); padding: 3px 6px; pointer-events: none; }
+
