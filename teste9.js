@@ -5,7 +5,7 @@
 'use strict';
 const L = window.LIVRO, q = new URLSearchParams(location.search), pg = (id) => L.paginas.find((p) => p.id === id);
 addEventListener('load', () => {
-  const S = document.createElement('div'); S.id = 't9'; const J = [['c01', 'Jogo 1 · O compasso'], ['d05', 'Jogo 2 · Ler o campo'], ['e02', 'Jogo 3 · Por trás da existência'], ['e02:1', '… o verso'], ['e02:2', '… o choro'], ['e02:3', '… os fios da mesa'], ['e02:4', '… puxar de volta'], ['b02', 'Oyelu'], ['d04', 'Ikk'], ['f02', 'Kronk acorda'], ['f07', 'A última tela']];
+  const S = document.createElement('div'); S.id = 't9'; const J = [['a02', 'Kaimana · a conversa'], ['a03', 'Kaimana · o navio'], ['c01', 'Jogo 1 · O compasso'], ['d05', 'Jogo 2 · Ler o campo'], ['e02', 'Jogo 3 · Por trás da existência'], ['e02:1', '… o verso'], ['e02:2', '… o choro'], ['e02:3', '… os fios da mesa'], ['e02:4', '… puxar de volta'], ['b02', 'Oyelu'], ['d04', 'Ikk'], ['f02', 'Kronk acorda'], ['f07', 'A última tela']];
   S.innerHTML = `<button id="t9b" type="button">teste</button><div id="t9m" hidden>${J.map(([i, n]) => `<button type="button" data-ir="${i}">${n}</button>`).join('')}</div>`; document.body.appendChild(S);
   const m = S.querySelector('#t9m'); S.querySelector('#t9b').onclick = () => { m.hidden = !m.hidden; };
   const ir = (x) => { const [id, f] = x.split(':'); window.__FIO_FASE = +(f || 0); m.hidden = true; if (!document.getElementById('cover').classList.contains('hide')) document.getElementById('cvGo').click();

@@ -15,3 +15,9 @@ Endereço previsto: https://marcelomartinsjorge.github.io/the4willschapter9/
 - Textos C1 a C14 e N1 a N8, os três jogos novos (`jogos9.js`), painel à direita em `a01`, `e01`, `f03`, tela final curta.
 - Beco sem saída do cais (`b01`) consertado; pausa completa com o app fora da tela; vídeo do fundo parado durante os jogos; celular em pé e deitado.
 - `?teste=1` abre uma gaveta que leva direto a cada jogo (`teste9.js`, `teste9.css`), com salvamento à parte e sem estatística.
+
+## v4.0 (23/12/2026)
+- Kaimana refeita (`a02` a `a02d`), onda das Merés (`a03w`), saída com magia (`a03m`) e despedida (`a03c`, `a03d`). Os pontos dela são calculados das escolhas (`kai` em `capitulo9.js`).
+- Oyelu e o dobro (`b02`), o sinal da Madrinha (`a02c` e `e04d`).
+- `livro.js`: salvamentos de antes são ajustados às páginas novas (`migra`); linha entre aspas dentro de uma resposta é fala do Aheryn; som na abertura da rodada (`sfx`).
+- v4.1 (mesmo dia; a v4.0 não foi publicada): falas da Kaimana revistas pelo Marcelo, toda conversa com fim claro, som da onda definitivo.

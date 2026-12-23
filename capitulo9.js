@@ -18,6 +18,14 @@
 window.LIVRO_EN = window.LIVRO_EN || {};
 const T = (pt, en) => { if (en != null) window.LIVRO_EN[pt] = en; return pt; };
 const se = (cond, t) => ({ se: cond, t });
+// v4.0 · Kaimana: o que ela acha dele, somado das seis conversas do barco. O jogador não vê número, só o que ela faz.
+// próxima (4 ou mais): ergue a onda e volta · amiga (1 a 3): ergue a onda · distante (0 ou menos): ninguém vem
+const KAI = { kMoeda: { mao: 1, fique: -1 }, kGelo: { mao: 1, pequeno: 1 }, kLuz: { sol: 1, sim: 1 }, kRede: { buraco: 1, culpa: -1 }, kMadrinha: { medo: 1, historia: -1 }, kVolta: { quero: 1, moedas: 1, nao: -1 } };
+const kai = (st) => Object.entries(KAI).reduce((n, [k, v]) => n + (v[st.escolhas[k]] || 0), 0);
+const besta = (st) => st.escolhas.navio === 'ficar' && st.escolhas.besta;
+const usouMagia = (st) => !!besta(st) && (st.escolhas.besta === 'magia' || kai(st) < 1);
+const veioOnda = (st) => !!besta(st) && !usouMagia(st);
+const despediu = (st) => veioOnda(st) && kai(st) >= 4;
 const IMG = (n) => 'assets/images/' + n + '.jpg';
 const VID = (n) => 'assets/video/' + n + '.mp4';
 const CLIP = (n) => 'assets/clip/' + n + '.mp4';
@@ -356,29 +364,113 @@ window.LIVRO = {
       texto: [
         T('Kaimana tinha os braços cruzados na borda e o resto do corpo dentro da água, onde ela é mais bonita do que qualquer coisa em terra e sabe disso. Trazia moedas na boca.', 'Kaimana had her arms crossed on the gunwale and the rest of her in the water, where she is more beautiful than anything on land and knows it. She had coins in her mouth.'),
         T('Cuspiu-as na tábua. Quatro, com a espada de Redom de um lado e o rosto de alguém do outro. Na primavera anterior eram trinta.', 'She spat them onto the plank. Four, with Redom’s sword on one side and someone’s face on the other. The spring before, there had been thirty.'),
-        T('Era o nosso trato havia dezoito anos. Ela mergulhava nos navios afundados e me trazia o que o mar tinha engolido. Eu pagava com a única coisa que uma Meré não encontra na água morna da costa: gelo. Elas o levam para o fundo, encostam no rosto, mostram umas às outras, e ficam com ele até derreter.', 'It had been our arrangement for eighteen years. She dived into the sunken ships and brought me what the sea had swallowed. I paid her with the one thing a Meré cannot find in the warm water of the coast: ice. They carry it down to the bottom, hold it to their faces, show it to one another, and keep it until it melts.'),
+        T('Era o nosso trato havia dezoito anos. Ela me trazia o que afundava com os navios, e eu pagava com gelo, que não existe na água morna da costa.', 'It had been our bargain for eighteen years. She brought me what went down with the ships, and I paid in ice, which does not exist in the warm water of the coast.'),
         T('Desde que os barcos da Orla e os navios de Redom pararam de se caçar, nenhum dos dois afunda mais. Bom para Redom, que manda nestas águas. Ruim para mim, que pago a água dos Queimados com o que o mar engole.', 'Since the Shore’s boats and Redom’s ships stopped hunting each other, neither of them sinks anymore. Good for Redom, which rules these waters. Bad for me, who pays the Burned for water with whatever the sea swallows.'),
+        T('Naquela manhã ela ficou com uma quinta moeda entre os dedos.', 'That morning she kept a fifth coin between her fingers.'),
       ],
       dialogo: { interlocutor: 'Kaimana', rodadas: [
-        { id: 'kaimana1', antes: [T('— Poucas moedas. Não tem mais guerra em cima da água. Nada desce.', '— Few coins. No more war on top of the water. Nothing comes down.')], opcoes: [
-          { id: 'gelo', tom: 'ternura', flag: 'gelo_kaimana', sfx: 'gelo-nasce', aviso: T('Kaimana encostou o gelo no rosto e sorriu.', 'Kaimana held the ice to her face and smiled.'), txt: T('Fazer o gelo assim mesmo.', 'Make the ice anyway.'),
-            resposta: [T('Concentrei-me e pedi ao frio que congelasse o ar e tomasse forma em minhas mãos. O gelo nasceu na minha palma, do tamanho de um punho, e ela o pegou com as duas mãos e o encostou no rosto. Ela amava essa sensação. Às vezes eu me sentia explorando a Meré, mas imaginava que aquilo devia ser muito prazeroso para ela e para os seus pares.', 'I concentrated and asked the cold to freeze the air and take shape in my hands. The ice was born in my palm, the size of a fist, and she took it in both hands and held it to her face. She loved that feeling. Sometimes I felt I was exploiting the Meré, but I imagined it must be very pleasurable to her and to her kind.')] },
-          { id: 'preco', tom: 'ironia', sfx: 'moedas', sfx2: 'gelo-nasce', txt: T('“Quatro moedas compram quatro dias de água. O gelo custa cinco.”', '“Four coins buy four days of water. The ice costs five.”'),
-            resposta: [T('— Cinco? — Ela riu, e não sei se achou graça. Cuspiu mais uma moeda, que parecia vir do fundo da garganta. Concentrei-me e pedi ao frio que congelasse o ar e tomasse forma em minhas mãos. O gelo nasceu na minha palma, do tamanho de um punho, e ela o pegou com as duas mãos e o encostou no rosto. Ela amava essa sensação. Às vezes eu me sentia explorando a Meré, mas imaginava que aquilo devia ser muito prazeroso para ela e para os seus pares.', '— Five? — She laughed, and I am not sure she found it funny. She spat out one more coin, which seemed to come from the bottom of her throat. I concentrated and asked the cold to freeze the air and take shape in my hands. The ice was born in my palm, the size of a fist, and she took it in both hands and held it to her face. She loved that feeling. Sometimes I felt I was exploiting the Meré, but I imagined it must be very pleasurable to her and to her kind.')] },
-          { id: 'navios', tom: 'curiosidade', flag: 'madrinha_rumor', sfx: 'gelo-nasce', txt: T('“Para onde vão os navios de Redom, agora que ninguém os afunda?”', '“Where do Redom’s ships go, now that no one sinks them?”'),
-            resposta: [T('— Para o sul. Cheios de homens. Deixam os homens na areia e voltam vazios, para buscar mais. — Ela inclinou a cabeça. — E a Madrinha subiu.', '— South. Full of men. They leave the men on the sand and come back empty, to fetch more. — She tilted her head. — And the Godmother went up.'),
-              T('Pedi que repetisse a história da Madrinha, e ela não quis, pareceu até arrependida de ter me contado da outra vez. Soube através dela que, entre as Merés e os Nymae, a Madrinha é uma espécie de lenda. Perguntei se era alguém de verdade ou um jeito de dizer, e ela riu, como quem ri de uma criança que faz uma pergunta estúpida. Enquanto ela ria, concentrei-me e pedi ao frio que congelasse o ar e tomasse forma em minhas mãos. O gelo nasceu na minha palma, do tamanho de um punho, e ela o pegou com as duas mãos e o encostou no rosto. Ela amava essa sensação. Às vezes eu me sentia explorando a Meré, mas imaginava que aquilo devia ser muito prazeroso para ela e para os seus pares.', 'I asked her to tell the Godmother’s story again, and she would not; she even seemed sorry to have told me the first time. I learned from her that, among the Merés and the Nymae, the Godmother is a kind of legend. I asked whether she was someone real or a way of speaking, and she laughed, the way one laughs at a child who asks a stupid question. While she laughed, I concentrated and asked the cold to freeze the air and take shape in my hands. The ice was born in my palm, the size of a fist, and she took it in both hands and held it to her face. She loved that feeling. Sometimes I felt I was exploiting the Meré, but I imagined it must be very pleasurable to her and to her kind.')] },
+        { id: 'kMoeda', sfx: 'moeda-ar', antes: [T('— Espada ou rosto? — Jogou a moeda para cima e a pegou no ar. — Se acertar, é sua.', '— Sword or face? — She tossed the coin and caught it in the air. — Guess right and it’s yours.')], opcoes: [
+          { id: 'espada', tom: 'curiosidade', txt: T('“Espada.”', '“Sword.”'),
+            resposta: [T('— Perdeu.', '— You lose.'),
+              T('“Você não me mostrou.”', '“You did not show me.”'),
+              T('— Tem muita coisa que eu ainda não te mostrei, velhote. — E guardou a moeda na bochecha.', '— There’s a lot I haven’t shown you yet, old man. — And she tucked the coin into her cheek.')] },
+          { id: 'mao', tom: 'ternura', sfx: 'kaimana-ri', aviso: T('Kaimana riu.', 'Kaimana laughed.'), txt: T('Segurar o pulso dela antes que feche a mão.', 'Catch her wrist before she closes her hand.'),
+            resposta: [T('Rosto. Ela olhou para a minha mão no pulso dela, depois para mim.', 'Face. She looked at my hand on her wrist, then at me.'),
+              T('— Mhm, alguém ficando audacioso? Eu gosto. — E deixou a moeda cair na minha palma.', '— Mhm, someone getting bold? I like it. — And she let the coin drop into my palm.')] },
+          { id: 'fique', tom: 'frieza', aviso: T('Kaimana olhou para o mar.', 'Kaimana looked out to sea.'), txt: T('“Fique com ela. Não tenho cabeça para isso hoje.”', '“Keep it. I have no head for this today.”'),
+            resposta: [T('— Que homem aborrecido você é de manhã. — E guardou a moeda na bochecha.', '— What a dull man you are in the mornings. — And she tucked the coin into her cheek.')] },
         ] },
-        { id: 'kaimana2', antes: [T('— Tua luz, quando você brilha muito. De noite, lá longe, já falaram dela. Chamam de barco fantasma. Têm medo. Por enquanto.', '— Your light, when you shine a lot. At night, far off, people have talked about it. They call it the ghost boat. They are afraid. For now.')], opcoes: [
-          { id: 'cuidado', tom: 'frieza', luz: -8, txt: T('“Vou tomar mais cuidado. Obrigado.”', '“I will be more careful. Thank you.”'),
-            resposta: [T('— Tome cuidado, sim. Eu e as irmãs não queremos perder o nosso fazedor de gelos. — Ela piscou para mim antes de afundar na água com o gelo encostado no rosto.', '— Do be careful. My sisters and I do not want to lose our ice-maker. — She winked at me before sinking into the water with the ice held to her face.')] },
-          { id: 'deixa', tom: 'ironia', luz: 2, txt: T('“Que chamem. Talvez eu seja isso, um fantasma.”', '“Let them. Maybe that is what I am, a ghost.”'),
-            resposta: [T('Ela riu e afundou com o gelo, e a água fechou em cima da risada.', 'She laughed and sank with the ice, and the water closed over the laugh.')] },
-          { id: 'cala', silencio: true, tom: 'frieza',
-            resposta: [T('Fiquei calado. Ela esperou, perdeu o interesse e afundou com o gelo.', 'I said nothing. She waited, lost interest and sank with the ice.')] },
+        { id: 'kGelo', antes: [T('— Agora o meu gelo.', '— Now my ice.')], opcoes: [
+          { id: 'mao', tom: 'ternura', sfx: 'gelo-nasce', flag: 'gelo_kaimana', aviso: T('Kaimana não desviou os olhos.', 'Kaimana did not look away.'), txt: T('Fazer o gelo na mão dela, e não na minha.', 'Make the ice in her hand instead of mine.'),
+            resposta: [T('Pus a minha mão em cima da dela e pedi o frio. O gelo nasceu entre as duas. Ela ficou olhando direto nos meus olhos o tempo inteiro, um olhar provocante.', 'I laid my hand on hers and asked for the cold. The ice was born between the two. She looked straight into my eyes the whole time, a teasing look.'),
+              T('Fui eu quem desviou primeiro.', 'I was the first to look away.')] },
+          { id: 'pequeno', tom: 'ironia', sfx: 'gelo-nasce', sfx2: 'kaimana-ri', flag: 'gelo_kaimana', aviso: T('Kaimana riu.', 'Kaimana laughed.'), txt: T('“Quatro moedas, gelo pequeno.”', '“Four coins, small ice.”'),
+            resposta: [T('— O tamanho não importa, velhote. O que importa é quão frio é o gelo, a sensação que ele dá. Se é que você me entende.', '— Size doesn’t matter, old man. What matters is how cold the ice is, the feeling it gives. If you know what I mean.'),
+              T('Entendi. Fiz o gelo mais frio que consegui, e ela o pegou rindo.', 'I did. I made the coldest ice I could, and she took it laughing.')] },
+          { id: 'faz', tom: 'frieza', sfx: 'gelo-nasce', flag: 'gelo_kaimana', txt: T('Fazer o gelo e entregar.', 'Make the ice and hand it over.'),
+            resposta: [T('Ela esperou que eu dissesse alguma coisa. Como eu não disse, encostou o gelo no pescoço, fechou os olhos, soltou um suspiro e desceu.', 'She waited for me to say something. Since I did not, she held the ice to her neck, closed her eyes, let out a sigh, and went under.')] },
         ] },
       ] },
-      depois: [T('Pesei as moedas na mão. Davam para quatro dias de água e um pouco de carne. Carne. Eu andava cansado de escamar peixe, e do gosto dele, que era sempre o mesmo.', 'I weighed the coins in my hand. They would do for four days of water and a little meat. Meat. I was getting tired of scaling fish, and of the taste of it, which was always the same.')] },
+      depois: [
+        (st) => (st.escolhas.kGelo === 'faz' ? T('Achei que a visita tinha acabado.', 'I thought the visit was over.')
+          : T('Depois ela desceu com o gelo, e achei que a visita tinha acabado.', 'Then she went under with the ice, and I thought the visit was over.')),
+      ] },
+
+    { id: 'a02b', zona: 'mar', fundo: { img: IMG('kaimana-perto'), kb: 'in', dim: .34, foco: '36% 35%', lado: 'dir', clima: null },
+      aoEntrar: (st, h) => h.mudaLuz(8),   // a luz dele sobe sozinha quando ela chega perto
+      texto: [
+        T('Ela subiu do outro lado do barco, de mãos vazias. Ergueu-se nos braços até o rosto ficar a um palmo do meu, pingando em mim, e passou um dedo molhado na linha do meu pulso. A luz foi atrás do dedo.', 'She came up on the other side of the boat, empty-handed. She pushed herself up on her arms until her face was a hand’s breadth from mine, dripping on me, and ran a wet finger along the line on my wrist. The light followed the finger.'),
+      ],
+      dialogo: { interlocutor: 'Kaimana', rodadas: [
+        { id: 'kLuz', antes: [T('— Isso é por minha causa?', '— Is that because of me?')], opcoes: [
+          { id: 'sol', tom: 'ironia', sfx: 'kaimana-ri', aviso: T('Kaimana riu.', 'Kaimana laughed.'), txt: T('“É o sol.”', '“It is the sun.”'),
+            resposta: [T('— O sol está atrás de você.', '— The sun is behind you.'),
+              T('Olhei para trás, e estava mesmo.', 'I looked behind me, and so it was.')] },
+          { id: 'sim', tom: 'ternura', aviso: T('Kaimana gostou da resposta.', 'Kaimana liked the answer.'), txt: T('“É.”', '“It is.”'),
+            resposta: [T('Ela olhou para a minha boca, depois para mim.', 'She looked at my mouth, then at me.'),
+              T('— Foi uma pergunta retórica, bobinho. Eu já sabia.', '— It was a rhetorical question, silly. I already knew.')] },
+          { id: 'apagar', tom: 'frieza', trai: { luz: 4 }, txt: T('Tentar apagar.', 'Try to put it out.'),
+            resposta: [T('— Apagou a mão e acendeu o pescoço. Continue. Quero ver até onde vai.', '— You put out the hand and lit the neck. Go on. I want to see how far it goes.'),
+              T('Desisti quando chegou às orelhas.', 'I gave up when it reached my ears.')] },
+        ] },
+        { id: 'kRede', antes: [T('Ela soltou o meu pulso e examinou as próprias unhas.', 'She let go of my wrist and examined her own nails.'), T('— Um navio de Redom jogou uma rede em mim.', '— A Redom ship threw a net on me.')], opcoes: [
+          { id: 'como', tom: 'curiosidade', txt: T('“Uma rede? O que aconteceu?”', '“A net? What happened?”'),
+            resposta: [T('— Eu estava embaixo do casco, ouvindo os homens e suas histórias. Mentem mal, mas me deixaram curiosa. Quando subi para ouvir melhor, veio a rede.', '— I was under the hull, listening to the men and their stories. They lie badly, but they made me curious. When I came up to hear better, down came the net.')] },
+          { id: 'buraco', tom: 'ironia', sfx: 'kaimana-ri', aviso: T('Kaimana riu.', 'Kaimana laughed.'), txt: T('“E como ficou a rede?”, perguntei com ironia.', '“And how is the net?” I asked, dryly.'),
+            resposta: [T('— Com um buraco do meu tamanho. — Abriu os braços. — Do meu tamanho, velhote. Olhe direito.', '— It has a hole my size. — She spread her arms. — My size, old man. Look properly.'),
+              T('Olhei. Ela deixou.', 'I looked. She let me.')] },
+          { id: 'culpa', tom: 'frieza', aviso: T('Kaimana olhou para o mar.', 'Kaimana looked out to sea.'), txt: T('“É por minha causa. Você não devia mais vir aqui.”', '“It is because of me. You should not come here any more.”'),
+            resposta: [T('— Você acha que eu venho porque você deixa?', '— You think I come because you let me?'),
+              T('Fiquei sem resposta, e ela continuou como se eu não tivesse dito nada.', 'I had no answer, and she went on as if I had said nothing.')] },
+        ] },
+      ] },
+      depois: [
+        T('— Gritavam para me pegarem viva. Um deles viu a gente conversando, e agora querem saber do velho que brilha.', '— They were shouting to take me alive. One of them saw us talking, and now they want to know about the old man who glows.'),
+        T('— E o que você disse? — perguntei.', '— And what did you tell them? — I asked.'),
+        T('— Nada. — Ela sorriu com malícia. — Eles não me pegaram.', '— Nothing. — She gave me a wicked smile. — They didn’t catch me.'),
+      ] },
+
+    { id: 'a02c', zona: 'mar', fundo: { img: IMG('kaimana-perto'), kb: 'in', dim: .42, foco: '36% 35%', lado: 'dir', clima: null },
+      texto: [
+        T('Então o sorriso sumiu. Ela olhou para a água, de um lado do barco e do outro, e baixou a voz, como se baixa num templo.', 'Then the smile went away. She looked at the water, on one side of the boat and the other, and lowered her voice, the way one does in a temple.'),
+      ],
+      dialogo: { interlocutor: 'Kaimana', rodadas: [
+        { id: 'kMadrinha', antes: [T('— A Madrinha subiu. Quando ela passa, a água para.', '— The Godmother has come up. When she passes, the water stops.')], opcoes: [
+          { id: 'modo', tom: 'curiosidade', txt: T('“É modo de dizer?”', '“Is that a manner of speaking?”'),
+            resposta: [T('— Não. — E esperou eu parar de sorrir.', '— No. — And she waited for me to stop smiling.'),
+              T('Parei.', 'I stopped.')] },
+          { id: 'medo', tom: 'ternura', txt: T('“Você está com medo dela.”', '“You are afraid of her.”'),
+            resposta: [T('— Eu não tenho medo de nada, bobinho. Tenho dó de quem tem dívidas com ela. Ou de quem não tem moedas.', '— I’m not afraid of anything, silly. I pity those who owe her. Or those who have no coins.')] },
+          { id: 'historia', tom: 'ironia', aviso: T('Kaimana olhou para o mar.', 'Kaimana looked out to sea.'), txt: T('“Isso é história de marinheiro.”', '“That is a sailor’s tale.”'),
+            resposta: [T('— Marinheiro conta para qualquer um. Eu contei para você.', '— Sailors tell anybody. I told you.'),
+              T('Pedi desculpas. Ela me fez pedir duas vezes.', 'I apologised. She made me do it twice.')] },
+        ] },
+        { id: 'kVolta', antes: [T('O sorriso voltou. Ela tirou uma moeda de baixo da água, jogou-a para cima e a pegou de novo, com destreza.', 'The smile came back. She took a coin from under the water, tossed it up and caught it again, deftly.'), T('— Quer que eu volte na lua nova?', '— Do you want me back at the new moon?')], opcoes: [
+          { id: 'quero', tom: 'ternura', aviso: T('Kaimana gostou de ouvir.', 'Kaimana liked hearing it.'), txt: T('“Quero.”', '“I do.”'),
+            resposta: [T('— Olhe só. Ele sabe admitir que gosta de mim.', '— Look at that. He can admit he likes me.')] },
+          { id: 'moedas', tom: 'ironia', sfx: 'kaimana-ri', aviso: T('Kaimana riu.', 'Kaimana laughed.'), txt: T('“Se trouxer mais moedas.”', '“If you bring more coins.”'),
+            resposta: [T('— É só por isso? — Ela jogou um pouco de água em mim. — Tudo bem, velhote. Eu sempre trago. Mas, como sempre, você vai ter de merecer.', '— Is that all it’s about? — She splashed some water at me. — Fine, old man. I always bring them. But, as always, you’ll have to earn them.')] },
+          { id: 'nao', tom: 'frieza', aviso: T('Kaimana olhou para o mar.', 'Kaimana looked out to sea.'), txt: T('“É perigoso. Não volte.”', '“It is dangerous. Do not come back.”'),
+            resposta: [T('Ela tirou os braços da borda.', 'She took her arms off the gunwale.'),
+              T('— Você diz isso a todo mundo, ou só quando gosta da pessoa?', '— Do you say that to everyone, or only when you like them?'),
+              T('Demorei demais para responder.', 'I took too long to answer.'),
+              T('— Foi o que eu pensei.', '— That’s what I thought.')] },
+        ] },
+      ] } },
+
+    { id: 'a02d', zona: 'mar', fundo: { img: IMG('kaimana'), kb: 'in', dim: .4, foco: '70% 45%', clima: null },
+      sons: [{ sfx: 'moeda-ar', p: 0, se: (st) => kai(st) >= 1 }],
+      texto: [
+        (st) => (kai(st) >= 1
+          ? [T('— Espada, eu volto. Rosto, você vem me procurar. — Jogou a moeda, pegou-a no ar, olhou e sorriu.', '— Sword, I come back. Face, you come looking for me. — She tossed the coin, caught it in the air, looked, and smiled.'),
+            T('— E então? O que deu? — perguntei.', '— Well? Which is it? — I asked.'),
+            T('— Conto na próxima vez que você me vir. — Ela beijou a mão fechada. — Até lá, velhote.', '— I’ll tell you the next time you see me. — She kissed her closed hand. — Until then, old man.'),
+            T('E mergulhou. A cauda bateu na água uma última vez e me molhou inteiro, de propósito.', 'And she dived. Her tail slapped the water one last time and soaked me through, on purpose.')]
+          : [T('— Boa pescaria, velhote.', '— Good fishing, old man.'),
+            T('— Kaimana — chamei.', '— Kaimana — I called.'),
+            T('Ela já estava de costas. Ergueu a mão sem se virar e mergulhou.', 'She already had her back to me. She raised a hand without turning, and dived.')]),
+        T('Pesei as moedas na mão. Davam para quatro dias de água e um pouco de carne. Carne. Eu andava cansado de escamar peixe, e do gosto dele, que era sempre o mesmo.', 'I weighed the coins in my hand. They would do for four days of water and a little meat. Meat. I was getting tired of scaling fish, and of the taste of it, which was always the same.'),
+      ] },
 
     { id: 'a03', zona: 'mar', fundo: { img: IMG('navio-redom'), kb: 'in', dim: .45, foco: '58% 45%', clima: null },
       texto: [
@@ -397,20 +489,75 @@ window.LIVRO = {
       texto: [
         T('O que me media ergueu uma besta e mirou em mim.', 'The one sizing me up raised a crossbow and aimed it at me.'),
         T('— Que porra é você? O que um velho que brilha está fazendo sozinho num barco desses, no meio do mar?', '— What the hell are you? What is a glowing old man doing alone in a tub like that, out in the middle of the sea?'),
+        T('— É ele — disse o outro. — O velho da mulher-peixe. Querem vivo na Capital.', '— It’s him — said the other one. — The fish-woman’s old man. The Capital wants him alive.'),
+        T('— Vivo não quer dizer inteiro.', '— Alive doesn’t mean whole.'),
       ],
       dialogo: { interlocutor: 'Redom', rodadas: [
         { id: 'besta', pergunta: T('Com a besta apontada para mim:', 'With the crossbow pointed at me:'), opcoes: [
           { id: 'perdido', tom: 'ironia', txt: T('“Sou só um velho perdido.”', '“I am just a lost old man.”'),
-            resposta: [T('Ele não baixou a besta. O outro riu, e ele não riu.', 'He did not lower the crossbow. The other one laughed, and he did not.')] },
+            resposta: [T('Ele baixou a besta da minha cara para o meu joelho.', 'He lowered the crossbow from my face to my knee.')] },
           { id: 'atire', tom: 'frieza', txt: T('“Atire e acabe logo com isso.”', '“Shoot and be done with it.”'),
             resposta: [T('Ele apertou os olhos, sem saber se eu falava sério. Eu também não sabia.', 'He narrowed his eyes, unsure whether I meant it. I was not sure either.')] },
+          { id: 'magia', tom: 'curiosidade', luz: 10, sfx: 'gelo-nasce', txt: T('Pedir o frio ao mar.', 'Ask the sea for the cold.'),
+            resposta: [T('Pus a mão na água.', 'I put my hand in the water.')] },
+        ] },
+      ] },
+    },
+
+    // v4.0 · a onda das Merés: só para quem não usou magia e tem a Kaimana do lado dele
+    { id: 'a03w', se: veioOnda, zona: 'mar', estado: 'alerta', fundo: () => ({ img: IMG(matchMedia('(max-width: 820px) and (orientation: portrait)').matches ? 'kaimana-onda-cel' : 'kaimana-onda'), kb: 'in', dim: .28, foco: '40% 30%', lado: 'dir', clima: null }),
+      sons: [{ sfx: 'onda', p: 0, v: .9 }],
+      texto: [
+        T('O dedo dele já estava no gatilho quando o mar subiu. Cresceu num lugar só, debaixo do navio, e levou o casco para cima até os remos baterem no ar.', 'His finger was already on the trigger when the sea rose. It swelled in one place only, under the ship, and lifted the hull until the oars were beating at the air.'),
+        se(despediu, T('Na água clara, embaixo de tudo aquilo, vi Kaimana. Atrás dela vinham outras, que eu nunca tinha visto. Uma Meré sozinha mal entorna um balde. Ali eram cinco.', 'In the clear water, beneath all that, I saw Kaimana. Behind her came others I had never seen. A Meré alone can barely tip a bucket. There were five of them.')),
+        T('A seta passou longe. O navio desceu de lado, com homens caindo dele, e a mesma água empurrou o meu barco para o outro lado, muitos remos de distância.', 'The bolt went wide. The ship came down on its side, men falling from it, and the same water pushed my boat the other way, many oars’ lengths off.'),
+        se((st) => !despediu(st), T('Na espuma vi uma cauda, depois outras. Chamei por Kaimana até ficar rouco.', 'In the foam I saw a tail, then others. I called for Kaimana until I was hoarse.')),
+        T('Era sinal de que o mar estava deixando de ser grande o bastante.', 'It was a sign that the sea was no longer big enough.'),
+      ] },
+
+    // com magia: por escolha, ou porque ninguém veio
+    { id: 'a03m', se: usouMagia, zona: 'mar', estado: 'alerta', fundo: { img: IMG('navio-besta'), kb: 'in', dim: .5, foco: '55% 35%', clima: null },
+      aoEntrar: (st, h) => { st.f.conjurador_visto = true; h.mudaLuz(st.escolhas.besta === 'magia' ? 6 : 14); },
+      sons: [{ sfx: 'gelo-nasce', p: 0, v: .9, se: (st) => st.escolhas.besta === 'magia' }],
+      texto: [
+        se((st) => st.escolhas.besta !== 'magia', T('A seta atravessou a tábua entre os meus joelhos, e a água começou a entrar. Ele já armava a segunda. Olhei em volta. Só havia mar.', 'The bolt went through the plank between my knees, and water began to come in. He was already loading the second. I looked around. There was only sea.')),
+        (st) => (st.escolhas.besta === 'magia' ? T('Pedi o frio, muito mais do que cabe num punho. O gelo subiu pelos remos e prendeu todos no mesmo lugar. O homem olhou para os remos, depois para mim.', 'I asked for the cold, far more than fits in a fist. The ice climbed the oars and held them all where they were. The man looked at the oars, then at me.')
+          : T('Pus a mão na água e pedi o frio, muito mais do que cabe num punho. O gelo subiu pelos remos e prendeu todos no mesmo lugar. O homem olhou para os remos, depois para mim.', 'I put my hand in the water and asked for the cold, far more than fits in a fist. The ice climbed the oars and held them all where they were. The man looked at the oars, then at me.')),
+        T('— Conjurador! — gritou alguém. Eu já estava remando, aceso da testa às mãos.', '— Conjurer! — someone shouted. I was already rowing, lit from forehead to hands.'),
+        T('Era sinal de que o mar estava deixando de ser grande o bastante.', 'It was a sign that the sea was no longer big enough.'),
+      ] },
+
+    // a despedida: só para quem é próximo dela e foi salvo pela onda
+    { id: 'a03c', se: despediu, zona: 'mar', fundo: { img: IMG('kaimana-despedida'), kb: 'in', dim: .3, foco: '62% 45%', clima: null },
+      texto: [
+        T('Kaimana subiu pela popa, sem fôlego, e se debruçou no barco.', 'Kaimana came up over the stern, out of breath, and leaned into the boat.'),
+        T('— Fazia tempo que eu não fazia isso. Uau. Que divertido! — Ela ria e tossia ao mesmo tempo. — As minhas irmãs vão querer gelo por essa, velhote. Muito gelo.', '— I hadn’t done that in ages. Wow. That was fun! — She was laughing and coughing at once. — My sisters will want ice for that one, old man. A lot of ice.'),
+      ],
+      dialogo: { interlocutor: 'Kaimana', rodadas: [
+        { id: 'kAdeus', opcoes: [
+          { id: 'obrigado', tom: 'ternura', txt: T('“Obrigado.”', '“Thank you.”'),
+            resposta: [T('— Só isso? Eu virei um navio.', '— That’s all? I tipped over a ship.'),
+              T('“Muito obrigado.”', '“Thank you very much.”'),
+              T('— Melhorou.', '— Better.')] },
+          { id: 'horrivel', tom: 'ironia', sfx: 'kaimana-ri', txt: T('“Você está horrível.”', '“You look terrible.”'),
+            resposta: [T('— Mentiroso. — E ajeitou o cabelo mesmo assim.', '— Liar. — And she fixed her hair all the same.')] },
+          { id: 'fique', tom: 'ternura', txt: T('“Fique mais um pouco.”', '“Stay a little longer.”'),
+            resposta: [T('Ela ficou. O sol andou um bom pedaço, e nenhum de nós achou muito mais o que dizer.', 'She stayed. The sun went a good way across, and neither of us found much more to say.')] },
         ] },
       ] },
       depois: [
-        T('Não sei se foi sorte, azar ou outra coisa. Uma onda grande se levantou debaixo do navio, assustou os dois e empurrou o meu barco para longe, muitos remos de distância.', 'I do not know whether it was luck, bad luck or something else. A great wave rose under the ship, startled them both and pushed my boat away, many oar-lengths off.'),
-        se((st) => !!st.f.gelo_kaimana, T('Na espuma, por um instante, achei ter visto uma cauda.', 'In the foam, for a moment, I thought I saw a tail.')),
-        T('Vi os dois discutindo lá em cima, mas o navio seguiu o rumo dele.', 'I saw the two of them arguing up there, but the ship held its course.'),
-        T('Era sinal de que o mar estava deixando de ser grande o bastante.', 'It was a sign that the sea was no longer big enough.'),
+        T('— Viram nós dois. Vou ter de sumir por um tempo. — Virou o rosto para mim. — E você também.', '— They saw us both. I’ll have to disappear for a while. — She turned her face to me. — So will you.'),
+      ] },
+
+    { id: 'a03d', se: despediu, zona: 'mar', fundo: { img: IMG('kaimana-despedida'), kb: 'in', dim: .3, foco: '62% 45%', clima: null },
+      sons: [{ voz: 'a03d-mao', p: 1 }, { fn: () => window.__marcaMao && window.__marcaMao(), p: 1 }],
+      texto: [
+        T('Antes de ir, pôs a mão aberta no meu peito.', 'Before she left, she laid her open hand on my chest.'),
+        T('Quando a tirou, a luz continuou ali, no formato dos dedos dela.', 'When she took it away, the light stayed there, in the shape of her fingers.'),
+        T('Depois me mostrou a moeda que tinha levado na mão fechada. Espada.', 'Then she showed me the coin she had carried off in her closed hand. Sword.'),
+        T('— Que pena, velhote. — Não parecia ter pena nenhuma. — Vou ter de voltar.', '— What a pity, old man. — She did not look sorry at all. — I’ll have to come back.'),
+        T('— Na lua nova — eu disse.', '— At the new moon — I said.'),
+        T('— Na lua nova. — E mergulhou. A marca no meu peito só apagou de noite.', '— At the new moon. — And she dived. The mark on my chest did not go out until night.'),
       ] },
 
     // ===================================================== II · OURO MOLHADO
@@ -424,7 +571,7 @@ window.LIVRO = {
         T('Os Atracadouros da Maré ficam onde o mar entra no deserto e desiste. Meia dúzia de cais de pedra preta, barcos puxados para a areia e, atrás de tudo, os Picos de Cinza soltando fumaça para um céu que nunca chove.', 'The Tide Moorings sit where the sea comes into the desert and gives up. Half a dozen piers of black stone, boats dragged up onto the sand and, behind it all, the Ash Peaks breathing smoke into a sky that never rains.'),
         T('Eu vinha a cada lua nova trocar ouro por água. Os Queimados nunca me perguntaram de onde vinha um ouro sempre molhado, e me deram o nome que dão às coisas que não entendem e pagam bem: Ouro Molhado.', 'I came every new moon to trade gold for water. The Burned never asked me where a gold that was always wet came from, and they gave me the name they give to things they do not understand that pay well: Wet Gold.'),
         (st) => (st.escolhas.navio === 'ficar'
-          ? T('Antes de encostar, tentei fazer o que fazia sempre. A cabeça não deixou: o navio, a besta e a onda ainda andavam nela.', 'Before coming alongside, I tried to do what I always did. My head would not let me: the ship, the crossbow and the wave were still going round in it.')
+          ? T('Antes de encostar, tentei fazer o que fazia sempre. A cabeça não deixou: o navio e a besta ainda andavam nela.', 'Before coming alongside, I tried to do what I always did. My head would not let me: the ship and the crossbow were still going round in it.')
           : T('Antes de encostar, fiz o que fazia sempre.', 'Before coming alongside, I did what I always did.')),
       ],
       escolha: { id: 'cais', pergunta: T('Antes de pisar no cais:', 'Before stepping onto the pier:'), opcoes: [
@@ -445,7 +592,7 @@ window.LIVRO = {
         se((st) => tomDom(st) === 'ternura', T('— Vinte anos, e ainda dá o que ninguém pediu.', '— Twenty years, and you still give what nobody asked for.')),
         se((st) => tomDom(st) === 'frieza', T('— Vinte anos, e nunca sorriu pra mim.', '— Twenty years, and you never once smiled at me.')),
         se((st) => tomDom(st) === 'curiosidade', T('— Vinte anos, e ainda pergunta o que não é da sua conta.', '— Twenty years, and you still ask what is none of your business.')),
-        se((st) => !!st.f.desceu_aceso, T('Ela olhou para os meus braços acesos, depois para o meu rosto, e cobrou mais ainda.', 'She looked at my lit arms, then at my face, and charged even more.')),
+        se((st) => !!st.f.desceu_aceso, T('Ela jogou um pano por cima dos meus braços acesos, e só depois olhou para o meu rosto.', 'She threw a cloth over my lit arms, and only then looked at my face.')),
         se((st) => !!st.f.navio_viu, T('— Ouro Molhado. Os de Redom falam de um fantasma no mar. — Ela cuspiu de lado. — Falam com medo. Gosto disso.', '— Wet Gold. The Redom men talk about a ghost out at sea. — She spat to one side. — They talk about it scared. I like that.')),
       ],
       dialogo: { interlocutor: 'Oyelu', rodadas: [
@@ -457,14 +604,13 @@ window.LIVRO = {
           { id: 'gelo', tom: 'ternura', luz: 4, flag: 'gelo_oyelu', sfx: 'gelo-nasce', riscavel: true, se: (st) => st.escolhas.cais !== 'apagar', motivo: T('apagado demais para pedir o frio', 'too dark inside to ask for the cold'), aviso: T('Oyelu encostou o gelo na nuca e fechou os olhos.', 'Oyelu pressed the ice to the back of her neck and closed her eyes.'), txt: T('Fazer gelo num pote, debaixo da tábua, e oferecer junto.', 'Make ice in a pot, under the plank, and offer it as well.'),
             resposta: [T('Pedi o frio à água do odre, e ele veio de má vontade, porque ali tudo é fogo. Ela tocou o gelo com a ponta do dedo e tirou o dedo depressa, depois tocou outra vez. Não cobrou a carne.', 'I asked the water in the skin for cold, and it came grudgingly, because everything there is fire. She touched the ice with a fingertip and pulled it back quickly, then touched it again. She did not charge for the meat.')] },
         ] },
-        { id: 'oyelu2', antes: [T('— A coluna de Redom passou faz quatro dias. Dois mil, dos fortes. Beberam a fonte de Kesh até a lama e não pediram. Beberam como se tudo fosse deles.', '— Redom’s column came through four days ago. Two thousand, strong ones. They drank Kesh’s spring down to the mud and did not ask. They drank as if all of it were theirs.')], opcoes: [
-          { id: 'aliados', tom: 'curiosidade', txt: T('“Vocês são homens, eles também. Nunca pensaram em fazer um acordo com eles?”', '“You are men, and so are they. Did you never think of making some agreement with them?”'),
-            resposta: [T('— Eles rezam para um homem de ferro e uma mulher de balança. Nós damos sangue ao sol. — Ela mostrou os braços. — Para Redom, isto aqui é coisa de bicho. E nós trocamos com os Grakh. Quem vende ao Grakh, para Redom, é Grakh.', '— They pray to a man of iron and a woman with scales. We give blood to the sun. — She showed me her arms. — To Redom, this is animal business. And we trade with the Grakh. Whoever sells to the Grakh, to Redom, is Grakh.'),
-              T('Disse isso sem raiva. Os Queimados não lutam por ninguém. Vendem a quem paga e somem nos Picos quando Redom passa.', 'She said it without anger. The Burned fight for no one. They sell to whoever pays and vanish into the Peaks when Redom comes through.')] },
-          { id: 'grakh', tom: 'curiosidade', txt: T('“E os Grakh? Nunca quiseram estas terras?”', '“And the Grakh? Did they never want this land?”'),
-            resposta: [T('— Estas terras? — Oyelu riu com os dentes que restavam. — Aqui só tem cinza e fonte escondida. Uma fonte dá para dez. A horda deles bebe um poço por dia. — Apontou o norte com o queixo. — Quando a areia fica ruim, os Grakh se dividem, e os bandos de que ninguém gosta têm de subir para o norte, atrás dos parentes, os Aug. Nunca vi um. Nunca vou ver. Dizem que têm o tamanho de uma árvore, e árvore eu também não sei se vejo outra antes de morrer.', '— This land? — Oyelu laughed with the teeth she had left. — There is only ash here and hidden springs. One spring is enough for ten. Their horde drinks a well a day. — She pointed north with her chin. — When the sand turns bad, the Grakh split up, and the bands nobody likes have to go north, after their kin, the Aug. I never saw one. I never will. They say they are the size of a tree, and I do not know if I will see another tree before I die, either.')] },
-          { id: 'ir', tom: 'frieza', txt: T('Pegar os odres e ir.', 'Take the skins and go.'),
-            resposta: [T('Peguei os odres. Ela segurou o meu pulso antes que eu me virasse.', 'I took the skins. She caught my wrist before I could turn.')] },
+        { id: 'oyelu2', antes: [T('— A coluna de Redom passou faz quatro dias. Dois mil, dos fortes. Beberam a fonte de Kesh até a lama e não pediram. — Ela pôs mais um odre na tábua. — Hoje não cobro o dobro.', '— Redom’s column came through four days ago. Two thousand, strong ones. They drank Kesh’s spring down to the mud and did not ask. — She set one more skin on the plank. — Today I do not charge double.'), T('“Por que hoje?”', '“Why today?”'), T('— O dobro era pelo silêncio. Com dois mil deles na areia, não garanto mais.', '— The double was for silence. With two thousand of them on the sand, I cannot promise it any more.'), T('Virou o braço e pôs o dedo numa cicatriz perto do pulso.', 'She turned her arm and put her finger on a scar near the wrist.'), T('— Este viu a sua mão acesa debaixo do pano. Redom dá ouro por gente que acende. Ele já tinha enchido o odre para a viagem.', '— This one saw your hand lit under the cloth. Redom gives gold for people who light up. He had already filled his skin for the journey.')], opcoes: [
+          { id: 'roubo', tom: 'ironia', txt: T('“E eu achando que você me roubava.”', '“And I thought you were robbing me.”'),
+            resposta: [T('— Roubava também.', '— I was doing that too.')] },
+          { id: 'contou', tom: 'curiosidade', txt: T('“Por que nunca me contou?”', '“Why did you never tell me?”'),
+            resposta: [T('— Você nunca perguntou por que era o dobro.', '— You never asked why it was double.')] },
+          { id: 'valia', tom: 'ternura', txt: T('“Eu não valia um homem.”', '“I was not worth a man.”'),
+            resposta: [T('— Aquele valia pouco. Punha areia no peso. — Ela puxou a manga por cima da cicatriz.', '— That one was not worth much. He put sand in the scales. — She pulled her sleeve down over the scar.')] },
         ] },
         { id: 'oyelu3', antes: [T('— Outra coisa. Uns garimpeiros viram homens de bronze nas dunas do poente. Centenas. Andam sem parar e sem beber.', '— One more thing. Some prospectors saw men of bronze in the western dunes. Hundreds. They walk without stopping and without drinking.'),
           T('Ela olhou para um lado, depois para o outro, antes de continuar.', 'She looked to one side, then the other, before she went on.'),
@@ -477,7 +623,7 @@ window.LIVRO = {
             resposta: [T('Não respondi. Ela olhou para longe, como se procurasse os homens de bronze, e não disse mais nada.', 'I did not answer. She looked into the distance, as if searching for the men of bronze, and said nothing more.')] },
         ] },
       ] },
-      depois: [T('Os Tacets não andam aos centos por nada. A última vez que vi tantos juntos foi na noite em que nos traíram.', 'The Tacets do not walk by the hundred for nothing. The last time I saw so many together was the night they betrayed us.')] },
+      depois: [T('Juntei os odres e a carne. Oyelu já gritava o preço da água para outro.', 'I gathered the skins and the meat. Oyelu was already shouting the price of water at someone else.'), T('Os Tacets não andam aos centos por nada. A última vez que vi tantos juntos foi na noite em que nos traíram.', 'The Tacets do not walk by the hundred for nothing. The last time I saw so many together was the night they betrayed us.')] },
 
     { id: 'b03', zona: 'porto', fundo: { img: IMG('barco-cais'), kb: 'in', dim: .45, foco: '50% 60%', clima: 'poeira' },
       sons: [{ voz: 'b03-esperar', p: 3 }],
@@ -492,9 +638,9 @@ window.LIVRO = {
           resultado: [T('Oyelu pagou pelo barco a metade do que valia e me olhou como se tivesse sido roubada. Foi uma das melhores negociantes que conheci. Eu sempre fui péssimo nisso.', 'Oyelu paid half of what the boat was worth and looked at me as if she had been robbed. She was one of the best traders I ever knew. I was always terrible at it.')] },
         { id: 'afundar', tom: 'frieza', txt: T('Abrir a quilha e deixá-lo afundar.', 'Open the keel and let it sink.'),
           resultado: [T('Abri a quilha rachada com o calcanhar e empurrei o barco para a água funda. Ele afundou sem pressa, como tudo o que me pertenceu. Mais uma casa que eu não vou ver de novo.', 'I opened the cracked keel with my heel and pushed the boat out into deep water. It sank without hurry, like everything that ever belonged to me. One more home I will not see again.')] },
-        // só dá para pagar a guarda com a quinta moeda, a que a Kaimana cuspiu
-        { id: 'amarrar', tom: 'ternura', flag: 'barco_guardado', riscavel: true, se: (st) => st.escolhas.kaimana1 === 'preco', motivo: T('não sobrou moeda', 'no coin left'), txt: T('Amarrá-lo no cais e pagar a Oyelu para guardá-lo.', 'Tie it to the pier and pay Oyelu to keep it.'),
-          resultado: [T('Paguei a Oyelu com a última moeda, a que a Kaimana tinha cuspido, para guardar o barco até eu voltar.', 'I paid Oyelu with my last coin, the one Kaimana had spat out, to keep the boat until I came back.'),
+        // só dá para pagar a guarda com a quinta moeda, a que ele ganhou da Kaimana
+        { id: 'amarrar', tom: 'ternura', flag: 'barco_guardado', riscavel: true, se: (st) => st.escolhas.kMoeda === 'mao' || st.escolhas.kaimana1 === 'preco', motivo: T('não sobrou moeda', 'no coin left'), txt: T('Amarrá-lo no cais e pagar a Oyelu para guardá-lo.', 'Tie it to the pier and pay Oyelu to keep it.'),
+          resultado: [T('Paguei a Oyelu com a última moeda, a que ganhei da Kaimana, para guardar o barco até eu voltar.', 'I paid Oyelu with my last coin, the one I won from Kaimana, to keep the boat until I came back.'),
             T('— E se não voltar?', '— And if you do not?'), T('— Então o barco é seu.', '— Then the boat is yours.'),
             T('Ela guardou a moeda. Nenhum de nós achou que eu fosse voltar. Notei que ela sorria.', 'She put the coin away. Neither of us thought I would come back. I noticed she was smiling.')] },
       ] } },
@@ -757,7 +903,8 @@ window.LIVRO = {
     { id: 'e04d', zona: 'mesa', classe: 'mesa', fundo: { img: IMG('vontade-vespera'), kb: 'in', dim: .3, foco: '50% 35%', clima: null },
       texto: [
         T('A quarta tinha escamas que pegavam uma luz que não havia ali, entre Nymae e Meré.', 'The fourth had scales that caught a light that was not there, between Nymae and Meré.'),
-        T('Na noite do Apagar, os nossos deixaram entrar uma mulher pela porta pequena, uma que trazia água. Naquela noite, a água das fontes ficou amarga de veneno.', 'On the night of the Putting Out, our people let a woman in through the small door, one who brought water. That night the water in the fountains turned bitter with poison.'),
+        T('Na noite do Apagar, os nossos deixaram entrar uma mulher pela porta pequena, uma que trazia água. Quando ela atravessou a praça, as fontes ficaram lisas, com a água ainda caindo. De manhã, estavam amargas de veneno.', 'On the night of the Putting Out, our people let a woman in through the small door, one who brought water. When she crossed the square, the fountains went smooth, with the water still falling. By morning they were bitter with poison.'),
+        T('Quando ela passa, a água para. Kaimana tinha me dito isso sem rir.', 'When she passes, the water stops. Kaimana had told me so without laughing.'),
         T('Os olhos dela também estavam apagados. Quando olhei, o vale voltou de relance: a Nymae com o chicote de água, caindo de cara na lama, para não se levantar mais. A conjuradora.', 'Her eyes were dark too. When I looked, the valley came back in a flash: the Nymae with the whip of water, falling face down in the mud, never to get up again. The conjurer.'),
       ] },
 
@@ -837,7 +984,7 @@ window.LIVRO = {
               T('E não disse mais nada sobre aquilo.', 'And he said nothing more about it.')] },
           { id: 'parte', tom: 'ternura', flag: 'contou_parte', txt: T('Contar só do fio que puxei.', 'Tell him only about the thread I pulled.'),
             resposta: [T('— Fogo eu não vi. Vi um fio descendo de alguém muito grande, que parecia ser da sua espécie. O fio levava até você. Puxei você por ele.', '— I did not see any fire. I saw a thread coming down from someone very big, who seemed to be of your kind. The thread led to you. I pulled you back along it.'),
-              T('— KRONK NÃO VER FIO. QUE FIO? — Deu de ombros. — KRONK SER O FOGO.', '— KRONK NOT SEE THREAD. WHAT THREAD? — He shrugged. — KRONK BE THE FIRE.')] },
+              T('— KRONK NÃO VER FIO. QUE FIO? — Deu de ombros. — KRONK SER O FOGO.', '— KRONK NOT SEE THREAD. WHAT THREAD? — He shrugged. — KRONK BE THE FIRE.'), T('E voltou a comer.', 'And he went back to eating.')] },
           { id: 'nada', tom: 'frieza', flag: 'nao_contou', aviso: T('Kronk voltou à carne sem olhar para mim.', 'Kronk went back to his meat without looking at me.'), txt: T('Não contar nada.', 'Tell him nothing.'),
             resposta: [T('— Não vi nada. Eu estava ocupado puxando você.', '— I saw nothing. I was busy pulling you.'),
               T('Ele me olhou como os Grakh olham para a carne antes de comer, para saber se está boa. Não disse mais nada.', 'He looked at me the way the Grakh look at meat before eating it, to see whether it is good. He said nothing more.')] },
@@ -909,6 +1056,7 @@ window.LIVRO = {
           ? [T('Partimos com o sol. Kronk levava Ikk nas costas e o pequeno no ombro, e não parecia sentir o peso de nenhum dos dois.', 'We left with the sun. Kronk carried Ikk on his back and the little one on his shoulder, and did not seem to feel the weight of either.'),
             T('As crias iam em fila atrás dele, imitando o andar dele.', 'The children went in a line behind him, copying his walk.')]
           : [T('Partimos com o sol. Kronk levava o pequeno no ombro. Atrás dele vinha Ikk, mancando, apoiada no arco, e atrás dela os velhos e as crias.', 'We left with the sun. Kronk carried the little one on his shoulder. Behind him came Ikk, limping, leaning on her bow, and behind her the old ones and the children.')]),
+        se(despediu, T('Na lua nova, Kaimana ia me procurar no meio do mar. Eu estava andando para o gelo.', 'At the new moon, Kaimana would look for me out at sea. I was walking toward the ice.')),
       ],
       escolha: { id: 'caminho', pergunta: T('No caminho do norte:', 'On the road north:'), opcoes: [
         { id: 'apagar', tom: 'frieza', luz: ate(5), txt: T('Esvaziar a cabeça e apagar, como sempre.', 'Empty my mind and go dark, as always.'),
@@ -937,7 +1085,7 @@ window.LIVRO = {
     kronkSabe: st.f.contou_tudo ? 'tudo' : st.f.contou_parte ? 'fio' : st.f.nao_contou ? 'nada' : null,
     disseNome: !!st.f.disse_nome9, recadoHessa: !!(st.f.disse_nome9 && recado(st)),
     ikkViuLuz: !!st.f.ikk_luz, gupEstalo: !!st.f.gup_estalo /* lê: Cap. X, o Gup */, maoKronk: st.escolhas.maoKronk || null /* lê: Cap. X */, deuAgua: !!st.f.deu_agua, gelo: { kaimana: !!st.f.gelo_kaimana, oyelu: !!st.f.gelo_oyelu },
-    navioViu: !!st.f.navio_viu, madrinhaRumor: !!st.f.madrinha_rumor, tentouDescer: !!st.f.tentou_descer,
+    navioViu: !!st.f.navio_viu, madrinhaRumor: true, kaimana: { pontos: kai(st), onda: veioOnda(st), despedida: despediu(st) }, conjuradorVisto: usouMagia(st), tentouDescer: !!st.f.tentou_descer,
     viu: { bronze: !!st.f.viu_bronze, conjuradora: !!st.f.viu_conjuradora, grande: !!st.f.viu_grande },
     cabeloBranco: true, zumbido: true, dorghMorto: true, ikkViva: true,
     jogos: st.jogos,
@@ -973,7 +1121,10 @@ window.LIVRO = {
     notas.push(st.f.contou_tudo ? t(T('Kronk sabe da mesa, e de quem estava sentado nela.', 'Kronk knows about the table, and who sat at it.'))
       : st.f.contou_parte ? t(T('Kronk sabe que você o puxou por um fio que só você viu.', 'Kronk knows you pulled him back by a thread only you could see.'))
         : st.f.nao_contou ? t(T('Kronk não sabe o que você viu. Não disse que acredita.', 'Kronk does not know what you saw. He did not say he believes you.')) : t(T('Kronk ainda não perguntou o que você viu.', 'Kronk has not yet asked what you saw.')));
-    notas.push({ vender: t(T('O barco: vendido a Oyelu pela metade do que valia.', 'The boat: sold to Oyelu for half its worth.')), afundar: t(T('O barco: no fundo da Baía da Maré.', 'The boat: at the bottom of Tide Bay.')), amarrar: t(T('O barco: amarrado no último cais, esperando por você.', 'The boat: tied to the last pier, waiting for you.')) }[st.escolhas.barco] || '');
+    if (despediu(st)) notas.push(t(T('Kaimana: a moeda deu espada. Ela volta na lua nova, e você não vai estar lá.', 'Kaimana: the coin came up sword. She will be back at the new moon, and you will not be there.')));
+    else if (veioOnda(st)) notas.push(t(T('Kaimana: chamou as irmãs, ergueu o mar por você e foi embora sem ouvir um obrigado.', 'Kaimana: she called her sisters, raised the sea for you and left without hearing a thank you.')));
+    else if (usouMagia(st)) notas.push(t(T('Redom sabe que há um conjurador no mar.', 'Redom knows there is a conjurer at sea.')));
+    else notas.push({ vender: t(T('O barco: vendido a Oyelu pela metade do que valia.', 'The boat: sold to Oyelu for half its worth.')), afundar: t(T('O barco: no fundo da Baía da Maré.', 'The boat: at the bottom of Tide Bay.')), amarrar: t(T('O barco: amarrado no último cais, esperando por você.', 'The boat: tied to the last pier, waiting for you.')) }[st.escolhas.barco] || '');
     notas.push(t(T('O preço: o cabelo mais branco, e um zumbido que vai e vem.', 'The price: whiter hair, and a hum that comes and goes.')));
     const PERFIL = {
       ironia: T('Irônico até à mesa: viu as Vontades e ainda guardou uma piada para depois.', 'Wry even at the table: he saw the Wills and still kept a joke for later.'),

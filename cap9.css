@@ -222,3 +222,8 @@ body.ve-eclipse::after, body.ve-eclipse::before { opacity: .35; }
   .n4-lado { height: 76px; bottom: 12px; } .n4-roda { width: min(66vh, 270px); top: 55%; } .n4-figs { top: 66px; } .n4-fig i { width: 58px; } .n4-fig span { font-size: 10px; } .n4-dica-f { bottom: 58px; } #mg.n4f .fi-voz { top: 30px; width: 74vw; } #mg.n4f .fi-barras { bottom: 18px; gap: 14px; }
 }
 @media (min-height: 481px) and (max-height: 680px) and (orientation: landscape) { #mg.n4f[data-fase="hino"] .n4-dica-f { left: 80vw; bottom: 44vh; width: 20vw; } }
+
+/* v4.0 · a mão da Kaimana, acesa no peito dele */
+.marca-mao { position: fixed; width: min(34vh, 200px); transform: translate(-50%, -50%) rotate(-8deg); color: #ffd98a; pointer-events: none; z-index: 60; filter: blur(2px) drop-shadow(0 0 16px rgba(255, 205, 110, .9)); opacity: 0; mix-blend-mode: screen; animation: marcaMao 6s ease-out both; }
+.marca-mao svg { width: 100%; display: block; }
+@keyframes marcaMao { 12% { opacity: .5; } 45% { opacity: .38; } 100% { opacity: 0; } }

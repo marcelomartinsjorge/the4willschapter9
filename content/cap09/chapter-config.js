@@ -37,12 +37,12 @@ window.CHAPTER_CONFIG = {
       image: 'assets/images/codex-meres.jpg',
       aliasesEn: ['Merés', 'Meré'], aliasesPt: ['Merés', 'Meré'],
       en: { title: 'The Merés', eyebrow: 'The people under the water', pages: [
-        ['A people of the open sea who live below the surface and come up only to look. From the waist down they are scaled like fish; above, their skin is smooth and dark as wet stone.'],
-        ['They dive to wrecks, keep what shines and trade little with those on land. Like the Nymae of the Shore, they speak of the Godmother, a figure of the sea’s power and its tricks, lowering their voices when they do.'],
+        ['A people of the open sea who live below the surface and come up only to look. From the waist down they are scaled like fish; above, their skin is smooth as wet stone.'],
+        ['Every Meré is born with some hold over water, enough to move a bucketful; several together can move much more. They dive to wrecks, keep what shines and trade little with those on land. Like the Nymae of the Shore, they speak of the Godmother, a figure of the sea’s power and its tricks, lowering their voices when they do.'],
       ] },
       pt: { title: 'Merés', eyebrow: 'O povo de baixo da água', pages: [
-        ['Um povo do mar aberto que vive debaixo da superfície e sobe só para olhar. Da cintura para baixo têm escamas de peixe; para cima, a pele é lisa e escura como pedra molhada.'],
-        ['Mergulham nos naufrágios, guardam o que brilha e negociam pouco com quem vive em terra. Como os Nymae da Orla, falam da Madrinha, uma figura do poder e das artimanhas do mar, baixando a voz quando falam.'],
+        ['Um povo do mar aberto que vive debaixo da superfície e sobe só para olhar. Da cintura para baixo têm escamas de peixe; para cima, a pele é lisa como pedra molhada.'],
+        ['Toda Meré nasce com algum domínio sobre a água, o bastante para mover um balde dela; várias juntas movem muito mais. Mergulham nos naufrágios, guardam o que brilha e negociam pouco com quem vive em terra. Como os Nymae da Orla, falam da Madrinha, uma figura do poder e das artimanhas do mar, baixando a voz quando falam.'],
       ] },
     },
 

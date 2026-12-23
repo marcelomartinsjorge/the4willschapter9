@@ -40,10 +40,17 @@ const UI = window.LIVRO_UI;
 const U = (k) => UI[LANG][k];
 
 // ---------------------------------------------------------------- estado
-const novoEstado = () => ({ i: 0, luz: L.luzInicial || 10, cantil: L.cantil || 6, turvo: 0, bebidos: 0, hessa: 0, shaa: 0, pira: 0, tom: {}, perfil: {}, f: {}, escolhas: {}, dialogo: {}, feitos: {}, jogos: {}, sessao: (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random()) });
+const novoEstado = () => ({ v40: 1, i: 0, luz: L.luzInicial || 10, cantil: L.cantil || 6, turvo: 0, bebidos: 0, hessa: 0, shaa: 0, pira: 0, tom: {}, perfil: {}, f: {}, escolhas: {}, dialogo: {}, feitos: {}, jogos: {}, sessao: (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random()) });
 let st = novoEstado();
 const salvar = () => { try { localStorage.setItem(SAVE_KEY, JSON.stringify(st)); } catch (e) {} };
-const carregar = () => { try { const j = JSON.parse(localStorage.getItem(SAVE_KEY)); return j && j.sessao ? j : null; } catch (e) { return null; } };
+// v4.0: entraram páginas no começo do capítulo. Um salvamento de antes guarda a posição pela ordem antiga, e conversas que mudaram recomeçam
+const migra = (j) => {
+  const pags = window.LIVRO.paginas, novas = ['a02b', 'a02c', 'a02d', 'a03w', 'a03m', 'a03c', 'a03d'];
+  if (!j.v40) { const velha = pags.filter((p) => !novas.includes(p.id))[j.i]; if (velha) j.i = pags.indexOf(velha); j.v40 = 1; }
+  Object.keys(j.dialogo || {}).forEach((id) => { const p = pags.find((x) => x.id === id), R = p && p.dialogo && p.dialogo.rodadas; if (!R || j.dialogo[id].some(([r, o]) => { const x = R.find((y) => y.id === r); return !x || !x.opcoes.some((y) => y.id === o); })) delete j.dialogo[id]; });
+  return j;
+};
+const carregar = () => { try { const j = JSON.parse(localStorage.getItem(SAVE_KEY)); return j && j.sessao ? migra(j) : null; } catch (e) { return null; } };
 // o que capítulos anteriores deixaram neste navegador (mesmo endereço do GitHub Pages)
 let ANTES = {}; try { ANTES = JSON.parse(localStorage.getItem('aqv_estado') || '{}') || {}; } catch (e) {}
 window.AQV_ANTES = ANTES;
@@ -152,7 +159,7 @@ const bgWrap = $('#bg');
 let bgKey = '';
 const resolveFundo = (p) => (st.fundoPag && st.fundoPag[p.id]) || (typeof p.fundo === 'function' ? p.fundo(st) : p.fundo);
 // v3.8 · onde está o assunto de cada imagem (0 a 1, na largura e na altura). No celular, o recorte segue o assunto; no computador vale o foco de sempre
-const ASSUNTO = { 'mar-noite-barco': [.27, .6], 'barco-amanhecer': [.36, .4], kaimana: [.68, .4], 'navio-redom': [.6, .5], 'navio-besta': [.5, .4], oyelu: [.3, .35], 'barco-cais': [.5, .5], 'estrada-picos': [.58, .55], 'coluna-tacets': [.45, .5], 'crista-vale': [.52, .5], 'batalha-longe': [.37, .4], 'eclipse-longe': [.5, .3], 'vale-tarde': [.45, .6], ikk: [.27, .35], campo: [.45, .5], 'gup-kronk': [.6, .35], 'aheryn-ajoelhado': [.48, .4], 'mesa-figuras': [.5, .35], 'vontade-aelith': [.5, .25], 'vontade-korath': [.48, .25], 'vontade-thrym': [.5, .3], 'vontade-vespera': [.62, .25], 'kronk-respira': [.4, .45], 'aheryn-poco': [.68, .35], 'kronk-come': [.5, .35], 'ikk-crias': [.36, .35], 'poco-grupo': [.4, .5], partida: [.55, .4], 'zumbido-longe': [.76, .4] };
+const ASSUNTO = { 'mar-noite-barco': [.27, .6], 'barco-amanhecer': [.36, .4], kaimana: [.68, .4], 'kaimana-perto': [.36, .3], 'kaimana-onda': [.38, .6], 'kaimana-despedida': [.62, .35], 'mar-dia': [.5, .5], 'navio-redom': [.6, .5], 'navio-besta': [.5, .4], oyelu: [.3, .35], 'barco-cais': [.5, .5], 'estrada-picos': [.58, .55], 'coluna-tacets': [.45, .5], 'crista-vale': [.52, .5], 'batalha-longe': [.37, .4], 'eclipse-longe': [.5, .3], 'vale-tarde': [.45, .6], ikk: [.27, .35], campo: [.45, .5], 'gup-kronk': [.6, .35], 'aheryn-ajoelhado': [.48, .4], 'mesa-figuras': [.5, .35], 'vontade-aelith': [.5, .25], 'vontade-korath': [.48, .25], 'vontade-thrym': [.5, .3], 'vontade-vespera': [.62, .25], 'kronk-respira': [.4, .45], 'aheryn-poco': [.68, .35], 'kronk-come': [.5, .35], 'ikk-crias': [.36, .35], 'poco-grupo': [.4, .5], partida: [.55, .4], 'zumbido-longe': [.76, .4] };
 function focoCel(f, el) {
   const pe = matchMedia('(max-width: 820px) and (orientation: portrait)').matches, dt = matchMedia('(max-height: 480px) and (orientation: landscape)').matches, base = f.foco || '50% 40%';
   const nome = f.img && f.img.split('/').pop().replace('.jpg', ''), a = !f.video && !f.clip && ASSUNTO[nome]; let pos = base;
@@ -780,7 +787,7 @@ function renderDialogo(p) {
   const narra = (t, novo) => { log.insertAdjacentHTML('beforeend', `<p class="nar ${novo ? 'novo' : ''}">${linkify(t)}</p>`); };
   const lista = (x) => [].concat(typeof x === 'function' ? x(st) : x).filter(Boolean).map(umPara).flat().filter(Boolean);
   const resp = (r, o) => lista(o.resposta != null ? o.resposta : r.resposta);
-  const emite = (l, novo) => l.forEach((t) => { const s = tr(t); s.startsWith('—') ? linha('ele', s.replace(/^—\s*/, ''), novo) : narra(s, novo); });
+  const emite = (l, novo) => l.forEach((t) => { const s = tr(t), eu = s.match(/^“([^”]*)”$/); eu ? linha('eu', eu[1], novo) : s.startsWith('—') ? linha('ele', s.replace(/^—\s*/, ''), novo) : narra(s, novo); });
   feito.forEach(([rid, oid]) => {
     const r = d.rodadas.find((x) => x.id === rid), o = r.opcoes.find((x) => x.id === oid);
     if (r.antes) emite(lista(r.antes));
@@ -791,7 +798,7 @@ function renderDialogo(p) {
     const k = (st.dialogo[p.id] || []).length, RR = rodadasVis();
     if (k >= RR.length) { box.innerHTML = ''; appendParas(p.depois); setNext(true); return; }
     const r = RR[k];
-    if (r.antes && !r._dito) { r._dito = true; emite(lista(r.antes), true); later(next, 1400); return; }
+    if (r.antes && !r._dito) { r._dito = true; if (r.sfx && A.ctx && A.on) A.sfx(r.sfx, .7); emite(lista(r.antes), true); later(next, 1400); return; }
     const ops = opcoesVis(r.opcoes);
     box.innerHTML = `<p class="eyebrow">${r.pergunta ? esc(tr(r.pergunta)) : U('resp') + ' ' + esc(tr(d.interlocutor))}</p>` + ops.filter((o) => !riscada(o)).map(optHTML).join('') + ops.filter(riscada).map((o) => optHTML(o, 0)).join('');
     box.querySelectorAll('.opt:not(.riscada):not(.travada)').forEach((b) => b.onclick = () => {
@@ -1040,5 +1047,7 @@ $('#cvGo').onclick = () => comecar(false);
 $('#cvCont').onclick = () => comecar(true);
 $('#som').onclick = () => { A.init(); A.setOn(!A.on); $('#som').classList.toggle('off', !A.on); };
 drawLuz();
+// a marca da mão da Kaimana: acende na tela e apaga devagar
+window.__marcaMao = () => { const r = panel.getBoundingClientRect(), d = document.createElement('div'); d.className = 'marca-mao'; d.style.left = (r.left + r.width / 2) + 'px'; d.style.top = (Math.max(r.top, 0) + Math.min(innerHeight, r.bottom)) / 2 + 'px'; d.innerHTML = '<svg viewBox="0 0 120 150" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round"><path stroke-width="11" d="M35 70L27 34M53 66L51 16M71 67L76 20M88 74L99 40"/><path stroke-width="12" d="M27 108L8 82"/></g><path fill="currentColor" d="M32 84q28-10 56 2q6 24-6 42q-20 12-40 0q-14-20-10-44z"/></svg>'; document.body.appendChild(d); setTimeout(() => d.remove(), 6200); };
 window.__LIVRO = { get st() { return st; }, set st(v) { st = v; }, render, irProxima, A, ir: (id) => { st.i = P.findIndex((p) => p.id === id); render(1); } };
 })();

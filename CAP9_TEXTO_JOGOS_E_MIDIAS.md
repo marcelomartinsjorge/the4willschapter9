@@ -1,6 +1,6 @@
-# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v3.9)
+# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v4.1)
 
-*22/dez/2026 · v3.9: clareza, celular, os três jogos refeitos e o número 3 (ver §0.12). 14/dez · v3.6: interatividade com o Prompt Mestre v8 (ver §0.11). 3/dez · v3.5: os seus textos de a02, e01, f02, do codex Verthane e do campo, a nova `fio-2` e a imagem do Verthane (ver §0.10). v3.4: os seus ajustes de 3/dez e os pontos 1, 2, 3 e 5 do parecer da IA (ver §0.9). v3.3: as três dublagens refeitas (`b03-esperar`, `e02-pano`, `e03-borda`). v3.2: todas as mídias entregues integradas ao pacote. v3.1: conferida a voz do Aheryn contra a da Laura no Cap. VIII (ver §0.8). v3: refeita com a sua revisão do capítulo inteiro (ver §0.3). Antes: v2 (ajustes dos Caps. I, III e VI) e v1 (a partir do `CAP9_AHERYN_BRIEFING_E_ESTRUTURA_v3.md`, com o Cap. VIII e o Cap. V). Nada aqui é aprovado: é a versão para você validar o texto antes de gerar as mídias.*
+*23/dez/2026 · v4.1: Kaimana, Oyelu, o sinal da Madrinha e o fim das conversas (ver §0.13 e §0.14). 22/dez · v3.9: clareza, celular, os três jogos refeitos e o número 3 (ver §0.12). 14/dez · v3.6: interatividade com o Prompt Mestre v8 (ver §0.11). 3/dez · v3.5: os seus textos de a02, e01, f02, do codex Verthane e do campo, a nova `fio-2` e a imagem do Verthane (ver §0.10). v3.4: os seus ajustes de 3/dez e os pontos 1, 2, 3 e 5 do parecer da IA (ver §0.9). v3.3: as três dublagens refeitas (`b03-esperar`, `e02-pano`, `e03-borda`). v3.2: todas as mídias entregues integradas ao pacote. v3.1: conferida a voz do Aheryn contra a da Laura no Cap. VIII (ver §0.8). v3: refeita com a sua revisão do capítulo inteiro (ver §0.3). Antes: v2 (ajustes dos Caps. I, III e VI) e v1 (a partir do `CAP9_AHERYN_BRIEFING_E_ESTRUTURA_v3.md`, com o Cap. VIII e o Cap. V). Nada aqui é aprovado: é a versão para você validar o texto antes de gerar as mídias.*
 
 **Como ler:** a Parte 0 resume as decisões e os jogos; a **Parte 1** é o capítulo inteiro, página por página, na ordem do jogo, com o inglês embaixo de cada linha (o inglês é o original e é o que vai para a dublagem); a **Parte 2**, no fim, tem todos os prompts de imagem, vídeo, som e dublagem, cada um com a página em que entra.
 
@@ -76,7 +76,7 @@
 | Parte | Cartão | O que acontece | Jogo |
 |---|---|---|---|
 | Abertura | intertítulo | Os vinte e um anos no mar: os pensamentos acendem a Luz ano a ano | Abertura jogável (toque por ano) |
-| I · O Sal | “Quem mora na água não deixa pegada.” (ditado das Merés) | O barco sem nome; Kaimana e as quatro moedas; o rumor da Madrinha; o barco fantasma; o navio de Redom e, para quem fica aceso, a besta e a onda | — |
+| I · O Sal | “Quem mora na água não deixa pegada.” (ditado das Merés) | O barco sem nome; Kaimana, a moeda e a luz; a rede; o aviso da Madrinha; o navio de Redom e, para quem fica aceso, a besta, a onda das Merés e a despedida | — |
 | II · Ouro Molhado | “O sol come quem não paga.” | Os Atracadouros; meditar antes do cais; Oyelu, Redom que bebe, os homens de pedra; o barco; o odre | — |
 | III · O Compasso | inscrição das Cidades-Espelho | Ouvir com o corpo inteiro; a fila sem fim; as noites seguindo; da crista, a Pira e Redom | **O compasso** |
 | IV · A Boca Seca Bebe | as crônicas da Capital | A batalha de longe; o eclipse sem aviso; a espera e “Desci.”; Ikk; o campo; o choro de Gup | **Ler o campo** |
@@ -183,6 +183,26 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 - **Tela final (T1):** cinco escolhas e quatro notas.
 - **Consertos:** o cais (`b01`) não trava mais; tudo pausa com a tela bloqueada; o segundo dedo não solta a luz; no celular em pé o texto cobre no máximo 55% da tela.
 
+### 0.13 O que mudou na v4.0 (23/dez)
+*Vale sobre o que os §0.9 a §0.11 dizem da Kaimana, da onda e da Oyelu.*
+- **Kaimana, refeita.** Seis conversas de três respostas (`a02`, `a02b`, `a02c`): a moeda, o gelo, a luz, a rede, a Madrinha e "quer que eu volte?". Cada resposta soma, tira ou não mexe. O jogador vê só a reação dela.
+- **Quem ela é:** linda, sabe disso, sem medo de nada, provoca o velhote porque gosta. Só para de brincar quando fala da Madrinha.
+- **A besta (`a03b`)**, só para quem fica aceso diante do navio: agora são três respostas, e uma é magia.
+  - sem magia, 4 pontos ou mais: ela e quatro irmãs erguem a onda (`a03w`), e há a despedida (`a03c`, `a03d`);
+  - sem magia, 1 a 3 pontos: a onda vem, e ele só vê as caudas;
+  - sem magia, 0 ou menos: ninguém vem, e ele congela os remos (`a03m`);
+  - com magia: ele congela os remos, e Redom sabe que há um conjurador no mar.
+- **Cânone:** toda Meré tem algum domínio sobre a água, muito menor que o da Madrinha. Uma onda daquele tamanho pede várias.
+- **Oyelu (`b02`):** cobra o dobro pelo silêncio. Matou um homem que ia vender Aheryn a Redom.
+- **O sinal da Madrinha:** "Quando ela passa, a água para." Kaimana diz em todas as rotas, e volta à mesa, em `e04d`.
+- **Partida (`f06`) e tela final:** uma linha para quem teve a despedida; a nota da Kaimana ou do conjurador entra no lugar da nota do barco.
+
+### 0.14 O que mudou na v4.1 (23/dez)
+*A v4.0 não foi publicada.*
+- **As falas da Kaimana** são as que o Marcelo escreveu. Quem fala dos anos é o Aheryn; ela não conta o tempo.
+- **Toda conversa tem fim:** cada resposta fecha o assunto, e cada visita termina com alguém indo embora na tela. Vale também para a Oyelu e para uma resposta do Kronk.
+- **A Madrinha** é, para Nymae e Merés, o que o Cavaleiro e a Juíza são para Redom. Kaimana baixa a voz por respeito, e não por medo.
+
 ---
 
 ## PARTE 1 · O CAPÍTULO
@@ -272,40 +292,170 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* Kaimana had her arms crossed on the gunwale and the rest of her in the water, where she is more beautiful than anything on land and knows it. She had coins in her mouth.
 - Cuspiu-as na tábua. Quatro, com a espada de Redom de um lado e o rosto de alguém do outro. Na primavera anterior eram trinta.
   - *EN:* She spat them onto the plank. Four, with Redom’s sword on one side and someone’s face on the other. The spring before, there had been thirty.
-- Era o nosso trato havia dezoito anos. Ela mergulhava nos navios afundados e me trazia o que o mar tinha engolido. Eu pagava com a única coisa que uma Meré não encontra na água morna da costa: gelo. Elas o levam para o fundo, encostam no rosto, mostram umas às outras, e ficam com ele até derreter.
-  - *EN:* It had been our arrangement for eighteen years. She dived into the sunken ships and brought me what the sea had swallowed. I paid her with the one thing a Meré cannot find in the warm water of the coast: ice. They carry it down to the bottom, hold it to their faces, show it to one another, and keep it until it melts.
+- Era o nosso trato havia dezoito anos. Ela me trazia o que afundava com os navios, e eu pagava com gelo, que não existe na água morna da costa.
+  - *EN:* It had been our bargain for eighteen years. She brought me what went down with the ships, and I paid in ice, which does not exist in the warm water of the coast.
 - Desde que os barcos da Orla e os navios de Redom pararam de se caçar, nenhum dos dois afunda mais. Bom para Redom, que manda nestas águas. Ruim para mim, que pago a água dos Queimados com o que o mar engole.
   - *EN:* Since the Shore’s boats and Redom’s ships stopped hunting each other, neither of them sinks anymore. Good for Redom, which rules these waters. Bad for me, who pays the Burned for water with whatever the sea swallows.
+- Naquela manhã ela ficou com uma quinta moeda entre os dedos.
+  - *EN:* That morning she kept a fifth coin between her fingers.
 
-**Diálogo · rodada kaimana1**
-- — Poucas moedas. Não tem mais guerra em cima da água. Nada desce.
-  - *EN:* — Few coins. No more war on top of the water. Nothing comes down.
-- **[gelo]** Fazer o gelo assim mesmo. *(EN: Make the ice anyway.)* · _tom ternura · aviso: “Kaimana encostou o gelo no rosto e sorriu.” · flag gelo_kaimana_
--   → Concentrei-me e pedi ao frio que congelasse o ar e tomasse forma em minhas mãos. O gelo nasceu na minha palma, do tamanho de um punho, e ela o pegou com as duas mãos e o encostou no rosto. Ela amava essa sensação. Às vezes eu me sentia explorando a Meré, mas imaginava que aquilo devia ser muito prazeroso para ela e para os seus pares.
-  - *EN:* I concentrated and asked the cold to freeze the air and take shape in my hands. The ice was born in my palm, the size of a fist, and she took it in both hands and held it to her face. She loved that feeling. Sometimes I felt I was exploiting the Meré, but I imagined it must be very pleasurable to her and to her kind.
-- **[preco]** “Quatro moedas compram quatro dias de água. O gelo custa cinco.” *(EN: “Four coins buy four days of water. The ice costs five.”)* · _tom ironia_
--   → — Cinco? — Ela riu, e não sei se achou graça. Cuspiu mais uma moeda, que parecia vir do fundo da garganta. Concentrei-me e pedi ao frio que congelasse o ar e tomasse forma em minhas mãos. O gelo nasceu na minha palma, do tamanho de um punho, e ela o pegou com as duas mãos e o encostou no rosto. Ela amava essa sensação. Às vezes eu me sentia explorando a Meré, mas imaginava que aquilo devia ser muito prazeroso para ela e para os seus pares.
-  - *EN:* — Five? — She laughed, and I am not sure she found it funny. She spat out one more coin, which seemed to come from the bottom of her throat. I concentrated and asked the cold to freeze the air and take shape in my hands. The ice was born in my palm, the size of a fist, and she took it in both hands and held it to her face. She loved that feeling. Sometimes I felt I was exploiting the Meré, but I imagined it must be very pleasurable to her and to her kind.
-- **[navios]** “Para onde vão os navios de Redom, agora que ninguém os afunda?” *(EN: “Where do Redom’s ships go, now that no one sinks them?”)* · _tom curiosidade · flag madrinha_rumor_
--   → — Para o sul. Cheios de homens. Deixam os homens na areia e voltam vazios, para buscar mais. — Ela inclinou a cabeça. — E a Madrinha subiu.
-  - *EN:* — South. Full of men. They leave the men on the sand and come back empty, to fetch more. — She tilted her head. — And the Godmother went up.
--   → Pedi que repetisse a história da Madrinha, e ela não quis, pareceu até arrependida de ter me contado da outra vez. Soube através dela que, entre as Merés e os Nymae, a Madrinha é uma espécie de lenda. Perguntei se era alguém de verdade ou um jeito de dizer, e ela riu, como quem ri de uma criança que faz uma pergunta estúpida. Enquanto ela ria, concentrei-me e pedi ao frio que congelasse o ar e tomasse forma em minhas mãos. O gelo nasceu na minha palma, do tamanho de um punho, e ela o pegou com as duas mãos e o encostou no rosto. Ela amava essa sensação. Às vezes eu me sentia explorando a Meré, mas imaginava que aquilo devia ser muito prazeroso para ela e para os seus pares.
-  - *EN:* I asked her to tell the Godmother’s story again, and she would not; she even seemed sorry to have told me the first time. I learned from her that, among the Merés and the Nymae, the Godmother is a kind of legend. I asked whether she was someone real or a way of speaking, and she laughed, the way one laughs at a child who asks a stupid question. While she laughed, I concentrated and asked the cold to freeze the air and take shape in my hands. The ice was born in my palm, the size of a fist, and she took it in both hands and held it to her face. She loved that feeling. Sometimes I felt I was exploiting the Meré, but I imagined it must be very pleasurable to her and to her kind.
+**Diálogo · rodada kMoeda**
+- — Espada ou rosto? — Jogou a moeda para cima e a pegou no ar. — Se acertar, é sua.
+  - *EN:* — Sword or face? — She tossed the coin and caught it in the air. — Guess right and it’s yours.
+- **[espada]** “Espada.” *(EN: “Sword.”)* · _tom curiosidade_
+-   → — Perdeu.
+  - *EN:* — You lose.
+-   → “Você não me mostrou.”
+  - *EN:* “You did not show me.”
+-   → — Tem muita coisa que eu ainda não te mostrei, velhote. — E guardou a moeda na bochecha.
+  - *EN:* — There’s a lot I haven’t shown you yet, old man. — And she tucked the coin into her cheek.
+- **[mao]** Segurar o pulso dela antes que feche a mão. *(EN: Catch her wrist before she closes her hand.)* · _tom ternura · aviso: “Kaimana riu.”_
+-   → Rosto. Ela olhou para a minha mão no pulso dela, depois para mim.
+  - *EN:* Face. She looked at my hand on her wrist, then at me.
+-   → — Mhm, alguém ficando audacioso? Eu gosto. — E deixou a moeda cair na minha palma.
+  - *EN:* — Mhm, someone getting bold? I like it. — And she let the coin drop into my palm.
+- **[fique]** “Fique com ela. Não tenho cabeça para isso hoje.” *(EN: “Keep it. I have no head for this today.”)* · _tom frieza · aviso: “Kaimana olhou para o mar.”_
+-   → — Que homem aborrecido você é de manhã. — E guardou a moeda na bochecha.
+  - *EN:* — What a dull man you are in the mornings. — And she tucked the coin into her cheek.
 
-**Diálogo · rodada kaimana2**
-- — Tua luz, quando você brilha muito. De noite, lá longe, já falaram dela. Chamam de barco fantasma. Têm medo. Por enquanto.
-  - *EN:* — Your light, when you shine a lot. At night, far off, people have talked about it. They call it the ghost boat. They are afraid. For now.
-- **[cuidado]** “Vou tomar mais cuidado. Obrigado.” *(EN: “I will be more careful. Thank you.”)* · _tom frieza · Luz -8_
--   → — Tome cuidado, sim. Eu e as irmãs não queremos perder o nosso fazedor de gelos. — Ela piscou para mim antes de afundar na água com o gelo encostado no rosto.
-  - *EN:* — Do be careful. My sisters and I do not want to lose our ice-maker. — She winked at me before sinking into the water with the ice held to her face.
-- **[deixa]** “Que chamem. Talvez eu seja isso, um fantasma.” *(EN: “Let them. Maybe that is what I am, a ghost.”)* · _tom ironia · Luz +2_
--   → Ela riu e afundou com o gelo, e a água fechou em cima da risada.
-  - *EN:* She laughed and sank with the ice, and the water closed over the laugh.
-- **[cala]** *(Silêncio)* · _tom frieza_
--   → Fiquei calado. Ela esperou, perdeu o interesse e afundou com o gelo.
-  - *EN:* I said nothing. She waited, lost interest and sank with the ice.
+**Diálogo · rodada kGelo**
+- — Agora o meu gelo.
+  - *EN:* — Now my ice.
+- **[mao]** Fazer o gelo na mão dela, e não na minha. *(EN: Make the ice in her hand instead of mine.)* · _tom ternura · aviso: “Kaimana não desviou os olhos.” · flag gelo_kaimana_
+-   → Pus a minha mão em cima da dela e pedi o frio. O gelo nasceu entre as duas. Ela ficou olhando direto nos meus olhos o tempo inteiro, um olhar provocante.
+  - *EN:* I laid my hand on hers and asked for the cold. The ice was born between the two. She looked straight into my eyes the whole time, a teasing look.
+-   → Fui eu quem desviou primeiro.
+  - *EN:* I was the first to look away.
+- **[pequeno]** “Quatro moedas, gelo pequeno.” *(EN: “Four coins, small ice.”)* · _tom ironia · aviso: “Kaimana riu.” · flag gelo_kaimana_
+-   → — O tamanho não importa, velhote. O que importa é quão frio é o gelo, a sensação que ele dá. Se é que você me entende.
+  - *EN:* — Size doesn’t matter, old man. What matters is how cold the ice is, the feeling it gives. If you know what I mean.
+-   → Entendi. Fiz o gelo mais frio que consegui, e ela o pegou rindo.
+  - *EN:* I did. I made the coldest ice I could, and she took it laughing.
+- **[faz]** Fazer o gelo e entregar. *(EN: Make the ice and hand it over.)* · _tom frieza · flag gelo_kaimana_
+-   → Ela esperou que eu dissesse alguma coisa. Como eu não disse, encostou o gelo no pescoço, fechou os olhos, soltou um suspiro e desceu.
+  - *EN:* She waited for me to say something. Since I did not, she held the ice to her neck, closed her eyes, let out a sigh, and went under.
 
 *Depois:*
+- *(varia conforme o estado; uma das versões abaixo)*
+- ↳ Achei que a visita tinha acabado.
+  - *EN:* I thought the visit was over.
+- ↳ Depois ela desceu com o gelo, e achei que a visita tinha acabado.
+  - *EN:* Then she went under with the ice, and I thought the visit was over.
+
+#### a02b · diálogo
+*imagem `kaimana-perto` · som de fundo `mar`*
+
+- Ela subiu do outro lado do barco, de mãos vazias. Ergueu-se nos braços até o rosto ficar a um palmo do meu, pingando em mim, e passou um dedo molhado na linha do meu pulso. A luz foi atrás do dedo.
+  - *EN:* She came up on the other side of the boat, empty-handed. She pushed herself up on her arms until her face was a hand’s breadth from mine, dripping on me, and ran a wet finger along the line on my wrist. The light followed the finger.
+
+**Diálogo · rodada kLuz**
+- — Isso é por minha causa?
+  - *EN:* — Is that because of me?
+- **[sol]** “É o sol.” *(EN: “It is the sun.”)* · _tom ironia · aviso: “Kaimana riu.”_
+-   → — O sol está atrás de você.
+  - *EN:* — The sun is behind you.
+-   → Olhei para trás, e estava mesmo.
+  - *EN:* I looked behind me, and so it was.
+- **[sim]** “É.” *(EN: “It is.”)* · _tom ternura · aviso: “Kaimana gostou da resposta.”_
+-   → Ela olhou para a minha boca, depois para mim.
+  - *EN:* She looked at my mouth, then at me.
+-   → — Foi uma pergunta retórica, bobinho. Eu já sabia.
+  - *EN:* — It was a rhetorical question, silly. I already knew.
+- **[apagar]** Tentar apagar. *(EN: Try to put it out.)* · _tom frieza · a luz trai (sobe sozinha)_
+-   → — Apagou a mão e acendeu o pescoço. Continue. Quero ver até onde vai.
+  - *EN:* — You put out the hand and lit the neck. Go on. I want to see how far it goes.
+-   → Desisti quando chegou às orelhas.
+  - *EN:* I gave up when it reached my ears.
+
+**Diálogo · rodada kRede**
+- Ela soltou o meu pulso e examinou as próprias unhas.
+  - *EN:* She let go of my wrist and examined her own nails.
+- — Um navio de Redom jogou uma rede em mim.
+  - *EN:* — A Redom ship threw a net on me.
+- **[como]** “Uma rede? O que aconteceu?” *(EN: “A net? What happened?”)* · _tom curiosidade_
+-   → — Eu estava embaixo do casco, ouvindo os homens e suas histórias. Mentem mal, mas me deixaram curiosa. Quando subi para ouvir melhor, veio a rede.
+  - *EN:* — I was under the hull, listening to the men and their stories. They lie badly, but they made me curious. When I came up to hear better, down came the net.
+- **[buraco]** “E como ficou a rede?”, perguntei com ironia. *(EN: “And how is the net?” I asked, dryly.)* · _tom ironia · aviso: “Kaimana riu.”_
+-   → — Com um buraco do meu tamanho. — Abriu os braços. — Do meu tamanho, velhote. Olhe direito.
+  - *EN:* — It has a hole my size. — She spread her arms. — My size, old man. Look properly.
+-   → Olhei. Ela deixou.
+  - *EN:* I looked. She let me.
+- **[culpa]** “É por minha causa. Você não devia mais vir aqui.” *(EN: “It is because of me. You should not come here any more.”)* · _tom frieza · aviso: “Kaimana olhou para o mar.”_
+-   → — Você acha que eu venho porque você deixa?
+  - *EN:* — You think I come because you let me?
+-   → Fiquei sem resposta, e ela continuou como se eu não tivesse dito nada.
+  - *EN:* I had no answer, and she went on as if I had said nothing.
+
+*Depois:*
+- — Gritavam para me pegarem viva. Um deles viu a gente conversando, e agora querem saber do velho que brilha.
+  - *EN:* — They were shouting to take me alive. One of them saw us talking, and now they want to know about the old man who glows.
+- — E o que você disse? — perguntei.
+  - *EN:* — And what did you tell them? — I asked.
+- — Nada. — Ela sorriu com malícia. — Eles não me pegaram.
+  - *EN:* — Nothing. — She gave me a wicked smile. — They didn’t catch me.
+
+#### a02c · diálogo
+*imagem `kaimana-perto` · som de fundo `mar`*
+
+- Então o sorriso sumiu. Ela olhou para a água, de um lado do barco e do outro, e baixou a voz, como se baixa num templo.
+  - *EN:* Then the smile went away. She looked at the water, on one side of the boat and the other, and lowered her voice, the way one does in a temple.
+
+**Diálogo · rodada kMadrinha**
+- — A Madrinha subiu. Quando ela passa, a água para.
+  - *EN:* — The Godmother has come up. When she passes, the water stops.
+- **[modo]** “É modo de dizer?” *(EN: “Is that a manner of speaking?”)* · _tom curiosidade_
+-   → — Não. — E esperou eu parar de sorrir.
+  - *EN:* — No. — And she waited for me to stop smiling.
+-   → Parei.
+  - *EN:* I stopped.
+- **[medo]** “Você está com medo dela.” *(EN: “You are afraid of her.”)* · _tom ternura_
+-   → — Eu não tenho medo de nada, bobinho. Tenho dó de quem tem dívidas com ela. Ou de quem não tem moedas.
+  - *EN:* — I’m not afraid of anything, silly. I pity those who owe her. Or those who have no coins.
+- **[historia]** “Isso é história de marinheiro.” *(EN: “That is a sailor’s tale.”)* · _tom ironia · aviso: “Kaimana olhou para o mar.”_
+-   → — Marinheiro conta para qualquer um. Eu contei para você.
+  - *EN:* — Sailors tell anybody. I told you.
+-   → Pedi desculpas. Ela me fez pedir duas vezes.
+  - *EN:* I apologised. She made me do it twice.
+
+**Diálogo · rodada kVolta**
+- O sorriso voltou. Ela tirou uma moeda de baixo da água, jogou-a para cima e a pegou de novo, com destreza.
+  - *EN:* The smile came back. She took a coin from under the water, tossed it up and caught it again, deftly.
+- — Quer que eu volte na lua nova?
+  - *EN:* — Do you want me back at the new moon?
+- **[quero]** “Quero.” *(EN: “I do.”)* · _tom ternura · aviso: “Kaimana gostou de ouvir.”_
+-   → — Olhe só. Ele sabe admitir que gosta de mim.
+  - *EN:* — Look at that. He can admit he likes me.
+- **[moedas]** “Se trouxer mais moedas.” *(EN: “If you bring more coins.”)* · _tom ironia · aviso: “Kaimana riu.”_
+-   → — É só por isso? — Ela jogou um pouco de água em mim. — Tudo bem, velhote. Eu sempre trago. Mas, como sempre, você vai ter de merecer.
+  - *EN:* — Is that all it’s about? — She splashed some water at me. — Fine, old man. I always bring them. But, as always, you’ll have to earn them.
+- **[nao]** “É perigoso. Não volte.” *(EN: “It is dangerous. Do not come back.”)* · _tom frieza · aviso: “Kaimana olhou para o mar.”_
+-   → Ela tirou os braços da borda.
+  - *EN:* She took her arms off the gunwale.
+-   → — Você diz isso a todo mundo, ou só quando gosta da pessoa?
+  - *EN:* — Do you say that to everyone, or only when you like them?
+-   → Demorei demais para responder.
+  - *EN:* I took too long to answer.
+-   → — Foi o que eu pensei.
+  - *EN:* — That’s what I thought.
+
+#### a02d
+*imagem `kaimana` · som de fundo `mar` · 🔊 `moeda-ar`*
+
+- *(varia conforme o estado; uma das versões abaixo)*
+- ↳ — Espada, eu volto. Rosto, você vem me procurar. — Jogou a moeda, pegou-a no ar, olhou e sorriu.
+  - *EN:* — Sword, I come back. Face, you come looking for me. — She tossed the coin, caught it in the air, looked, and smiled.
+- ↳ — E então? O que deu? — perguntei.
+  - *EN:* — Well? Which is it? — I asked.
+- ↳ — Conto na próxima vez que você me vir. — Ela beijou a mão fechada. — Até lá, velhote.
+  - *EN:* — I’ll tell you the next time you see me. — She kissed her closed hand. — Until then, old man.
+- ↳ E mergulhou. A cauda bateu na água uma última vez e me molhou inteiro, de propósito.
+  - *EN:* And she dived. Her tail slapped the water one last time and soaked me through, on purpose.
+- ↳ — Boa pescaria, velhote.
+  - *EN:* — Good fishing, old man.
+- ↳ — Kaimana — chamei.
+  - *EN:* — Kaimana — I called.
+- ↳ Ela já estava de costas. Ergueu a mão sem se virar e mergulhou.
+  - *EN:* She already had her back to me. She raised a hand without turning, and dived.
 - Pesei as moedas na mão. Davam para quatro dias de água e um pouco de carne. Carne. Eu andava cansado de escamar peixe, e do gosto dele, que era sempre o mesmo.
   - *EN:* I weighed the coins in my hand. They would do for four days of water and a little meat. Meat. I was getting tired of scaling fish, and of the taste of it, which was always the same.
 
@@ -332,24 +482,93 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* The one sizing me up raised a crossbow and aimed it at me.
 - — Que porra é você? O que um velho que brilha está fazendo sozinho num barco desses, no meio do mar?
   - *EN:* — What the hell are you? What is a glowing old man doing alone in a tub like that, out in the middle of the sea?
+- — É ele — disse o outro. — O velho da mulher-peixe. Querem vivo na Capital.
+  - *EN:* — It’s him — said the other one. — The fish-woman’s old man. The Capital wants him alive.
+- — Vivo não quer dizer inteiro.
+  - *EN:* — Alive doesn’t mean whole.
 
 **Diálogo · rodada besta**
 - **[perdido]** “Sou só um velho perdido.” *(EN: “I am just a lost old man.”)* · _tom ironia_
--   → Ele não baixou a besta. O outro riu, e ele não riu.
-  - *EN:* He did not lower the crossbow. The other one laughed, and he did not.
+-   → Ele baixou a besta da minha cara para o meu joelho.
+  - *EN:* He lowered the crossbow from my face to my knee.
 - **[atire]** “Atire e acabe logo com isso.” *(EN: “Shoot and be done with it.”)* · _tom frieza_
 -   → Ele apertou os olhos, sem saber se eu falava sério. Eu também não sabia.
   - *EN:* He narrowed his eyes, unsure whether I meant it. I was not sure either.
+- **[magia]** Pedir o frio ao mar. *(EN: Ask the sea for the cold.)* · _tom curiosidade · Luz +10_
+-   → Pus a mão na água.
+  - *EN:* I put my hand in the water.
 
-*Depois:*
-- Não sei se foi sorte, azar ou outra coisa. Uma onda grande se levantou debaixo do navio, assustou os dois e empurrou o meu barco para longe, muitos remos de distância.
-  - *EN:* I do not know whether it was luck, bad luck or something else. A great wave rose under the ship, startled them both and pushed my boat away, many oar-lengths off.
-- *(só se: flag gelo_kaimana)* Na espuma, por um instante, achei ter visto uma cauda.
-  - *EN:* In the foam, for a moment, I thought I saw a tail.
-- Vi os dois discutindo lá em cima, mas o navio seguiu o rumo dele.
-  - *EN:* I saw the two of them arguing up there, but the ship held its course.
+#### a03w
+*som de fundo `mar` · 🔊 `onda`*
+
+- O dedo dele já estava no gatilho quando o mar subiu. Cresceu num lugar só, debaixo do navio, e levou o casco para cima até os remos baterem no ar.
+  - *EN:* His finger was already on the trigger when the sea rose. It swelled in one place only, under the ship, and lifted the hull until the oars were beating at the air.
+- *(só se: (st) => veioOnda(st) && kai(st) >= 4)* Na água clara, embaixo de tudo aquilo, vi Kaimana. Atrás dela vinham outras, que eu nunca tinha visto. Uma Meré sozinha mal entorna um balde. Ali eram cinco.
+  - *EN:* In the clear water, beneath all that, I saw Kaimana. Behind her came others I had never seen. A Meré alone can barely tip a bucket. There were five of them.
+- A seta passou longe. O navio desceu de lado, com homens caindo dele, e a mesma água empurrou o meu barco para o outro lado, muitos remos de distância.
+  - *EN:* The bolt went wide. The ship came down on its side, men falling from it, and the same water pushed my boat the other way, many oars’ lengths off.
+- *(só se: (st) => !despediu(st))* Na espuma vi uma cauda, depois outras. Chamei por Kaimana até ficar rouco.
+  - *EN:* In the foam I saw a tail, then others. I called for Kaimana until I was hoarse.
 - Era sinal de que o mar estava deixando de ser grande o bastante.
   - *EN:* It was a sign that the sea was no longer big enough.
+
+#### a03m
+*imagem `navio-besta` · som de fundo `mar` · 🔊 `gelo-nasce`*
+
+- *(só se: (st) => st.escolhas.besta !== 'magia')* A seta atravessou a tábua entre os meus joelhos, e a água começou a entrar. Ele já armava a segunda. Olhei em volta. Só havia mar.
+  - *EN:* The bolt went through the plank between my knees, and water began to come in. He was already loading the second. I looked around. There was only sea.
+- *(varia conforme o estado; uma das versões abaixo)*
+- ↳ Pedi o frio, muito mais do que cabe num punho. O gelo subiu pelos remos e prendeu todos no mesmo lugar. O homem olhou para os remos, depois para mim.
+  - *EN:* I asked for the cold, far more than fits in a fist. The ice climbed the oars and held them all where they were. The man looked at the oars, then at me.
+- ↳ Pus a mão na água e pedi o frio, muito mais do que cabe num punho. O gelo subiu pelos remos e prendeu todos no mesmo lugar. O homem olhou para os remos, depois para mim.
+  - *EN:* I put my hand in the water and asked for the cold, far more than fits in a fist. The ice climbed the oars and held them all where they were. The man looked at the oars, then at me.
+- — Conjurador! — gritou alguém. Eu já estava remando, aceso da testa às mãos.
+  - *EN:* — Conjurer! — someone shouted. I was already rowing, lit from forehead to hands.
+- Era sinal de que o mar estava deixando de ser grande o bastante.
+  - *EN:* It was a sign that the sea was no longer big enough.
+
+#### a03c · diálogo
+*imagem `kaimana-despedida` · som de fundo `mar`*
+
+- Kaimana subiu pela popa, sem fôlego, e se debruçou no barco.
+  - *EN:* Kaimana came up over the stern, out of breath, and leaned into the boat.
+- — Fazia tempo que eu não fazia isso. Uau. Que divertido! — Ela ria e tossia ao mesmo tempo. — As minhas irmãs vão querer gelo por essa, velhote. Muito gelo.
+  - *EN:* — I hadn’t done that in ages. Wow. That was fun! — She was laughing and coughing at once. — My sisters will want ice for that one, old man. A lot of ice.
+
+**Diálogo · rodada kAdeus**
+- **[obrigado]** “Obrigado.” *(EN: “Thank you.”)* · _tom ternura_
+-   → — Só isso? Eu virei um navio.
+  - *EN:* — That’s all? I tipped over a ship.
+-   → “Muito obrigado.”
+  - *EN:* “Thank you very much.”
+-   → — Melhorou.
+  - *EN:* — Better.
+- **[horrivel]** “Você está horrível.” *(EN: “You look terrible.”)* · _tom ironia_
+-   → — Mentiroso. — E ajeitou o cabelo mesmo assim.
+  - *EN:* — Liar. — And she fixed her hair all the same.
+- **[fique]** “Fique mais um pouco.” *(EN: “Stay a little longer.”)* · _tom ternura_
+-   → Ela ficou. O sol andou um bom pedaço, e nenhum de nós achou muito mais o que dizer.
+  - *EN:* She stayed. The sun went a good way across, and neither of us found much more to say.
+
+*Depois:*
+- — Viram nós dois. Vou ter de sumir por um tempo. — Virou o rosto para mim. — E você também.
+  - *EN:* — They saw us both. I’ll have to disappear for a while. — She turned her face to me. — So will you.
+
+#### a03d
+*imagem `kaimana-despedida` · som de fundo `mar` · 🎙 `a03d-mao`*
+
+- Antes de ir, pôs a mão aberta no meu peito.
+  - *EN:* Before she left, she laid her open hand on my chest.
+- Quando a tirou, a luz continuou ali, no formato dos dedos dela.
+  - *EN:* When she took it away, the light stayed there, in the shape of her fingers.
+- Depois me mostrou a moeda que tinha levado na mão fechada. Espada.
+  - *EN:* Then she showed me the coin she had carried off in her closed hand. Sword.
+- — Que pena, velhote. — Não parecia ter pena nenhuma. — Vou ter de voltar.
+  - *EN:* — What a pity, old man. — She did not look sorry at all. — I’ll have to come back.
+- — Na lua nova — eu disse.
+  - *EN:* — At the new moon — I said.
+- — Na lua nova. — E mergulhou. A marca no meu peito só apagou de noite.
+  - *EN:* — At the new moon. — And she dived. The mark on my chest did not go out until night.
 
 ### PARTE II · Ouro Molhado
 *EN: Part II · Wet Gold*
@@ -366,8 +585,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 - Eu vinha a cada lua nova trocar ouro por água. Os Queimados nunca me perguntaram de onde vinha um ouro sempre molhado, e me deram o nome que dão às coisas que não entendem e pagam bem: Ouro Molhado.
   - *EN:* I came every new moon to trade gold for water. The Burned never asked me where a gold that was always wet came from, and they gave me the name they give to things they do not understand that pay well: Wet Gold.
 - *(varia conforme o estado; uma das versões abaixo)*
-- ↳ Antes de encostar, tentei fazer o que fazia sempre. A cabeça não deixou: o navio, a besta e a onda ainda andavam nela.
-  - *EN:* Before coming alongside, I tried to do what I always did. My head would not let me: the ship, the crossbow and the wave were still going round in it.
+- ↳ Antes de encostar, tentei fazer o que fazia sempre. A cabeça não deixou: o navio e a besta ainda andavam nela.
+  - *EN:* Before coming alongside, I tried to do what I always did. My head would not let me: the ship and the crossbow were still going round in it.
 - ↳ Antes de encostar, fiz o que fazia sempre.
   - *EN:* Before coming alongside, I did what I always did.
 
@@ -397,8 +616,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* — Twenty years, and you never once smiled at me.
 - *(só se: (st) => tomDom(st) === 'curiosidade')* — Vinte anos, e ainda pergunta o que não é da sua conta.
   - *EN:* — Twenty years, and you still ask what is none of your business.
-- *(só se: flag desceu_aceso)* Ela olhou para os meus braços acesos, depois para o meu rosto, e cobrou mais ainda.
-  - *EN:* She looked at my lit arms, then at my face, and charged even more.
+- *(só se: flag desceu_aceso)* Ela jogou um pano por cima dos meus braços acesos, e só depois olhou para o meu rosto.
+  - *EN:* She threw a cloth over my lit arms, and only then looked at my face.
 - *(só se: flag navio_viu)* — Ouro Molhado. Os de Redom falam de um fantasma no mar. — Ela cuspiu de lado. — Falam com medo. Gosto disso.
   - *EN:* — Wet Gold. The Redom men talk about a ghost out at sea. — She spat to one side. — They talk about it scared. I like that.
 
@@ -416,19 +635,25 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* I asked the water in the skin for cold, and it came grudgingly, because everything there is fire. She touched the ice with a fingertip and pulled it back quickly, then touched it again. She did not charge for the meat.
 
 **Diálogo · rodada oyelu2**
-- — A coluna de Redom passou faz quatro dias. Dois mil, dos fortes. Beberam a fonte de Kesh até a lama e não pediram. Beberam como se tudo fosse deles.
-  - *EN:* — Redom’s column came through four days ago. Two thousand, strong ones. They drank Kesh’s spring down to the mud and did not ask. They drank as if all of it were theirs.
-- **[aliados]** “Vocês são homens, eles também. Nunca pensaram em fazer um acordo com eles?” *(EN: “You are men, and so are they. Did you never think of making some agreement with them?”)* · _tom curiosidade_
--   → — Eles rezam para um homem de ferro e uma mulher de balança. Nós damos sangue ao sol. — Ela mostrou os braços. — Para Redom, isto aqui é coisa de bicho. E nós trocamos com os Grakh. Quem vende ao Grakh, para Redom, é Grakh.
-  - *EN:* — They pray to a man of iron and a woman with scales. We give blood to the sun. — She showed me her arms. — To Redom, this is animal business. And we trade with the Grakh. Whoever sells to the Grakh, to Redom, is Grakh.
--   → Disse isso sem raiva. Os Queimados não lutam por ninguém. Vendem a quem paga e somem nos Picos quando Redom passa.
-  - *EN:* She said it without anger. The Burned fight for no one. They sell to whoever pays and vanish into the Peaks when Redom comes through.
-- **[grakh]** “E os Grakh? Nunca quiseram estas terras?” *(EN: “And the Grakh? Did they never want this land?”)* · _tom curiosidade_
--   → — Estas terras? — Oyelu riu com os dentes que restavam. — Aqui só tem cinza e fonte escondida. Uma fonte dá para dez. A horda deles bebe um poço por dia. — Apontou o norte com o queixo. — Quando a areia fica ruim, os Grakh se dividem, e os bandos de que ninguém gosta têm de subir para o norte, atrás dos parentes, os Aug. Nunca vi um. Nunca vou ver. Dizem que têm o tamanho de uma árvore, e árvore eu também não sei se vejo outra antes de morrer.
-  - *EN:* — This land? — Oyelu laughed with the teeth she had left. — There is only ash here and hidden springs. One spring is enough for ten. Their horde drinks a well a day. — She pointed north with her chin. — When the sand turns bad, the Grakh split up, and the bands nobody likes have to go north, after their kin, the Aug. I never saw one. I never will. They say they are the size of a tree, and I do not know if I will see another tree before I die, either.
-- **[ir]** Pegar os odres e ir. *(EN: Take the skins and go.)* · _tom frieza_
--   → Peguei os odres. Ela segurou o meu pulso antes que eu me virasse.
-  - *EN:* I took the skins. She caught my wrist before I could turn.
+- — A coluna de Redom passou faz quatro dias. Dois mil, dos fortes. Beberam a fonte de Kesh até a lama e não pediram. — Ela pôs mais um odre na tábua. — Hoje não cobro o dobro.
+  - *EN:* — Redom’s column came through four days ago. Two thousand, strong ones. They drank Kesh’s spring down to the mud and did not ask. — She set one more skin on the plank. — Today I do not charge double.
+- “Por que hoje?”
+  - *EN:* “Why today?”
+- — O dobro era pelo silêncio. Com dois mil deles na areia, não garanto mais.
+  - *EN:* — The double was for silence. With two thousand of them on the sand, I cannot promise it any more.
+- Virou o braço e pôs o dedo numa cicatriz perto do pulso.
+  - *EN:* She turned her arm and put her finger on a scar near the wrist.
+- — Este viu a sua mão acesa debaixo do pano. Redom dá ouro por gente que acende. Ele já tinha enchido o odre para a viagem.
+  - *EN:* — This one saw your hand lit under the cloth. Redom gives gold for people who light up. He had already filled his skin for the journey.
+- **[roubo]** “E eu achando que você me roubava.” *(EN: “And I thought you were robbing me.”)* · _tom ironia_
+-   → — Roubava também.
+  - *EN:* — I was doing that too.
+- **[contou]** “Por que nunca me contou?” *(EN: “Why did you never tell me?”)* · _tom curiosidade_
+-   → — Você nunca perguntou por que era o dobro.
+  - *EN:* — You never asked why it was double.
+- **[valia]** “Eu não valia um homem.” *(EN: “I was not worth a man.”)* · _tom ternura_
+-   → — Aquele valia pouco. Punha areia no peso. — Ela puxou a manga por cima da cicatriz.
+  - *EN:* — That one was not worth much. He put sand in the scales. — She pulled her sleeve down over the scar.
 
 **Diálogo · rodada oyelu3**
 - — Outra coisa. Uns garimpeiros viram homens de bronze nas dunas do poente. Centenas. Andam sem parar e sem beber.
@@ -448,6 +673,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* I did not answer. She looked into the distance, as if searching for the men of bronze, and said nothing more.
 
 *Depois:*
+- Juntei os odres e a carne. Oyelu já gritava o preço da água para outro.
+  - *EN:* I gathered the skins and the meat. Oyelu was already shouting the price of water at someone else.
 - Os Tacets não andam aos centos por nada. A última vez que vi tantos juntos foi na noite em que nos traíram.
   - *EN:* The Tacets do not walk by the hundred for nothing. The last time I saw so many together was the night they betrayed us.
 
@@ -470,9 +697,9 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 - **[afundar]** Abrir a quilha e deixá-lo afundar. *(EN: Open the keel and let it sink.)* · _tom frieza_
 -   → Abri a quilha rachada com o calcanhar e empurrei o barco para a água funda. Ele afundou sem pressa, como tudo o que me pertenceu. Mais uma casa que eu não vou ver de novo.
   - *EN:* I opened the cracked keel with my heel and pushed the boat out into deep water. It sank without hurry, like everything that ever belonged to me. One more home I will not see again.
-- **[amarrar]** Amarrá-lo no cais e pagar a Oyelu para guardá-lo. *(EN: Tie it to the pier and pay Oyelu to keep it.)* · _tom ternura · riscada se: escolheu kaimana1 = preco · flag barco_guardado_
--   → Paguei a Oyelu com a última moeda, a que a Kaimana tinha cuspido, para guardar o barco até eu voltar.
-  - *EN:* I paid Oyelu with my last coin, the one Kaimana had spat out, to keep the boat until I came back.
+- **[amarrar]** Amarrá-lo no cais e pagar a Oyelu para guardá-lo. *(EN: Tie it to the pier and pay Oyelu to keep it.)* · _tom ternura · riscada se: escolheu kMoeda = mao · flag barco_guardado_
+-   → Paguei a Oyelu com a última moeda, a que ganhei da Kaimana, para guardar o barco até eu voltar.
+  - *EN:* I paid Oyelu with my last coin, the one I won from Kaimana, to keep the boat until I came back.
 -   → — E se não voltar?
   - *EN:* — And if you do not?
 -   → — Então o barco é seu.
@@ -887,8 +1114,10 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 
 - A quarta tinha escamas que pegavam uma luz que não havia ali, entre Nymae e Meré.
   - *EN:* The fourth had scales that caught a light that was not there, between Nymae and Meré.
-- Na noite do Apagar, os nossos deixaram entrar uma mulher pela porta pequena, uma que trazia água. Naquela noite, a água das fontes ficou amarga de veneno.
-  - *EN:* On the night of the Putting Out, our people let a woman in through the small door, one who brought water. That night the water in the fountains turned bitter with poison.
+- Na noite do Apagar, os nossos deixaram entrar uma mulher pela porta pequena, uma que trazia água. Quando ela atravessou a praça, as fontes ficaram lisas, com a água ainda caindo. De manhã, estavam amargas de veneno.
+  - *EN:* On the night of the Putting Out, our people let a woman in through the small door, one who brought water. When she crossed the square, the fountains went smooth, with the water still falling. By morning they were bitter with poison.
+- Quando ela passa, a água para. Kaimana tinha me dito isso sem rir.
+  - *EN:* When she passes, the water stops. Kaimana had told me so without laughing.
 - Os olhos dela também estavam apagados. Quando olhei, o vale voltou de relance: a Nymae com o chicote de água, caindo de cara na lama, para não se levantar mais. A conjuradora.
   - *EN:* Her eyes were dark too. When I looked, the valley came back in a flash: the Nymae with the whip of water, falling face down in the mud, never to get up again. The conjurer.
 
@@ -1068,6 +1297,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* — I did not see any fire. I saw a thread coming down from someone very big, who seemed to be of your kind. The thread led to you. I pulled you back along it.
 -   → — KRONK NÃO VER FIO. QUE FIO? — Deu de ombros. — KRONK SER O FOGO.
   - *EN:* — KRONK NOT SEE THREAD. WHAT THREAD? — He shrugged. — KRONK BE THE FIRE.
+-   → E voltou a comer.
+  - *EN:* And he went back to eating.
 - **[nada]** Não contar nada. *(EN: Tell him nothing.)* · _tom frieza · aviso: “Kronk voltou à carne sem olhar para mim.” · flag nao_contou_
 -   → — Não vi nada. Eu estava ocupado puxando você.
   - *EN:* — I saw nothing. I was busy pulling you.
@@ -1193,6 +1424,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* The children went in a line behind him, copying his walk.
 - ↳ Partimos com o sol. Kronk levava o pequeno no ombro. Atrás dele vinha Ikk, mancando, apoiada no arco, e atrás dela os velhos e as crias.
   - *EN:* We left with the sun. Kronk carried the little one on his shoulder. Behind him came Ikk, limping, leaning on her bow, and behind her the old ones and the children.
+- *(só se: (st) => veioOnda(st) && kai(st) >= 4)* Na lua nova, Kaimana ia me procurar no meio do mar. Eu estava andando para o gelo.
+  - *EN:* At the new moon, Kaimana would look for me out at sea. I was walking toward the ice.
 
 **Escolha · No caminho do norte:** *(EN: On the road north:)*
 - **[apagar]** Esvaziar a cabeça e apagar, como sempre. *(EN: Empty my mind and go dark, as always.)* · _tom frieza · Luz vai a um valor fixo_
@@ -1429,10 +1662,10 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* They give the blood of their enemies to Azrahekt, the Hungry Sun, so that the sun will not devour them, and mark each offering with a brand scar. They trade in coin and gold, sell to Grakh and to anyone else who pays, and serve no one.
 
 **Merés** · *O povo de baixo da água* (imagem `codex-meres.jpg`)
-- Um povo do mar aberto que vive debaixo da superfície e sobe só para olhar. Da cintura para baixo têm escamas de peixe; para cima, a pele é lisa e escura como pedra molhada.
-  - *EN:* A people of the open sea who live below the surface and come up only to look. From the waist down they are scaled like fish; above, their skin is smooth and dark as wet stone.
-- Mergulham nos naufrágios, guardam o que brilha e negociam pouco com quem vive em terra. Como os Nymae da Orla, falam da Madrinha, uma figura do poder e das artimanhas do mar, baixando a voz quando falam.
-  - *EN:* They dive to wrecks, keep what shines and trade little with those on land. Like the Nymae of the Shore, they speak of the Godmother, a figure of the sea’s power and its tricks, lowering their voices when they do.
+- Um povo do mar aberto que vive debaixo da superfície e sobe só para olhar. Da cintura para baixo têm escamas de peixe; para cima, a pele é lisa como pedra molhada.
+  - *EN:* A people of the open sea who live below the surface and come up only to look. From the waist down they are scaled like fish; above, their skin is smooth as wet stone.
+- Toda Meré nasce com algum domínio sobre a água, o bastante para mover um balde dela; várias juntas movem muito mais. Mergulham nos naufrágios, guardam o que brilha e negociam pouco com quem vive em terra. Como os Nymae da Orla, falam da Madrinha, uma figura do poder e das artimanhas do mar, baixando a voz quando falam.
+  - *EN:* Every Meré is born with some hold over water, enough to move a bucketful; several together can move much more. They dive to wrecks, keep what shines and trade little with those on land. Like the Nymae of the Shore, they speak of the Godmother, a figure of the sea’s power and its tricks, lowering their voices when they do.
 
 **Verthane** · *O povo do juramento* (imagem `codex-verthane.jpg`)
 - O povo mais antigo do mundo de baixo. Baixos e densos, sem pelos, de pele cinza-mineral que endurece com os anos até parecer ardósia, e olhos sem branco, como pedra molhada. Vivem séculos e enrijecem devagar; um Verthane muito velho mal se move, qualquer palavra deles vale mais que um juramento.
@@ -1491,6 +1724,12 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* Kronk does not know what you saw. He did not say he believes you.
 - Kronk ainda não perguntou o que você viu.
   - *EN:* Kronk has not yet asked what you saw.
+- Kaimana: a moeda deu espada. Ela volta na lua nova, e você não vai estar lá.
+  - *EN:* Kaimana: the coin came up sword. She will be back at the new moon, and you will not be there.
+- Kaimana: chamou as irmãs, ergueu o mar por você e foi embora sem ouvir um obrigado.
+  - *EN:* Kaimana: she called her sisters, raised the sea for you and left without hearing a thank you.
+- Redom sabe que há um conjurador no mar.
+  - *EN:* Redom knows there is a conjurer at sea.
 - O barco: vendido a Oyelu pela metade do que valia.
   - *EN:* The boat: sold to Oyelu for half its worth.
 - O barco: no fundo da Baía da Maré.
@@ -1623,6 +1862,9 @@ Crie (ou reaproveite) estas referências antes das imagens. Cada uma numa imagem
 | 3 | `mar-dia` | cartão da Parte I | GPT |
 | 4 | `barco-amanhecer` | a01 | Flow (@Aheryn) |
 | 5 | `kaimana` | a02 | Flow (@Kaimana) |
+| 5b | `kaimana-perto` | a02b, a02c · **pronta** | Flow (@Kaimana) |
+| 5c | `kaimana-onda` + `kaimana-onda-cel` | a03w · **pronta** (a `-cel` é o recorte para o celular em pé) | Flow (@Kaimana) |
+| 5d | `kaimana-despedida` | a03c, a03d · **pronta** | Flow (@Kaimana) |
 | 6 | `navio-redom` | a03 | GPT |
 | 6b | `navio-besta` | a03b (só quem fica aceso diante do navio) | GPT |
 | 7 | `atracadouros` | cartão II e b01 | GPT |
@@ -1886,3 +2128,8 @@ Crie (ou reaproveite) estas referências antes das imagens. Cada uma numa imagem
 | `d06-som-viva` | d06, só com a Shaa viva no V (v3.6) | It was the sound. I had heard it for the first time coming out of a newborn, in a ring of a hundred silent Grakh, and I had heard it become a name in his mother's mouth. It was the Grakh I had saved. | Igual à `d06-som`. **Gravada.** |
 
 *Total: 32 falas (saíram `f05-quatro` e `f05-direcao`, com a página f05; `p-lua` virou `p-anos`). Os IDs `e02-pano` e `e03-borda` ficaram com o nome antigo para não mexer no código; o texto é o novo.*
+
+
+### v4.0 · Sons e voz
+- `sfx/moeda-ar.mp3`, `sfx/kaimana-ri.mp3`, `voz/a03d-mao.mp3`: enviados em 23/dez. Os dois primeiros tiveram o volume aumentado.
+- `sfx/onda.mp3`: enviado em 23/dez.
