@@ -22,6 +22,7 @@ const se = (cond, t) => ({ se: cond, t });
 // próxima (4 ou mais): ergue a onda e volta · amiga (1 a 3): ergue a onda · distante (0 ou menos): ninguém vem
 const KAI = { kMoeda: { mao: 1, fique: -1 }, kGelo: { mao: 1, pequeno: 1 }, kLuz: { sol: 1, sim: 1 }, kRede: { buraco: 1, culpa: -1 }, kMadrinha: { medo: 1, historia: -1 }, kVolta: { quero: 1, moedas: 1, nao: -1 } };
 const kai = (st) => Object.entries(KAI).reduce((n, [k, v]) => n + (v[st.escolhas[k]] || 0), 0);
+const ANOS9 = [['01', .3, '0% 60%', null], ['03', .2, '20% 45%', 'estrelas'], ['07', .2, '30% 50%', 'estrelas'], ['12', .25, '20% 55%', null], ['16', .2, '20% 55%', null], ['21', .15, '20% 60%', 'estrelas']];   // arquivo, escurecimento, foco, clima
 const besta = (st) => st.escolhas.navio === 'ficar' && st.escolhas.besta;
 const usouMagia = (st) => !!besta(st) && (st.escolhas.besta === 'magia' || kai(st) < 1);
 const veioOnda = (st) => !!besta(st) && !usouMagia(st);
@@ -308,7 +309,8 @@ window.LIVRO = {
     // ===================================================== ABERTURA · OS VINTE E UM ANOS
     // A Luz que o leitor trouxe do Cap. V aparece no topo e SOBE, ano a ano, até 70. No mar não há quem veja,
     // e o Aheryn deixa os pensamentos soltos: a luz não é um interruptor, vem com o pensar.
-    { id: 'a00', zona: 'mar', fundo: { img: IMG('mar-noite-barco'), kb: 'in', dim: .45, foco: '62% 55%', lado: 'dir', clima: 'estrelas' }, capitular: true,
+    // v4.2: cada toque é um ano e troca a imagem de fundo (ano-01 … ano-21)
+    { id: 'a00', zona: 'mar', fundo: (st) => { const a = ANOS9[(st.ab || 0) - 1]; return a ? { img: IMG('ano-' + a[0]), kb: 'in', dim: a[1], foco: a[2], lado: 'dir', clima: a[3] } : { img: IMG('mar-noite-barco'), kb: 'in', dim: .45, foco: '62% 55%', lado: 'dir', clima: 'estrelas' }; }, capitular: true,
       sons: [{ voz: 'a00-areia', p: 0 }],
       texto: [
         T('Levei os Tacets pela areia até onde ela acaba em água. Eles param onde o fundo some. Eu não parei.', 'I led the Tacets across the sand to where it ends in water. They stop where the bottom falls away. I did not stop.'),
@@ -322,7 +324,7 @@ window.LIVRO = {
         T('O mar é um bom esconderijo. Até hoje me pergunto por que não tentei viver nele antes.', 'The sea is a good hiding place. To this day I wonder why I never tried living on it before.'),
       ],
       abertura: {
-        modo: 'acender', alvo: 70,
+        modo: 'acender', alvo: 70, imgs: ANOS9.map((a) => IMG('ano-' + a[0])),
         anos: [
           { t: T('O primeiro ano. Os Tacets ficaram uma semana na beira, de frente para o barco. Nunca entendi como pensam, nem se pensam: o meu povo os fez sem imaginação, só com o dever de obedecer. Não sei a quem obedeciam naquela praia, nem o que decidiram sozinhos, mas na segunda semana voltaram pelo caminho por onde tínhamos vindo. Deixei os pensamentos soltos por um instante, e um dedo acendeu. Nada aconteceu.', 'The first year. The Tacets stood a week at the edge, facing the boat. I never understood how they think, or whether they think: my people made them without imagination, with nothing but the duty to obey. I do not know whom they were obeying on that beach, or what they decided on their own, but in the second week they went back the way we had come. I let my thoughts loose for a moment, and one finger lit. Nothing happened.') },
           { t: T('O terceiro ano. Uma Meré subiu ao lado do barco para ver o que brilhava. As Merés, como os Verthane, estão entre os povos que eu menos conheci em mais de um século de vida. Tive vontade de estudá-la, de conversar com ela, e mesmo assim fiquei a noite toda imóvel. Ela também.', 'The third year. A Meré came up beside the boat to see what was shining. The Merés, like the Verthane, are among the peoples I have known least in more than a century of life. I wanted to study her, to talk to her, and even so I stayed still all night. So did she.') },
@@ -867,53 +869,80 @@ window.LIVRO = {
         T('Eu tinha chegado perto daquela mesa uma vez, há mais de um século, e foi o que matou o meu povo. Foi por isso que me deram o Título. Não sobrou vivo quem saiba pronunciá-lo, mas na língua dos homens ele quer dizer O que Viu a Verdade. Agora eu estava ali outra vez.', 'I had come close to that table once, more than a century ago, and it was what killed my people. That is why they gave me the Title. No one is left alive who can pronounce it, but in the language of men it means He Who Saw the Truth. Now I was there again.'),
       ] },
 
-    { id: 'e04a', zona: 'mesa', classe: 'mesa', fundo: { img: IMG('vontade-aelith'), kb: 'in', dim: .3, foco: '50% 35%', clima: null },
+    { id: 'e04a', zona: 'mesa', classe: 'mesa', fundo: { img: IMG('vontade-aelith'), kb: 'in', dx: '24%', dim: .3, foco: '50% 35%', clima: null },
       // v3.6 · P53 à mesa: um pensamento por cadeira (gravações p-tacets, p-golpes, p-dia)
       pensa: [{ id: 'tacets', voz: 'p-tacets', atraso: 10000, luz: 3, tomSeguir: 'curiosidade', t: T('Fomos nós que fizemos os Tacets.', 'We were the ones who made the Tacets.'),
-        mais: [T('E nunca perguntamos de quem eram os fios.', 'And we never asked whose threads they were.')] }],
+        mais: [T('E nunca nos questionamos a quem eles obedeceriam se não houvesse mais Lúmae.', 'And we never asked ourselves whom they would obey if there were no more Lúmae.')] }],
       texto: [
         T('A primeira que reconheci tinha o rosto do meu povo.', 'The first one I recognised had the face of my people.'),
         T('A mesma simetria, as mesmas linhas debaixo da pele da testa, do pescoço, do peito. Mas as linhas dela estavam escuras, translúcidas e apagadas, e eu já as tinha visto assim.', 'The same symmetry, the same lines beneath the skin of the forehead, the throat, the chest. But her lines were dark, translucent and unlit, and I had seen them like that before.'),
-        T('Na noite do Apagar, enquanto eu me escondia, uma figura assim andou pelas ruas da nossa cidade sem pressa nenhuma, e as luzes se apagavam em volta dela, uma a uma, de dentro para fora. Quem estava perto parava de acender. Pensar deixava de servir. Era a que apagava, o avesso de toda magia.', 'On the night of the Putting Out of the Lights, while I hid, a figure like that walked through the streets of our city in no hurry at all, and the lights went out around her, one by one, from the inside. Whoever was near stopped being able to light. Thinking stopped being of any use. She was the one who put out, the reverse of all magic.'),
+        T('Na noite do Apagar, enquanto eu me escondia, uma figura parecida andou pelas ruas da nossa cidade sem pressa nenhuma, e as luzes se apagavam em volta dela, uma a uma, de dentro para fora. Quem estava perto parava de acender. Pensar deixava de servir. Era a que apagava, o avesso de toda magia.', 'On the night of the Putting Out of the Lights, while I hid, a figure much like her walked through the streets of our city in no hurry at all, and the lights went out around her, one by one, from the inside. Whoever was near stopped being able to light. Thinking stopped being of any use. She was the one who put out, the reverse of all magic.'),
+        T('O rosto daquela noite era outro. As linhas apagadas eram as mesmas.', 'The face that night was another. The unlit lines were the same.'),
         T('Ela estava sentada à mesa, com o rosto de todos os meus mortos. Os fios que saíam das mãos dela desciam até o vale, até cada um dos Tacets que eu tinha seguido no escuro.', 'She sat at the table with the face of all my dead. The threads that came from her hands went down to the valley, to every one of the Tacets I had followed in the dark.'),
-        T('Os Tacets não tinham deixado a conjuradora passar por descuido. Foi ela que não os deixou tocá-la.', 'The Tacets had not let the conjurer pass by oversight. It was she who would not let them touch her.'),
-      ] },
+      ],
+      escolha: { id: 'mesaA', pergunta: T('Os fios dos Tacets saíam das mãos dela. Então, no vale:', 'The Tacets’ threads came from her hands. So, in the valley:'), opcoes: [
+        { id: 'ela', txt: T('Foi ela que não os deixou tocar a conjuradora.', 'It was she who would not let them touch the conjurer.'),
+          resultado: [T('Os Tacets não tinham deixado a conjuradora passar por descuido. A ordem tinha saído daquelas mãos.', 'The Tacets had not let the conjurer pass by oversight. The order had come from those hands.')] },
+        { id: 'eles', txt: T('Os Tacets escolheram poupar a conjuradora.', 'The Tacets chose to spare the conjurer.'),
+          resultado: [T('Escolher, eles? Fomos nós que os fizemos, e ninguém lhes deu com que escolher. Olhei os fios outra vez. Quem tinha escolhido era ela.', 'Choose, them? We were the ones who made them, and no one gave them anything to choose with. I looked at the threads again. The one who had chosen was her.')] },
+        { id: 'nos', txt: T('Os Tacets ainda obedeciam ao meu povo.', 'The Tacets still obeyed my people.'),
+          resultado: [T('Se ainda nos obedecessem, eu não teria passado um século fugindo deles. Olhei os fios outra vez. Era a ela que obedeciam, e foi ela que não os deixou tocar a conjuradora.', 'If they still obeyed us, I would not have spent a century running from them. I looked at the threads again. It was her they obeyed, and it was she who would not let them touch the conjurer.')] },
+      ] } },
 
-    { id: 'e04b', zona: 'mesa', classe: 'mesa', fundo: { img: IMG('vontade-korath'), kb: 'in', dim: .3, foco: '50% 35%', clima: null },
-      pensa: [{ id: 'golpes', voz: 'p-golpes', atraso: 10000, luz: 3, tomSeguir: 'frieza', t: T('Golpes limpos.', 'Clean blows.'),
-        mais: (st) => [jogouV(st) ? T('Como os do Tinido, que empurrou a besta para baixo, nas Goelas.', 'Like those of the Tinn, who pushed the crossbow down, at the Gullets.')
-          : T('Redom ainda reza para ele.', 'Redom still prays to him.')] }],
+    { id: 'e04b', zona: 'mesa', classe: 'mesa', fundo: { img: IMG('vontade-korath'), kb: 'in', dx: '24%', dim: .3, foco: '50% 35%', clima: null },
+      pensa: [{ id: 'golpes', se: jogouV, voz: 'p-golpes', atraso: 10000, luz: 3, tomSeguir: 'frieza', t: T('Golpes limpos.', 'Clean blows.'),
+        mais: [T('Como os do Tinido, que empurrou a besta para baixo, nas Goelas.', 'Like those of the Tinn, who pushed the crossbow down, at the Gullets.')] }],
       texto: [
         T('A segunda cadeira era de um homem, ou quase: alguma coisa entre homem e outra coisa, de pele que lembrava pedra branca, e de armadura.', 'The second chair belonged to a man, or nearly: something between a man and something else, with skin like white stone, and in armour.'),
         T('Na noite do Apagar, um cavaleiro entrou pelos nossos portões, de armadura completa, num cavalo branco enorme, e derrubou os meus, um por um, com golpes limpos, quase honrados, se é que existe honra numa noite daquelas.', 'On the night of the Putting Out, a knight rode in through our gates, in full armour, on an enormous white horse, and cut my people down one by one, with clean strokes, almost honourable, if there is such a thing as honour on a night like that.'),
-      ] },
+        T('Nunca vi o rosto dele.', 'I never saw his face.'),
+      ],
+      escolha: { id: 'mesaB', pergunta: T('Golpes limpos. Quem mais luta assim:', 'Clean blows. Who else fights like that:'), opcoes: [
+        { id: 'redom', txt: T('O exército de Redom.', 'Redom’s army.'),
+          resultado: [T('No vale, os cortes de Redom eram assim, retos, sem desperdício. Nenhum daqueles soldados tinha a técnica do cavaleiro. Mas parecia que ele tinha ensinado todos a lutar.', 'In the valley, Redom’s cuts were like that, straight, nothing wasted. Not one of those soldiers had the knight’s skill. But it looked as though he had taught every one of them to fight.')] },
+        { id: 'verthane', txt: T('Os Verthane.', 'The Verthane.'),
+          resultado: [T('A pele era quase a deles. Mas nunca ouvi falar de um Verthane a cavalo.', 'The skin was almost theirs. But I have never heard of a Verthane on horseback.'), T('Então me lembrei dos cortes que tinha lido no vale, os de Redom, retos, sem desperdício. Nenhum daqueles soldados tinha a técnica do cavaleiro. Mas parecia que ele tinha ensinado todos a lutar.', 'Then I remembered the cuts I had read in the valley, Redom’s, straight, nothing wasted. Not one of those soldiers had the knight’s skill. But it looked as though he had taught every one of them to fight.')] },
+        { id: 'ninguem', txt: T('Ninguém. Aquilo acabou com a minha cidade.', 'No one. That ended with my city.'),
+          resultado: [T('Eu quis acreditar nisso.', 'I wanted to believe it.'), T('Então me lembrei dos cortes que tinha lido no vale, os de Redom, retos, sem desperdício. Nenhum daqueles soldados tinha a técnica do cavaleiro. Mas parecia que ele tinha ensinado todos a lutar.', 'Then I remembered the cuts I had read in the valley, Redom’s, straight, nothing wasted. Not one of those soldiers had the knight’s skill. But it looked as though he had taught every one of them to fight.')] },
+      ] } },
 
-    { id: 'e04c', zona: 'mesa', classe: 'mesa', fundo: { img: IMG('vontade-thrym'), kb: 'in', dim: .3, foco: '50% 35%', clima: null },
+    { id: 'e04c', zona: 'mesa', classe: 'mesa', fundo: { img: IMG('vontade-thrym'), kb: 'in', dx: '24%', dim: .3, foco: '50% 35%', clima: null },
       pensa: [{ id: 'dia', voz: 'p-dia', atraso: 10000, luz: 3, tomSeguir: 'ternura', flag: 'pensou_dia', t: T('Dia ser comido. Maior nascer.', 'Day be eaten. Biggest be born.'),
-        mais: (st) => [jogouV(st) ? T('Ghru dizia isso rindo, com os ombros. Ninguém naquela roda sabia o que estava dizendo. Nem eu.', 'Ghru used to say it laughing, with his shoulders. No one in that ring knew what they were saying. Neither did I.')
+        mais: (st) => [jogouV(st) ? T('Ghru dizia isso rindo, com os ombros. Não sei se daria risada se soubesse quão grande e monstruoso ele era.', 'Ghru used to say it laughing, with his shoulders. I do not know if he would have laughed, had he known how big and monstrous it was.')
           : T('Os velhos Grakh dizem isso rindo. Não sabem o que estão dizendo.', 'The old Grakh say it laughing. They do not know what they are saying.')] }],
       texto: [
         T('A terceira era enorme, entre Grakh e Aug.', 'The third was enormous, between Grakh and Aug.'),
-        T('Na noite do Apagar, o maior de todos entrou pelos portões abertos rindo, com uma horda atrás. Eu me lembrava do riso. E do eclipse.', 'On the night of the Putting Out, the biggest of them all came in through the open gates laughing, with a horde behind him. I remembered the laugh. And the eclipse.'),
-        T('Sentado ali, não ria. Os olhos estavam apagados, ausentes. Mas, quando olhei para ele, o vale voltou de relance: no escuro do eclipse, uma criatura grande demais para ser Grakh, rindo, coberta de flechas.', 'Sitting there, he did not laugh. His eyes were dark, absent. But when I looked at him, the valley came back in a flash: in the dark of the eclipse, a creature too big to be a Grakh, laughing, covered in arrows.'),
-        T('Era a mesma coisa. Tinha vindo naquele dia, e tinha ido embora.', 'It was the same thing. It had come that day, and it had gone.'),
+        T('Na noite do Apagar, o maior Grakh de todos entrou pelos portões abertos rindo, com uma horda atrás. Eu me lembrava do riso. E do eclipse.', 'On the night of the Putting Out, the biggest Grakh of all came in through the open gates laughing, with a horde behind him. I remembered the laugh. And the eclipse.'),
+        T('O que estava sentado ali se parecia muito com aquele Grakh gigante, mas não ria. Os olhos estavam apagados, ausentes.', 'The one sitting there looked very much like that giant Grakh, but he was not laughing. His eyes were dark, absent.'),
         T('E de dentro dele descia um fio mais grosso que os outros, até o vale, até o peito do Grakh debaixo das minhas mãos.', 'And from inside him a thread thicker than the others went down to the valley, to the chest of the Grakh under my hands.'),
-      ] },
+      ],
+      escolha: { id: 'mesaC', pergunta: T('Ele não ria mais, e os olhos estavam apagados:', 'He was no longer laughing, and his eyes were dark:'), opcoes: [
+        { id: 'caiu', txt: T('Foi ele que caiu debaixo das flechas.', 'It was he who fell under the arrows.'),
+          resultado: [T('O Grakh gigante do vale era o mesmo que esmagou o meu povo na noite do Apagar. Poucas horas antes, eu o tinha visto ser coberto de flechas e morrer. E ali, aquele ser que me lembrava tanto ele estava ausente.', 'The giant Grakh of the valley was the same one that crushed my people on the night of the Putting Out. Only hours before, I had seen him covered in arrows, and die. And there, that being who reminded me so much of him was absent.'), T('As flechas tinham derrubado um corpo. Ele continuava sentado ali.', 'The arrows had brought down a body. He was still sitting there.')] },
+        { id: 'outro', txt: T('O que caiu no vale era outro.', 'What fell in the valley was another.'),
+          resultado: [T('O corpo era outro, de outro rosto. Mas vi um fio fino que se extinguia entre ele e o Grakh gigante coberto de flechas, esvaindo. Não. Era ele, sim.', 'The body was another, with another face. But I saw a fine thread dying out between him and the giant Grakh covered in arrows, draining away. No. It was him.'), T('As flechas tinham derrubado um corpo. Ele continuava sentado ali.', 'The arrows had brought down a body. He was still sitting there.')] },
+      ] } },
 
     { id: 'e04d', zona: 'mesa', classe: 'mesa', fundo: { img: IMG('vontade-vespera'), kb: 'in', dim: .3, foco: '50% 35%', clima: null },
       texto: [
         T('A quarta tinha escamas que pegavam uma luz que não havia ali, entre Nymae e Meré.', 'The fourth had scales that caught a light that was not there, between Nymae and Meré.'),
         T('Na noite do Apagar, os nossos deixaram entrar uma mulher pela porta pequena, uma que trazia água. Quando ela atravessou a praça, as fontes ficaram lisas, com a água ainda caindo. De manhã, estavam amargas de veneno.', 'On the night of the Putting Out, our people let a woman in through the small door, one who brought water. When she crossed the square, the fountains went smooth, with the water still falling. By morning they were bitter with poison.'),
-        T('Quando ela passa, a água para. Kaimana tinha me dito isso sem rir.', 'When she passes, the water stops. Kaimana had told me so without laughing.'),
-        T('Os olhos dela também estavam apagados. Quando olhei, o vale voltou de relance: a Nymae com o chicote de água, caindo de cara na lama, para não se levantar mais. A conjuradora.', 'Her eyes were dark too. When I looked, the valley came back in a flash: the Nymae with the whip of water, falling face down in the mud, never to get up again. The conjurer.'),
-      ] },
+        T('Os olhos dela também estavam apagados.', 'Her eyes were dark too.'),
+      ],
+      escolha: { id: 'mesaD', pergunta: T('Ela me lembrava alguém:', 'She reminded me of someone:'), opcoes: [
+        { id: 'agua', txt: T('A mulher que trouxe a água amarga.', 'The woman who brought the bitter water.'),
+          resultado: [T('A da porta pequena. Mas “quando ela passa, a água para” eu tinha ouvido de Kaimana, sem rir, sobre a Madrinha. E no vale a água tinha obedecido a uma Nymae, até ela ser partida ao meio por um soldado de Redom.', 'The one from the small door. But “when she passes, the water stops” I had heard from Kaimana, unsmiling, about the Godmother. And in the valley the water had obeyed a Nymae, until a soldier of Redom cut her in half.'), T('À mesa o rosto era outro, parecido, e me lembrava um pouco o de Kaimana também.', 'At the table the face was another, alike, and it reminded me a little of Kaimana’s as well.'), T('A Madrinha de Kaimana tinha envenenado a minha cidade, muito antes de Kaimana nascer.', 'Kaimana’s Godmother had poisoned my city, long before Kaimana was born.'), T('E assim como o fio do Grakh gigante se desprendia do seu criador, sentado na cadeira, o fio da Madrinha se apagava na direção daquela mulher de traços Nymae e Meré.', 'And just as the giant Grakh’s thread was coming loose from its maker, seated in his chair, the Godmother’s thread was going dark toward that woman with the features of Nymae and Meré.')] },
+        { id: 'madrinha', txt: T('A Madrinha de Kaimana.', 'Kaimana’s Godmother.'),
+          resultado: [T('“Quando ela passa, a água para.” Kaimana tinha me dito isso sem rir. As nossas fontes também pararam, naquela noite. E no vale a água tinha obedecido a uma Nymae, até ela ser partida ao meio por um soldado de Redom.', '“When she passes, the water stops.” Kaimana had told me so without laughing. Our fountains stopped too, that night. And in the valley the water had obeyed a Nymae, until a soldier of Redom cut her in half.'), T('À mesa o rosto era outro, parecido, e me lembrava um pouco o de Kaimana também.', 'At the table the face was another, alike, and it reminded me a little of Kaimana’s as well.'), T('A Madrinha de Kaimana tinha envenenado a minha cidade, muito antes de Kaimana nascer.', 'Kaimana’s Godmother had poisoned my city, long before Kaimana was born.'), T('E assim como o fio do Grakh gigante se desprendia do seu criador, sentado na cadeira, o fio da Madrinha se apagava na direção daquela mulher de traços Nymae e Meré.', 'And just as the giant Grakh’s thread was coming loose from its maker, seated in his chair, the Godmother’s thread was going dark toward that woman with the features of Nymae and Meré.')] },
+        { id: 'conjuradora', txt: T('A conjuradora do vale.', 'The conjurer from the valley.'),
+          resultado: [T('A Nymae do chicote de água, que um soldado de Redom partiu ao meio. Mas as nossas fontes já tinham parado para ela, mais de um século antes. E Kaimana tinha me dito, sem rir: “Quando ela passa, a água para.”', 'The Nymae with the whip of water, whom a soldier of Redom cut in half. But our fountains had already stopped for her, more than a century before. And Kaimana had told me, without laughing: “When she passes, the water stops.”'), T('À mesa o rosto era outro, parecido, e me lembrava um pouco o de Kaimana também.', 'At the table the face was another, alike, and it reminded me a little of Kaimana’s as well.'), T('A Madrinha de Kaimana tinha envenenado a minha cidade, muito antes de Kaimana nascer.', 'Kaimana’s Godmother had poisoned my city, long before Kaimana was born.'), T('E assim como o fio do Grakh gigante se desprendia do seu criador, sentado na cadeira, o fio da Madrinha se apagava na direção daquela mulher de traços Nymae e Meré.', 'And just as the giant Grakh’s thread was coming loose from its maker, seated in his chair, the Godmother’s thread was going dark toward that woman with the features of Nymae and Meré.')] },
+      ] } },
 
     { id: 'e05', zona: 'mesa', classe: 'mesa', fundo: { img: IMG('mesa-figuras'), kb: 'out', dim: .22, foco: '50% 45%', clima: null },
-      sons: [{ voz: 'e05-vontades', p: 3 }, { voz: 'e05-brasa', p: 4 }, { fundo: { video: VID('aelith-nota'), img: IMG('vontade-aelith'), kb: 'in', dim: .2, foco: '50% 40%', clima: null, umaVez: true }, p: 4 }],
+      sons: [{ voz: 'e05-vontades', p: 2 }, { voz: 'e05-brasa', p: 3 }, { fundo: { video: VID('aelith-nota'), img: IMG('vontade-aelith'), kb: 'in', dim: .2, foco: '50% 40%', clima: null, umaVez: true }, p: 3 }],
       texto: [
-        T('Entendi de uma vez, ou apenas me lembrei. Aqueles seres eram a própria existência. Fui eu que levei esse saber ao meu povo, e fui eu que trouxe a nossa ruína, quando fomos juntos atrás de entender o que eles eram.', 'I understood all at once, or perhaps I only remembered. Those beings were existence itself. It was I who brought that knowledge to my people, and it was I who brought our ruin, when we went together after understanding what they were.'),
-        T('Naquela noite, os quatro tinham agido contra os Lúmae de uma só vez, descendo ao nosso mundo em formas de carne para apagar o meu povo, o único que conseguia olhar para aquela mesa.', 'That night, the four had acted against the Lúmae all at once, coming down into our world in forms of flesh to put out my people, the only ones who could look at that table.'),
-        T('Agora, olhando para ela outra vez, entendi o resto. Eles estavam em guerra entre si.', 'Now, looking at it again, I understood the rest. They were at war with one another.'),
+        T('Agora entendi de uma vez. Aqueles seres eram a própria existência. Fui eu que levei ao meu povo o saber de que eles existiam. Fomos juntos atrás de entender o que eles eram e, pouco tempo depois, vieram nos apagar.', 'Now I understood all at once. Those beings were existence itself. It was I who brought my people the knowledge that they were there. We went together after understanding what they were and, a short time later, they came to put us out.'),
+        T('Na noite do Apagar, os quatro tinham agido contra os Lúmae de uma só vez, descendo ao nosso mundo em formas de carne para exterminar o meu povo. Por quê? Por ver através do Véu? Por descobrir a verdade?', 'On the night of the Putting Out, the four had acted against the Lúmae all at once, coming down into our world in forms of flesh to exterminate my people. Why? For seeing through the Veil? For discovering the truth?'),
         T('Busquei uma palavra para nomeá-los. As Quatro Vontades.', 'I searched for a word to name them. The Four Wills.'),
         T('A que tinha o rosto do meu povo virou o rosto para mim. Os olhos dela se abriram em alarme. E eu voltei a mim, ao meu corpo, que parecia queimar de dentro para fora.', 'The one with the face of my people turned her face toward me. Her eyes went wide in alarm. And I came back to myself, to my body, which felt as if it were burning from the inside out.'),
       ] },

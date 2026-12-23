@@ -21,3 +21,10 @@ Endereço previsto: https://marcelomartinsjorge.github.io/the4willschapter9/
 - Oyelu e o dobro (`b02`), o sinal da Madrinha (`a02c` e `e04d`).
 - `livro.js`: salvamentos de antes são ajustados às páginas novas (`migra`); linha entre aspas dentro de uma resposta é fala do Aheryn; som na abertura da rodada (`sfx`).
 - v4.1 (mesmo dia; a v4.0 não foi publicada): falas da Kaimana revistas pelo Marcelo, toda conversa com fim claro, som da onda definitivo.
+
+## v4.2 (23/12/2026)
+- `a00`: uma imagem por ano (`ano-01` a `ano-21`; lista `ANOS9` em `capitulo9.js`).
+- `e04a` a `e04d`: uma pergunta por figura da mesa (`mesaA` a `mesaD`), sem pontos.
+- `fundo.dx`: no computador, empurra a figura para fora do painel.
+- v4.3 (mesmo dia): duas correções na mesa (`e04c`, o riso; `e04d`, o fecho).
+- v4.4 (mesmo dia): textos da mesa revistos pelo Marcelo (`e04a` a `e05`); `golpes` só sobe para quem jogou o Cap. V; `mesaC` com duas opções.

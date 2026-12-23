@@ -159,7 +159,7 @@ const bgWrap = $('#bg');
 let bgKey = '';
 const resolveFundo = (p) => (st.fundoPag && st.fundoPag[p.id]) || (typeof p.fundo === 'function' ? p.fundo(st) : p.fundo);
 // v3.8 · onde está o assunto de cada imagem (0 a 1, na largura e na altura). No celular, o recorte segue o assunto; no computador vale o foco de sempre
-const ASSUNTO = { 'mar-noite-barco': [.27, .6], 'barco-amanhecer': [.36, .4], kaimana: [.68, .4], 'kaimana-perto': [.36, .3], 'kaimana-onda': [.38, .6], 'kaimana-despedida': [.62, .35], 'mar-dia': [.5, .5], 'navio-redom': [.6, .5], 'navio-besta': [.5, .4], oyelu: [.3, .35], 'barco-cais': [.5, .5], 'estrada-picos': [.58, .55], 'coluna-tacets': [.45, .5], 'crista-vale': [.52, .5], 'batalha-longe': [.37, .4], 'eclipse-longe': [.5, .3], 'vale-tarde': [.45, .6], ikk: [.27, .35], campo: [.45, .5], 'gup-kronk': [.6, .35], 'aheryn-ajoelhado': [.48, .4], 'mesa-figuras': [.5, .35], 'vontade-aelith': [.5, .25], 'vontade-korath': [.48, .25], 'vontade-thrym': [.5, .3], 'vontade-vespera': [.62, .25], 'kronk-respira': [.4, .45], 'aheryn-poco': [.68, .35], 'kronk-come': [.5, .35], 'ikk-crias': [.36, .35], 'poco-grupo': [.4, .5], partida: [.55, .4], 'zumbido-longe': [.76, .4] };
+const ASSUNTO = { 'ano-01': [.3, .62], 'ano-03': [.34, .4], 'ano-07': [.31, .42], 'ano-12': [.33, .55], 'ano-16': [.31, .5], 'ano-21': [.31, .55], 'mar-noite-barco': [.27, .6], 'barco-amanhecer': [.36, .4], kaimana: [.68, .4], 'kaimana-perto': [.36, .3], 'kaimana-onda': [.38, .6], 'kaimana-despedida': [.62, .35], 'mar-dia': [.5, .5], 'navio-redom': [.6, .5], 'navio-besta': [.5, .4], oyelu: [.3, .35], 'barco-cais': [.5, .5], 'estrada-picos': [.58, .55], 'coluna-tacets': [.45, .5], 'crista-vale': [.52, .5], 'batalha-longe': [.37, .4], 'eclipse-longe': [.5, .3], 'vale-tarde': [.45, .6], ikk: [.27, .35], campo: [.45, .5], 'gup-kronk': [.6, .35], 'aheryn-ajoelhado': [.48, .4], 'mesa-figuras': [.5, .35], 'vontade-aelith': [.5, .25], 'vontade-korath': [.48, .25], 'vontade-thrym': [.5, .3], 'vontade-vespera': [.62, .25], 'kronk-respira': [.4, .45], 'aheryn-poco': [.68, .35], 'kronk-come': [.5, .35], 'ikk-crias': [.36, .35], 'poco-grupo': [.4, .5], partida: [.55, .4], 'zumbido-longe': [.76, .4] };
 function focoCel(f, el) {
   const pe = matchMedia('(max-width: 820px) and (orientation: portrait)').matches, dt = matchMedia('(max-height: 480px) and (orientation: landscape)').matches, base = f.foco || '50% 40%';
   const nome = f.img && f.img.split('/').pop().replace('.jpg', ''), a = !f.video && !f.clip && ASSUNTO[nome]; let pos = base;
@@ -181,6 +181,7 @@ function setFundo(f) {
     if (f.img) v.poster = f.img; layer.appendChild(v); v.play().catch(() => {});
   } else { const im = document.createElement('div'); im.className = 'img'; im.style.backgroundImage = `url("${src}")`; layer.appendChild(im); }
   { const im = layer.querySelector('.img'); if (im && !f.retrato) focoCel(f, im); }
+  if (f.dx) layer.style.setProperty('--dx', f.dx);   // v4.2: no computador, empurra a figura para fora do painel
   bgWrap.appendChild(layer);
   document.body.classList.toggle('lado-dir', f.lado === 'dir');
   Clima.set(f.clima || null);
@@ -494,6 +495,7 @@ function renderAbertura(p) {
   ab.anos.slice(0, k).forEach((a) => appendParas([a.t], 'ano'));
   if (k >= ab.anos.length) { appendParas([ab.fecho]); return true; }
   if (ab.modo === 'acender') {
+    (ab.imgs || []).slice(k).forEach((u) => { const i = new Image(); i.src = u; });   // v4.2: as imagens dos anos já ficam carregadas
     // Cap. IX: no mar não há quem veja. Cada toque é um ano, e a luz sobe até o alvo (um ano pode apagar de volta)
     box.innerHTML = `<button class="apagar-btn acender-btn" aria-label="${esc(U('abAcender'))}"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M30 4v52M30 18l-12-10M30 18l12-10M30 32l-16 8M30 32l16 8M30 44l-8 10M30 44l8 10"/></svg></button><p class="dica acender-dica">${esc(U('abAcender'))} · ${esc(U('abAcenderSub'))}</p>`;
     box.querySelector('.apagar-btn').onclick = () => aberturaAcende(p);
@@ -505,11 +507,11 @@ function renderAbertura(p) {
 function aberturaAcende(p) {
   const ab = p.abertura, k = st.ab || 0; if (k >= ab.anos.length || performance.now() < abOcupado) return;
   const a = ab.anos[k], ultimo = k === ab.anos.length - 1, alvo = ab.alvo != null ? ab.alvo : 70;
-  abOcupado = performance.now() + (a.apaga ? 1800 : 700);
+  abOcupado = performance.now() + (a.apaga ? 1800 : 1200);
   const passo = ultimo ? alvo - st.luz : Math.round((alvo - st.luz) / (ab.anos.length - k));
   A.ctx && A.acende();
   if (a.apaga) { mudaLuz(-a.apaga); later(() => mudaLuz(passo + a.apaga), 1500); } else mudaLuz(passo);
-  st.ab = k + 1;
+  st.ab = k + 1; if (ab.imgs) setFundo(resolveFundo(p));   // v4.2: cada ano tem a sua imagem
   txt.insertAdjacentHTML('beforeend', pHTML(tr(a.t), 'novo ano')); panel.scrollTop = panel.scrollHeight;
   if (st.ab >= ab.anos.length) { box.innerHTML = ''; later(() => { st.luz = alvo; appendParas([ab.fecho]); setNext(true); panel.scrollTop = panel.scrollHeight; salvar(); }, a.apaga ? 2200 : 1300); }
   salvar();

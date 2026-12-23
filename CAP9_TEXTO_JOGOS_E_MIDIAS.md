@@ -1,6 +1,6 @@
-# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v4.1)
+# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v4.4)
 
-*23/dez/2026 · v4.1: Kaimana, Oyelu, o sinal da Madrinha e o fim das conversas (ver §0.13 e §0.14). 22/dez · v3.9: clareza, celular, os três jogos refeitos e o número 3 (ver §0.12). 14/dez · v3.6: interatividade com o Prompt Mestre v8 (ver §0.11). 3/dez · v3.5: os seus textos de a02, e01, f02, do codex Verthane e do campo, a nova `fio-2` e a imagem do Verthane (ver §0.10). v3.4: os seus ajustes de 3/dez e os pontos 1, 2, 3 e 5 do parecer da IA (ver §0.9). v3.3: as três dublagens refeitas (`b03-esperar`, `e02-pano`, `e03-borda`). v3.2: todas as mídias entregues integradas ao pacote. v3.1: conferida a voz do Aheryn contra a da Laura no Cap. VIII (ver §0.8). v3: refeita com a sua revisão do capítulo inteiro (ver §0.3). Antes: v2 (ajustes dos Caps. I, III e VI) e v1 (a partir do `CAP9_AHERYN_BRIEFING_E_ESTRUTURA_v3.md`, com o Cap. VIII e o Cap. V). Nada aqui é aprovado: é a versão para você validar o texto antes de gerar as mídias.*
+*23/dez/2026 · v4.4: os anos no mar e a mesa (ver §0.15). v4.1: Kaimana, Oyelu, o sinal da Madrinha e o fim das conversas (ver §0.13 e §0.14). 22/dez · v3.9: clareza, celular, os três jogos refeitos e o número 3 (ver §0.12). 14/dez · v3.6: interatividade com o Prompt Mestre v8 (ver §0.11). 3/dez · v3.5: os seus textos de a02, e01, f02, do codex Verthane e do campo, a nova `fio-2` e a imagem do Verthane (ver §0.10). v3.4: os seus ajustes de 3/dez e os pontos 1, 2, 3 e 5 do parecer da IA (ver §0.9). v3.3: as três dublagens refeitas (`b03-esperar`, `e02-pano`, `e03-borda`). v3.2: todas as mídias entregues integradas ao pacote. v3.1: conferida a voz do Aheryn contra a da Laura no Cap. VIII (ver §0.8). v3: refeita com a sua revisão do capítulo inteiro (ver §0.3). Antes: v2 (ajustes dos Caps. I, III e VI) e v1 (a partir do `CAP9_AHERYN_BRIEFING_E_ESTRUTURA_v3.md`, com o Cap. VIII e o Cap. V). Nada aqui é aprovado: é a versão para você validar o texto antes de gerar as mídias.*
 
 **Como ler:** a Parte 0 resume as decisões e os jogos; a **Parte 1** é o capítulo inteiro, página por página, na ordem do jogo, com o inglês embaixo de cada linha (o inglês é o original e é o que vai para a dublagem); a **Parte 2**, no fim, tem todos os prompts de imagem, vídeo, som e dublagem, cada um com a página em que entra.
 
@@ -67,7 +67,7 @@
 - **O compasso de três** é “três passos e um silêncio”; “quebrar para quatro” é o silêncio virar passo, o ataque. A inscrição da Parte III explica isso. Redom marcha no passo de dois.
 - **Saiu a página f05** (o compasso indo na direção do Kronk). Com ela saiu a promessa de que os Tacets passam a caçar o Kronk no Cap. X.
 - **Saiu a palavra “fio” como nome:** o capítulo passou a se chamar **Aheryn, o Outro Lado**, a Parte V **Por Trás da Existência**, e o jogo também. Dentro do jogo, o Aheryn segura **a brasa** do Kronk. Os fios de luz da mesa ficaram, como na sua versão.
-- **A mesa** ficou como você escreveu: o que ele entende é que as Vontades estão em guerra entre si, e que foi ele quem levou ao povo dele o saber que o arruinou.
+- **A mesa** ficou como você escreveu: foi ele quem levou ao povo dele o saber que o arruinou (texto revisto na v4.4).
 - **O motivo para atravessar** agora tem duas opções (a pergunta, ou chega); o propósito que o Gup desperta virou texto para todos.
 - **e06:** a mão é sempre “a mão enorme do Kronk”.
 - **Kronk acorda o diálogo com “VELHO MORTO FICAR VIVO?”** e, quando não conhece o nome Aheryn, diz que a Hessa falava do velho da luz para ele pequeno, como no Cap. VI (página k8).
@@ -162,7 +162,7 @@ O Cap. IX está do lado do Aheryn em tudo, e longe da Laura. **Onde estavam pare
 
 ### 0.11 O que mudou na v3.6 (14/dez): interatividade com o Prompt Mestre v8
 Agência: de 55% para **78% por rota** (25 de 32 telas, contando a abertura jogável). O trecho de oito telas sem toque (`e03 → f01`) acabou; o maior trecho agora tem duas telas.
-- **e04a, e04b, e04c · três pensamentos à mesa** (o pensamento que sobe, como no V): "Fomos nós que fizemos os Tacets.", "Golpes limpos." (com o V, lembra o soldado que empurrou a besta), "Dia ser comido. Maior nascer." (com o V, lembra o Ghru). Quem segue o último lê no `f03`: "Agora eu sabia o que ela queria dizer." Gravações `p-tacets`, `p-golpes`, `p-dia`.
+- **e04a, e04b, e04c · três pensamentos à mesa** (o pensamento que sobe, como no V): "Fomos nós que fizemos os Tacets.", "Golpes limpos." (só com o V: lembra o Tinido, que empurrou a besta), "Dia ser comido. Maior nascer." (com o V, lembra o Ghru). Quem segue o último lê no `f03`: "Agora eu sabia o que ela queria dizer." Gravações `p-tacets`, `p-golpes`, `p-dia`.
 - **b05 · a pedra:** tocar por cima do pano (o texto de antes) ou levar na mão. Sem efeito mágico, como o briefing fecha: o eco é só no `e01` ("estava solta no meu bolso desde o caminho").
 - **d06 · o Gup mostra os dentes:** estalar a língua (só para quem estalou para o menino no V), mostrar as mãos ou ficar quieto. Grava `gupEstalo` para o X.
 - **e06 · a mão do Kronk:** apertar ou deixar onde ele pôs. Grava `maoKronk`.
@@ -203,6 +203,15 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 - **Toda conversa tem fim:** cada resposta fecha o assunto, e cada visita termina com alguém indo embora na tela. Vale também para a Oyelu e para uma resposta do Kronk.
 - **A Madrinha** é, para Nymae e Merés, o que o Cavaleiro e a Juíza são para Redom. Kaimana baixa a voz por respeito, e não por medo.
 
+### 0.15 O que mudou na v4.2 (23/dez)
+- **Os anos no mar (`a00`):** cada toque troca a imagem de fundo. Seis imagens novas, uma por ano. O texto dos anos é o mesmo.
+- **A mesa (`e04a` a `e04d`):** uma pergunta por figura. O jogador conclui; se ele se engana, o Aheryn percebe e chega à mesma verdade. Sem pontos nem avisos.
+- **A Vontade não tem a aparência do avatar:** é parecida, não igual (outro rosto, outro tamanho). O Aheryn reconhece cada uma pelo que ela fez: as linhas apagadas, os golpes, o riso, a água.
+- **O Cavaleiro e Redom:** os soldados de Redom não têm a técnica dele, mas lutam como se ele tivesse ensinado todos.
+- **A Madrinha:** Aheryn entende que a Madrinha de Kaimana envenenou a cidade dele, muito antes de Kaimana nascer (as Merés não vivem séculos; os Lúmae, sim).
+- **v4.3:** o riso da criatura do vale é comparado ao da noite do Apagar, e não ao da Vontade, que está desacordada; saiu o segredo entre Aheryn e Kaimana.
+- **v4.4:** textos da mesa revistos pelo Marcelo. O pensamento "Golpes limpos." só sobe para quem jogou o Cap. V. Na terceira cadeira saiu a resposta "Está dormindo.". A conjuradora foi partida ao meio por um soldado de Redom (Varr, no Cap. VIII). Os fios do Maior e da Madrinha se apagam na direção de quem os criou. No fim da visão saiu "Eles estavam em guerra entre si.".
+
 ---
 
 ## PARTE 1 · O CAPÍTULO
@@ -211,7 +220,7 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 > *EN:* Twenty-one years after the eaten day. / Six days before the Dry Mouth drank two thousand.
 
 #### a00
-*imagem `mar-noite-barco` · som de fundo `mar` · 🎙 `a00-areia`*
+*som de fundo `mar` · 🎙 `a00-areia`*
 
 - Levei os Tacets pela areia até onde ela acaba em água. Eles param onde o fundo some. Eu não parei.
   - *EN:* I led the Tacets across the sand to where it ends in water. They stop where the bottom falls away. I did not stop.
@@ -1049,54 +1058,77 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 - Eu tinha chegado perto daquela mesa uma vez, há mais de um século, e foi o que matou o meu povo. Foi por isso que me deram o Título. Não sobrou vivo quem saiba pronunciá-lo, mas na língua dos homens ele quer dizer O que Viu a Verdade. Agora eu estava ali outra vez.
   - *EN:* I had come close to that table once, more than a century ago, and it was what killed my people. That is why they gave me the Title. No one is left alive who can pronounce it, but in the language of men it means He Who Saw the Truth. Now I was there again.
 
-#### e04a
+#### e04a · escolha
 *imagem `vontade-aelith` · som de fundo `mesa` · efeito de tela `mesa`*
 
 - A primeira que reconheci tinha o rosto do meu povo.
   - *EN:* The first one I recognised had the face of my people.
 - A mesma simetria, as mesmas linhas debaixo da pele da testa, do pescoço, do peito. Mas as linhas dela estavam escuras, translúcidas e apagadas, e eu já as tinha visto assim.
   - *EN:* The same symmetry, the same lines beneath the skin of the forehead, the throat, the chest. But her lines were dark, translucent and unlit, and I had seen them like that before.
-- Na noite do Apagar, enquanto eu me escondia, uma figura assim andou pelas ruas da nossa cidade sem pressa nenhuma, e as luzes se apagavam em volta dela, uma a uma, de dentro para fora. Quem estava perto parava de acender. Pensar deixava de servir. Era a que apagava, o avesso de toda magia.
-  - *EN:* On the night of the Putting Out of the Lights, while I hid, a figure like that walked through the streets of our city in no hurry at all, and the lights went out around her, one by one, from the inside. Whoever was near stopped being able to light. Thinking stopped being of any use. She was the one who put out, the reverse of all magic.
+- Na noite do Apagar, enquanto eu me escondia, uma figura parecida andou pelas ruas da nossa cidade sem pressa nenhuma, e as luzes se apagavam em volta dela, uma a uma, de dentro para fora. Quem estava perto parava de acender. Pensar deixava de servir. Era a que apagava, o avesso de toda magia.
+  - *EN:* On the night of the Putting Out of the Lights, while I hid, a figure much like her walked through the streets of our city in no hurry at all, and the lights went out around her, one by one, from the inside. Whoever was near stopped being able to light. Thinking stopped being of any use. She was the one who put out, the reverse of all magic.
+- O rosto daquela noite era outro. As linhas apagadas eram as mesmas.
+  - *EN:* The face that night was another. The unlit lines were the same.
 - Ela estava sentada à mesa, com o rosto de todos os meus mortos. Os fios que saíam das mãos dela desciam até o vale, até cada um dos Tacets que eu tinha seguido no escuro.
   - *EN:* She sat at the table with the face of all my dead. The threads that came from her hands went down to the valley, to every one of the Tacets I had followed in the dark.
-- Os Tacets não tinham deixado a conjuradora passar por descuido. Foi ela que não os deixou tocá-la.
-  - *EN:* The Tacets had not let the conjurer pass by oversight. It was she who would not let them touch her.
 
 *Pensamento que sobe (segurar para seguir; se ninguém segurar, ele afunda) · 🎙 `p-tacets`:*
 - 💭 Fomos nós que fizemos os Tacets.
   - *EN:* We were the ones who made the Tacets.
-- ↳ (se seguir) E nunca perguntamos de quem eram os fios.
-  - *EN:* And we never asked whose threads they were.
+- ↳ (se seguir) E nunca nos questionamos a quem eles obedeceriam se não houvesse mais Lúmae.
+  - *EN:* And we never asked ourselves whom they would obey if there were no more Lúmae.
 
-#### e04b
+**Escolha · Os fios dos Tacets saíam das mãos dela. Então, no vale:** *(EN: The Tacets’ threads came from her hands. So, in the valley:)*
+- **[ela]** Foi ela que não os deixou tocar a conjuradora. *(EN: It was she who would not let them touch the conjurer.)*
+-   → Os Tacets não tinham deixado a conjuradora passar por descuido. A ordem tinha saído daquelas mãos.
+  - *EN:* The Tacets had not let the conjurer pass by oversight. The order had come from those hands.
+- **[eles]** Os Tacets escolheram poupar a conjuradora. *(EN: The Tacets chose to spare the conjurer.)*
+-   → Escolher, eles? Fomos nós que os fizemos, e ninguém lhes deu com que escolher. Olhei os fios outra vez. Quem tinha escolhido era ela.
+  - *EN:* Choose, them? We were the ones who made them, and no one gave them anything to choose with. I looked at the threads again. The one who had chosen was her.
+- **[nos]** Os Tacets ainda obedeciam ao meu povo. *(EN: The Tacets still obeyed my people.)*
+-   → Se ainda nos obedecessem, eu não teria passado um século fugindo deles. Olhei os fios outra vez. Era a ela que obedeciam, e foi ela que não os deixou tocar a conjuradora.
+  - *EN:* If they still obeyed us, I would not have spent a century running from them. I looked at the threads again. It was her they obeyed, and it was she who would not let them touch the conjurer.
+
+#### e04b · escolha
 *imagem `vontade-korath` · som de fundo `mesa` · efeito de tela `mesa`*
 
 - A segunda cadeira era de um homem, ou quase: alguma coisa entre homem e outra coisa, de pele que lembrava pedra branca, e de armadura.
   - *EN:* The second chair belonged to a man, or nearly: something between a man and something else, with skin like white stone, and in armour.
 - Na noite do Apagar, um cavaleiro entrou pelos nossos portões, de armadura completa, num cavalo branco enorme, e derrubou os meus, um por um, com golpes limpos, quase honrados, se é que existe honra numa noite daquelas.
   - *EN:* On the night of the Putting Out, a knight rode in through our gates, in full armour, on an enormous white horse, and cut my people down one by one, with clean strokes, almost honourable, if there is such a thing as honour on a night like that.
+- Nunca vi o rosto dele.
+  - *EN:* I never saw his face.
 
 *Pensamento que sobe (segurar para seguir; se ninguém segurar, ele afunda) · 🎙 `p-golpes`:*
 - 💭 Golpes limpos.
   - *EN:* Clean blows.
-- ↳ (se seguir) *(varia conforme o estado; uma das versões abaixo)*
-- ↳ (se seguir) ↳ Como os do Tinido, que empurrou a besta para baixo, nas Goelas.
+- ↳ (se seguir) Como os do Tinido, que empurrou a besta para baixo, nas Goelas.
   - *EN:* Like those of the Tinn, who pushed the crossbow down, at the Gullets.
-- ↳ (se seguir) ↳ Redom ainda reza para ele.
-  - *EN:* Redom still prays to him.
 
-#### e04c
+**Escolha · Golpes limpos. Quem mais luta assim:** *(EN: Clean blows. Who else fights like that:)*
+- **[redom]** O exército de Redom. *(EN: Redom’s army.)*
+-   → No vale, os cortes de Redom eram assim, retos, sem desperdício. Nenhum daqueles soldados tinha a técnica do cavaleiro. Mas parecia que ele tinha ensinado todos a lutar.
+  - *EN:* In the valley, Redom’s cuts were like that, straight, nothing wasted. Not one of those soldiers had the knight’s skill. But it looked as though he had taught every one of them to fight.
+- **[verthane]** Os Verthane. *(EN: The Verthane.)*
+-   → A pele era quase a deles. Mas nunca ouvi falar de um Verthane a cavalo.
+  - *EN:* The skin was almost theirs. But I have never heard of a Verthane on horseback.
+-   → Então me lembrei dos cortes que tinha lido no vale, os de Redom, retos, sem desperdício. Nenhum daqueles soldados tinha a técnica do cavaleiro. Mas parecia que ele tinha ensinado todos a lutar.
+  - *EN:* Then I remembered the cuts I had read in the valley, Redom’s, straight, nothing wasted. Not one of those soldiers had the knight’s skill. But it looked as though he had taught every one of them to fight.
+- **[ninguem]** Ninguém. Aquilo acabou com a minha cidade. *(EN: No one. That ended with my city.)*
+-   → Eu quis acreditar nisso.
+  - *EN:* I wanted to believe it.
+-   → Então me lembrei dos cortes que tinha lido no vale, os de Redom, retos, sem desperdício. Nenhum daqueles soldados tinha a técnica do cavaleiro. Mas parecia que ele tinha ensinado todos a lutar.
+  - *EN:* Then I remembered the cuts I had read in the valley, Redom’s, straight, nothing wasted. Not one of those soldiers had the knight’s skill. But it looked as though he had taught every one of them to fight.
+
+#### e04c · escolha
 *imagem `vontade-thrym` · som de fundo `mesa` · efeito de tela `mesa`*
 
 - A terceira era enorme, entre Grakh e Aug.
   - *EN:* The third was enormous, between Grakh and Aug.
-- Na noite do Apagar, o maior de todos entrou pelos portões abertos rindo, com uma horda atrás. Eu me lembrava do riso. E do eclipse.
-  - *EN:* On the night of the Putting Out, the biggest of them all came in through the open gates laughing, with a horde behind him. I remembered the laugh. And the eclipse.
-- Sentado ali, não ria. Os olhos estavam apagados, ausentes. Mas, quando olhei para ele, o vale voltou de relance: no escuro do eclipse, uma criatura grande demais para ser Grakh, rindo, coberta de flechas.
-  - *EN:* Sitting there, he did not laugh. His eyes were dark, absent. But when I looked at him, the valley came back in a flash: in the dark of the eclipse, a creature too big to be a Grakh, laughing, covered in arrows.
-- Era a mesma coisa. Tinha vindo naquele dia, e tinha ido embora.
-  - *EN:* It was the same thing. It had come that day, and it had gone.
+- Na noite do Apagar, o maior Grakh de todos entrou pelos portões abertos rindo, com uma horda atrás. Eu me lembrava do riso. E do eclipse.
+  - *EN:* On the night of the Putting Out, the biggest Grakh of all came in through the open gates laughing, with a horde behind him. I remembered the laugh. And the eclipse.
+- O que estava sentado ali se parecia muito com aquele Grakh gigante, mas não ria. Os olhos estavam apagados, ausentes.
+  - *EN:* The one sitting there looked very much like that giant Grakh, but he was not laughing. His eyes were dark, absent.
 - E de dentro dele descia um fio mais grosso que os outros, até o vale, até o peito do Grakh debaixo das minhas mãos.
   - *EN:* And from inside him a thread thicker than the others went down to the valley, to the chest of the Grakh under my hands.
 
@@ -1104,32 +1136,69 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 - 💭 Dia ser comido. Maior nascer.
   - *EN:* Day be eaten. Biggest be born.
 - ↳ (se seguir) *(varia conforme o estado; uma das versões abaixo)*
-- ↳ (se seguir) ↳ Ghru dizia isso rindo, com os ombros. Ninguém naquela roda sabia o que estava dizendo. Nem eu.
-  - *EN:* Ghru used to say it laughing, with his shoulders. No one in that ring knew what they were saying. Neither did I.
+- ↳ (se seguir) ↳ Ghru dizia isso rindo, com os ombros. Não sei se daria risada se soubesse quão grande e monstruoso ele era.
+  - *EN:* Ghru used to say it laughing, with his shoulders. I do not know if he would have laughed, had he known how big and monstrous it was.
 - ↳ (se seguir) ↳ Os velhos Grakh dizem isso rindo. Não sabem o que estão dizendo.
   - *EN:* The old Grakh say it laughing. They do not know what they are saying.
 
-#### e04d
+**Escolha · Ele não ria mais, e os olhos estavam apagados:** *(EN: He was no longer laughing, and his eyes were dark:)*
+- **[caiu]** Foi ele que caiu debaixo das flechas. *(EN: It was he who fell under the arrows.)*
+-   → O Grakh gigante do vale era o mesmo que esmagou o meu povo na noite do Apagar. Poucas horas antes, eu o tinha visto ser coberto de flechas e morrer. E ali, aquele ser que me lembrava tanto ele estava ausente.
+  - *EN:* The giant Grakh of the valley was the same one that crushed my people on the night of the Putting Out. Only hours before, I had seen him covered in arrows, and die. And there, that being who reminded me so much of him was absent.
+-   → As flechas tinham derrubado um corpo. Ele continuava sentado ali.
+  - *EN:* The arrows had brought down a body. He was still sitting there.
+- **[outro]** O que caiu no vale era outro. *(EN: What fell in the valley was another.)*
+-   → O corpo era outro, de outro rosto. Mas vi um fio fino que se extinguia entre ele e o Grakh gigante coberto de flechas, esvaindo. Não. Era ele, sim.
+  - *EN:* The body was another, with another face. But I saw a fine thread dying out between him and the giant Grakh covered in arrows, draining away. No. It was him.
+-   → As flechas tinham derrubado um corpo. Ele continuava sentado ali.
+  - *EN:* The arrows had brought down a body. He was still sitting there.
+
+#### e04d · escolha
 *imagem `vontade-vespera` · som de fundo `mesa` · efeito de tela `mesa`*
 
 - A quarta tinha escamas que pegavam uma luz que não havia ali, entre Nymae e Meré.
   - *EN:* The fourth had scales that caught a light that was not there, between Nymae and Meré.
 - Na noite do Apagar, os nossos deixaram entrar uma mulher pela porta pequena, uma que trazia água. Quando ela atravessou a praça, as fontes ficaram lisas, com a água ainda caindo. De manhã, estavam amargas de veneno.
   - *EN:* On the night of the Putting Out, our people let a woman in through the small door, one who brought water. When she crossed the square, the fountains went smooth, with the water still falling. By morning they were bitter with poison.
-- Quando ela passa, a água para. Kaimana tinha me dito isso sem rir.
-  - *EN:* When she passes, the water stops. Kaimana had told me so without laughing.
-- Os olhos dela também estavam apagados. Quando olhei, o vale voltou de relance: a Nymae com o chicote de água, caindo de cara na lama, para não se levantar mais. A conjuradora.
-  - *EN:* Her eyes were dark too. When I looked, the valley came back in a flash: the Nymae with the whip of water, falling face down in the mud, never to get up again. The conjurer.
+- Os olhos dela também estavam apagados.
+  - *EN:* Her eyes were dark too.
+
+**Escolha · Ela me lembrava alguém:** *(EN: She reminded me of someone:)*
+- **[agua]** A mulher que trouxe a água amarga. *(EN: The woman who brought the bitter water.)*
+-   → A da porta pequena. Mas “quando ela passa, a água para” eu tinha ouvido de Kaimana, sem rir, sobre a Madrinha. E no vale a água tinha obedecido a uma Nymae, até ela ser partida ao meio por um soldado de Redom.
+  - *EN:* The one from the small door. But “when she passes, the water stops” I had heard from Kaimana, unsmiling, about the Godmother. And in the valley the water had obeyed a Nymae, until a soldier of Redom cut her in half.
+-   → À mesa o rosto era outro, parecido, e me lembrava um pouco o de Kaimana também.
+  - *EN:* At the table the face was another, alike, and it reminded me a little of Kaimana’s as well.
+-   → A Madrinha de Kaimana tinha envenenado a minha cidade, muito antes de Kaimana nascer.
+  - *EN:* Kaimana’s Godmother had poisoned my city, long before Kaimana was born.
+-   → E assim como o fio do Grakh gigante se desprendia do seu criador, sentado na cadeira, o fio da Madrinha se apagava na direção daquela mulher de traços Nymae e Meré.
+  - *EN:* And just as the giant Grakh’s thread was coming loose from its maker, seated in his chair, the Godmother’s thread was going dark toward that woman with the features of Nymae and Meré.
+- **[madrinha]** A Madrinha de Kaimana. *(EN: Kaimana’s Godmother.)*
+-   → “Quando ela passa, a água para.” Kaimana tinha me dito isso sem rir. As nossas fontes também pararam, naquela noite. E no vale a água tinha obedecido a uma Nymae, até ela ser partida ao meio por um soldado de Redom.
+  - *EN:* “When she passes, the water stops.” Kaimana had told me so without laughing. Our fountains stopped too, that night. And in the valley the water had obeyed a Nymae, until a soldier of Redom cut her in half.
+-   → À mesa o rosto era outro, parecido, e me lembrava um pouco o de Kaimana também.
+  - *EN:* At the table the face was another, alike, and it reminded me a little of Kaimana’s as well.
+-   → A Madrinha de Kaimana tinha envenenado a minha cidade, muito antes de Kaimana nascer.
+  - *EN:* Kaimana’s Godmother had poisoned my city, long before Kaimana was born.
+-   → E assim como o fio do Grakh gigante se desprendia do seu criador, sentado na cadeira, o fio da Madrinha se apagava na direção daquela mulher de traços Nymae e Meré.
+  - *EN:* And just as the giant Grakh’s thread was coming loose from its maker, seated in his chair, the Godmother’s thread was going dark toward that woman with the features of Nymae and Meré.
+- **[conjuradora]** A conjuradora do vale. *(EN: The conjurer from the valley.)*
+-   → A Nymae do chicote de água, que um soldado de Redom partiu ao meio. Mas as nossas fontes já tinham parado para ela, mais de um século antes. E Kaimana tinha me dito, sem rir: “Quando ela passa, a água para.”
+  - *EN:* The Nymae with the whip of water, whom a soldier of Redom cut in half. But our fountains had already stopped for her, more than a century before. And Kaimana had told me, without laughing: “When she passes, the water stops.”
+-   → À mesa o rosto era outro, parecido, e me lembrava um pouco o de Kaimana também.
+  - *EN:* At the table the face was another, alike, and it reminded me a little of Kaimana’s as well.
+-   → A Madrinha de Kaimana tinha envenenado a minha cidade, muito antes de Kaimana nascer.
+  - *EN:* Kaimana’s Godmother had poisoned my city, long before Kaimana was born.
+-   → E assim como o fio do Grakh gigante se desprendia do seu criador, sentado na cadeira, o fio da Madrinha se apagava na direção daquela mulher de traços Nymae e Meré.
+  - *EN:* And just as the giant Grakh’s thread was coming loose from its maker, seated in his chair, the Godmother’s thread was going dark toward that woman with the features of Nymae and Meré.
 
 #### e05
 *imagem `mesa-figuras` · som de fundo `mesa` · efeito de tela `mesa` · 🎙 `e05-vontades` 🎙 `e05-brasa`*
 
-- Entendi de uma vez, ou apenas me lembrei. Aqueles seres eram a própria existência. Fui eu que levei esse saber ao meu povo, e fui eu que trouxe a nossa ruína, quando fomos juntos atrás de entender o que eles eram.
-  - *EN:* I understood all at once, or perhaps I only remembered. Those beings were existence itself. It was I who brought that knowledge to my people, and it was I who brought our ruin, when we went together after understanding what they were.
-- Naquela noite, os quatro tinham agido contra os Lúmae de uma só vez, descendo ao nosso mundo em formas de carne para apagar o meu povo, o único que conseguia olhar para aquela mesa.
-  - *EN:* That night, the four had acted against the Lúmae all at once, coming down into our world in forms of flesh to put out my people, the only ones who could look at that table.
-- Agora, olhando para ela outra vez, entendi o resto. Eles estavam em guerra entre si.
-  - *EN:* Now, looking at it again, I understood the rest. They were at war with one another.
+- Agora entendi de uma vez. Aqueles seres eram a própria existência. Fui eu que levei ao meu povo o saber de que eles existiam. Fomos juntos atrás de entender o que eles eram e, pouco tempo depois, vieram nos apagar.
+  - *EN:* Now I understood all at once. Those beings were existence itself. It was I who brought my people the knowledge that they were there. We went together after understanding what they were and, a short time later, they came to put us out.
+- Na noite do Apagar, os quatro tinham agido contra os Lúmae de uma só vez, descendo ao nosso mundo em formas de carne para exterminar o meu povo. Por quê? Por ver através do Véu? Por descobrir a verdade?
+  - *EN:* On the night of the Putting Out, the four had acted against the Lúmae all at once, coming down into our world in forms of flesh to exterminate my people. Why? For seeing through the Veil? For discovering the truth?
 - Busquei uma palavra para nomeá-los. As Quatro Vontades.
   - *EN:* I searched for a word to name them. The Four Wills.
 - A que tinha o rosto do meu povo virou o rosto para mim. Os olhos dela se abriram em alarme. E eu voltei a mim, ao meu corpo, que parecia queimar de dentro para fora.
@@ -2106,8 +2175,8 @@ Crie (ou reaproveite) estas referências antes das imagens. Cada uma numa imagem
 | `e02-luz` | e02, 3º parágrafo | The light rose all at once, all of it, and the valley turned gold out to the dunes. | Libertação. Mais aberto, mais alto. |
 | `e03-mesa` | e03, 1º parágrafo | On the other side of existence there was no valley, no night, no body. There was a table. | Assombro. Muito baixo, lento. Silêncio antes de “There was a table.” |
 | `e03-borda` | e03, 4º parágrafo | I had come close to that table once, more than a century ago, and it was what killed my people. That is why they gave me the Title. No one is left alive who can pronounce it, but in the language of men it means He Who Saw the Truth. Now I was there again. | O título revelado. Amargo, quieto. |
-| `e05-vontades` | e05, 4º parágrafo | I searched for a word to name them. The Four Wills. | **O ápice do livro.** Devagar, quase reverente. Pausa longa antes de “The Four Wills”. |
-| `e05-brasa` | e05, 5º parágrafo | The one with the face of my people turned her face toward me. Her eyes went wide in alarm. And I came back to myself, to my body, which felt as if it were burning from the inside out. | Medo. Começa baixo e acelera; a última frase sem fôlego. |
+| `e05-vontades` | e05, 3º parágrafo | I searched for a word to name them. The Four Wills. | **O ápice do livro.** Devagar, quase reverente. Pausa longa antes de “The Four Wills”. |
+| `e05-brasa` | e05, 4º parágrafo | The one with the face of my people turned her face toward me. Her eyes went wide in alarm. And I came back to myself, to my body, which felt as if it were burning from the inside out. | Medo. Começa baixo e acelera; a última frase sem fôlego. |
 | `e06-respira` | e06, 1º parágrafo | Under my hands, Kronk’s chest rose. Fell. Rose. | Três tempos com pausa entre cada um. Alívio sem alegria ainda. |
 | `f01-zumbido` | f01, 1º parágrafo | I came to with a low hum at the back of my ears, which went away when I paid attention to it and came back when I stopped. | Rouco de quem voltou a si, irônico, cansado. [cough] curto antes. |
 | `f07-zumbido` | f07, 1º parágrafo | At the back of my ears, the hum came and went. | Final do capítulo, cansado, em paz incômoda. |
@@ -2133,3 +2202,83 @@ Crie (ou reaproveite) estas referências antes das imagens. Cada uma numa imagem
 ### v4.0 · Sons e voz
 - `sfx/moeda-ar.mp3`, `sfx/kaimana-ri.mp3`, `voz/a03d-mao.mp3`: enviados em 23/dez. Os dois primeiros tiveram o volume aumentado.
 - `sfx/onda.mp3`: enviado em 23/dez.
+
+### Os anos no mar (v4.2) · **prontas**
+
+| Arquivo | Ano | Ferramenta | Anexar |
+|---|---|---|---|
+| `ano-01.jpg` | 1º | GPT | `codex-tacets.jpg` |
+| `ano-03.jpg` | 3º | Flow, @Kaimana | `kaimana-perto.jpg` |
+| `ano-07.jpg` | 7º | Flow, @Aheryn | `barco-amanhecer.jpg`, `aheryn-ajoelhado.jpg` |
+| `ano-12.jpg` | 12º | GPT | `barco-amanhecer.jpg` |
+| `ano-16.jpg` | 16º | GPT | `navio-redom.jpg`, `barco-amanhecer.jpg` |
+| `ano-21.jpg` | 21º | GPT | `mar-noite-barco.jpg` |
+
+#### 1 · `ano-01` · os Tacets na beira
+*Aheryn acabou de fugir para o mar. Do barco, ele vê os Tacets parados na praia, virados para ele, durante uma semana.*
+
+> Photorealistic cinematic wide shot, 16:9. A desert beach at early dawn, overcast sky, cold grey-blue light, no sun visible. The camera is on the sea, 40 meters from the beach, 1 meter above the water, pointing at the beach. The lower third of the image is calm dark grey-blue water with small ripples. The middle band is a flat beach of pale sand. Behind the beach there are low sand dunes.
+> Twelve Tacets stand in one straight row on the wet sand at the edge of the water (use the attached image for their design: humanoid figures of dark bronze, 2 meters tall, slender, smooth oval heads with no eyes, no nose and no mouth, thin golden lines engraved across the bronze plates, round joints at the knees and elbows). All twelve stand upright and still, arms straight down at their sides, feet together, bodies and heads facing the camera. The space between one figure and the next is 1 meter. The row starts at the left edge of the frame and ends at the center of the frame. Many footprints in the sand behind them.
+> The right half of the image shows only empty beach, dunes, water and sky.
+> 35 mm lens, everything in focus, low contrast, muted colors: grey, blue, pale sand, dark bronze. No people, no boat, no weapons, no text.
+
+**Confira:** nenhum Tacet com rosto; ninguém andando; metade direita vazia.
+
+#### 2 · `ano-03` · a Meré ao lado do barco
+*A primeira vez que os dois se veem. Ela subiu para ver o que brilhava. Nenhum dos dois se mexe a noite toda. Ela ainda não sorri para ele.*
+
+> Photorealistic cinematic medium shot, 16:9. Open sea at night, no moon, clear sky with many stars, calm black water. The camera is inside a small wooden rowing boat, at the height of a seated man's eyes, pointing over the side of the boat at the water. The wooden edge of the boat crosses the bottom of the image from left to right; the wood is dark brown, old and wet.
+> In the lower left corner, one man's hand rests on the wooden edge (pale skin, long thin fingers, visible knuckles, brown cloth wrapped around the wrist). Thin branching lines under the skin of the hand emit warm golden light. Only the hand and wrist of the man are visible.
+> Kaimana (use @Kaimana: a sea woman who looks in her late twenties, pale skin with small freckles, long wet silver-grey hair combed back, pointed fin-shaped ears, completely black eyes) is in the water 1.5 meters from the boat, in the left half of the frame, one third of the way from the left edge. The water reaches her collarbones; only her head, neck and the top of her shoulders are above the water. Her face points at the glowing hand. Her eyes are wide open, her mouth is closed, her eyebrows are slightly raised, she is not smiling. She is not moving; the water around her has no splashes.
+> The golden light from the hand is the only warm light: it lights the front of her face and makes a short golden reflection on the water between her and the boat. Everything else is dark blue and black.
+> The right half of the image shows only dark water, the horizon and stars.
+> 50 mm lens, focus on Kaimana's face, stars slightly out of focus. No lamp, no fire, no other people, no text.
+
+**Confira:** ela séria e curiosa; nenhuma lâmpada ou chama; só a mão dele aparece.
+
+#### 3 · `ano-07` · a noite inteira aceso
+*Pela primeira vez desde que saiu da Pira, ele deixa a luz acesa do anoitecer ao amanhecer. Nada acontece.*
+
+> Photorealistic cinematic medium-wide shot, 16:9. Open sea at night, no moon, clear sky full of stars, flat calm water. The camera is outside the boat, 5 meters away, 1 meter above the water, looking at the side of the boat.
+> A small old wooden rowing boat (use the attached image for its design: dark brown weathered planks, 4 meters long, no mast, no sail) floats in the left half of the frame, seen from the side.
+> Aheryn (use @Aheryn: a slender older man, clean-shaven, pale skin, high cheekbones, long loose dark grey hair with silver strands reaching below the shoulders, worn dark brown linen clothes, barefoot) sits on the floor of the boat with his back against the stern, knees bent, both forearms resting on his knees, hands open. His head is tilted back and his face points up at the stars. His eyes are open, his mouth is closed, the muscles of his face are relaxed.
+> Thin branching lines under the skin of his forehead, cheeks, neck, chest and both hands emit steady warm golden light. This light shows the wooden planks around him and makes a golden vertical reflection on the water below the boat.
+> The right half of the image shows only dark water, the horizon and stars.
+> 40 mm lens, focus on Aheryn, deep blue and black colors with warm gold only on him, on the wood near him and on the water. The light comes only from his skin: no lamp, no candle, no fire. No other people, no text.
+
+**Confira:** ele sentado (deitado ficaria igual à imagem da página seguinte); a luz sai da pele.
+
+#### 4 · `ano-12` · a tempestade
+*A tempestade o joga de volta na costa. Ele passa dias escuro, deitado no barco. Nesta imagem não há luz dourada nenhuma.*
+
+> Photorealistic cinematic wide shot, 16:9. A storm at sea near a coast, late afternoon, very dark grey clouds covering the whole sky, heavy rain falling diagonally from left to right, strong wind.
+> A small old wooden rowing boat (use the attached image for its design: dark brown weathered planks, 4 meters long, no mast, no sail) is in the left half of the frame, one third of the way from the left edge, on the side of a wave 4 meters high. The boat is tilted 25 degrees, its front higher than its back. Water is splashing over its side. Inside the boat there is only a dark brown wet cloth covering the floor; no person is visible.
+> White foam on the tops of the waves. In the background, 100 meters behind the boat, a low coast of black rocks and grey sand, partly hidden by the rain, with waves breaking on the rocks.
+> The right half of the image shows only waves, rain and dark clouds.
+> The camera is 2 meters above the water, 15 meters from the boat. 35 mm lens, fast shutter, sharp water drops. Colors: dark grey, grey-green, white foam, dark brown wood. No golden light, no lamp, no lightning, no people, no other boats, no text.
+
+**Confira:** nenhuma luz dourada; dá para ver a costa atrás.
+
+#### 5 · `ano-16` · o primeiro navio de Redom
+*Longe, uma vela vermelha. Ele não esperava ver Redom naquela parte do mar.*
+
+> Photorealistic cinematic wide shot, 16:9. Open sea at dusk, 20 minutes after sunset. The sky is dark blue at the top and pale orange in a narrow band above the horizon. Calm sea with small waves.
+> The camera is inside a small wooden rowing boat, at the height of a seated man's eyes, pointing at the horizon. The front end of the boat is visible at the bottom left of the image (use the attached boat image: old dark brown weathered planks), with one wooden oar lying across it. No person is visible in the boat.
+> On the horizon, one third of the way from the left edge, one Redom war ship sails from left to right, seen from the side, 2 kilometers away (use the attached ship image for its design: long wooden galley, one large square red sail with a pale emblem of a vertical sword with two scales, one row of oars). The ship is small: its total length is 10 percent of the image width. The red sail is clearly visible against the orange band of the sky. There is only one ship.
+> The right half of the image shows only sea, horizon and sky.
+> 35 mm lens, everything in focus. Colors: dark blue, grey, pale orange, and the red sail as the only red object. No lamps on the ship, no people visible, no birds, no text.
+
+**Confira:** um navio só, pequeno, vela vermelha visível.
+
+#### 6 · `ano-21` · aceso no meio do mar
+*A última noite. Ele não controla mais os pensamentos, e a luz é a mais forte das seis imagens.*
+
+> Photorealistic cinematic very wide shot, 16:9. Open sea at night, no moon, sky full of stars, flat black water in every direction, no land. The camera is in the air, 12 meters above the water and 30 meters from the boat, pointing slightly down; the horizon is in the upper quarter of the image.
+> A small old wooden rowing boat (same boat as in the attached image) floats in the left half of the frame, one third of the way from the left edge. The boat length is 15 percent of the image width.
+> One slender man with long dark grey hair and dark brown clothes sits on the middle bench of the boat, back straight, hands on his knees, face pointing at the horizon. He is small in the image and his face has no visible detail. The skin of his face, neck, chest and hands emits very strong warm golden light.
+> The golden light covers the whole inside of the boat and a circle of water around it, 20 meters wide. In this circle the water is gold and each ripple is visible. Outside the circle the water is black. A long golden reflection goes from the boat to the bottom edge of the image.
+> The right half of the image shows only black water, the horizon and stars.
+> 28 mm lens, everything in focus. Colors: black, very dark blue, and gold only around the boat. The light comes only from the man's skin: no lamp, no candle, no fire, no beam of light. No other boats, no text.
+
+**Confira:** nenhum facho de luz nem fogo; o círculo dourado bem maior que o reflexo da `mar-noite-barco`.
+

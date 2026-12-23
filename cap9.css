@@ -227,3 +227,6 @@ body.ve-eclipse::after, body.ve-eclipse::before { opacity: .35; }
 .marca-mao { position: fixed; width: min(34vh, 200px); transform: translate(-50%, -50%) rotate(-8deg); color: #ffd98a; pointer-events: none; z-index: 60; filter: blur(2px) drop-shadow(0 0 16px rgba(255, 205, 110, .9)); opacity: 0; mix-blend-mode: screen; animation: marcaMao 6s ease-out both; }
 .marca-mao svg { width: 100%; display: block; }
 @keyframes marcaMao { 12% { opacity: .5; } 45% { opacity: .38; } 100% { opacity: 0; } }
+
+/* v4.2 · a figura da mesa sai de trás do painel (só no computador) */
+@media (min-width: 821px) and (min-height: 481px) { .bgl .img { margin-left: var(--dx, 0); } }
