@@ -34,3 +34,4 @@ Endereço previsto: https://marcelomartinsjorge.github.io/the4willschapter9/
 - Cenas vivas em `cenas9.js` + `cenas9.css` (peça separada): `vela` (a03, deitar), `apagar` (d03) e `respira` (antes da e06). Textos delas em `LIVRO.cenas`.
 - Textos aprovados: fins de conversa, contradições e vícios.
 - v4.7 (mesmo dia): imagens novas da cidade (`cena-cidade-acesa`, `-meio`, `-apagada`) na cena do Apagar.
+- v4.8 (mesmo dia): o verbete Apagar das Luzes mostra a mesma cidade da cena viva (`codex-apagar-luzes.jpg`).

@@ -1,4 +1,4 @@
-# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v4.7)
+# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v4.8)
 
 *23/dez/2026 · v4.4: os anos no mar e a mesa (ver §0.15). v4.1: Kaimana, Oyelu, o sinal da Madrinha e o fim das conversas (ver §0.13 e §0.14). 22/dez · v3.9: clareza, celular, os três jogos refeitos e o número 3 (ver §0.12). 14/dez · v3.6: interatividade com o Prompt Mestre v8 (ver §0.11). 3/dez · v3.5: os seus textos de a02, e01, f02, do codex Verthane e do campo, a nova `fio-2` e a imagem do Verthane (ver §0.10). v3.4: os seus ajustes de 3/dez e os pontos 1, 2, 3 e 5 do parecer da IA (ver §0.9). v3.3: as três dublagens refeitas (`b03-esperar`, `e02-pano`, `e03-borda`). v3.2: todas as mídias entregues integradas ao pacote. v3.1: conferida a voz do Aheryn contra a da Laura no Cap. VIII (ver §0.8). v3: refeita com a sua revisão do capítulo inteiro (ver §0.3). Antes: v2 (ajustes dos Caps. I, III e VI) e v1 (a partir do `CAP9_AHERYN_BRIEFING_E_ESTRUTURA_v3.md`, com o Cap. VIII e o Cap. V). Nada aqui é aprovado: é a versão para você validar o texto antes de gerar as mídias.*
 
@@ -1762,7 +1762,7 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 - Não comem, não bebem, não descansam e não entram em água funda. Desde o Apagar das Luzes, caçam Lúmae vivos e conjuradores muito fortes. Nenhum registro diz quem lhes dá as ordens.
   - *EN:* They neither eat, drink nor rest, and they do not enter deep water. Since the Putting Out of the Lights they hunt living Lúmae and very strong conjurers. No record says who gives them their orders.
 
-**Apagar das Luzes** · *O fim dos Lúmae* (imagem `codex-apagar.jpg`)
+**Apagar das Luzes** · *O fim dos Lúmae* (imagem `codex-apagar-luzes.jpg`)
 - O nome que se ensina às crianças de Redom para o fim dos Lúmae, há mais de um século. Vem da pele deles, que acendia quando pensavam: numa única noite, as luzes das cidades se apagaram.
   - *EN:* The name taught to Redom’s children for the end of the Lúmae, more than a century ago. It comes from their skin, which lit when they thought: in a single night, the lights of their cities went out.
 - A versão oficial diz que os Lúmae se destruíram pelo uso desenfreado da magia, e a proibição de toda magia em Redom se apoia nessa lição. Nenhum sobrevivente jamais testemunhou o contrário.

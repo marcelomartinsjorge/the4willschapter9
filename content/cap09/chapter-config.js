@@ -75,7 +75,7 @@ window.CHAPTER_CONFIG = {
     },
 
     apagar: {
-      image: 'assets/images/codex-apagar.jpg',
+      image: 'assets/images/codex-apagar-luzes.jpg',
       aliasesEn: ['Putting Out of the Lights', 'Putting Out'], aliasesPt: ['Apagar das Luzes', 'Apagar'],
       en: { title: 'The Putting Out of the Lights', eyebrow: 'The end of the Lúmae', pages: [
         ['The name taught to Redom’s children for the end of the Lúmae, more than a century ago. It comes from their skin, which lit when they thought: in a single night, the lights of their cities went out.'],
