@@ -1,4 +1,4 @@
-# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v4.4)
+# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v4.7)
 
 *23/dez/2026 · v4.4: os anos no mar e a mesa (ver §0.15). v4.1: Kaimana, Oyelu, o sinal da Madrinha e o fim das conversas (ver §0.13 e §0.14). 22/dez · v3.9: clareza, celular, os três jogos refeitos e o número 3 (ver §0.12). 14/dez · v3.6: interatividade com o Prompt Mestre v8 (ver §0.11). 3/dez · v3.5: os seus textos de a02, e01, f02, do codex Verthane e do campo, a nova `fio-2` e a imagem do Verthane (ver §0.10). v3.4: os seus ajustes de 3/dez e os pontos 1, 2, 3 e 5 do parecer da IA (ver §0.9). v3.3: as três dublagens refeitas (`b03-esperar`, `e02-pano`, `e03-borda`). v3.2: todas as mídias entregues integradas ao pacote. v3.1: conferida a voz do Aheryn contra a da Laura no Cap. VIII (ver §0.8). v3: refeita com a sua revisão do capítulo inteiro (ver §0.3). Antes: v2 (ajustes dos Caps. I, III e VI) e v1 (a partir do `CAP9_AHERYN_BRIEFING_E_ESTRUTURA_v3.md`, com o Cap. VIII e o Cap. V). Nada aqui é aprovado: é a versão para você validar o texto antes de gerar as mídias.*
 
@@ -211,6 +211,12 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 - **A Madrinha:** Aheryn entende que a Madrinha de Kaimana envenenou a cidade dele, muito antes de Kaimana nascer (as Merés não vivem séculos; os Lúmae, sim).
 - **v4.3:** o riso da criatura do vale é comparado ao da noite do Apagar, e não ao da Vontade, que está desacordada; saiu o segredo entre Aheryn e Kaimana.
 - **v4.4:** textos da mesa revistos pelo Marcelo. O pensamento "Golpes limpos." só sobe para quem jogou o Cap. V. Na terceira cadeira saiu a resposta "Está dormindo.". A conjuradora foi partida ao meio por um soldado de Redom (Varr, no Cap. VIII). Os fios do Maior e da Madrinha se apagam na direção de quem os criou. No fim da visão saiu "Eles estavam em guerra entre si.".
+- **v4.5 (24/12):** só capa, instrução, idioma dos rótulos, deslizar e teclado. Nenhum texto da história mudou.
+- **v4.6 (24/12):** textos aprovados (fins de conversa, contradições, vícios) e três cenas vivas:
+  - **Debaixo da vela** (`a03`, se ele se deita): "Desça o dedo e apague cada linha" *(EN: Slide your finger down and put out each line)*. O navio cobre o céu, a tela escurece e só se ouve o canto passar. Imagens `cena-barco-*`, som `sfx/remadores-canto`.
+  - **A noite do Apagar** (`d03`, 3º parágrafo): "Segure para ficar escondido" *(EN: Hold to stay hidden)*. A cidade se apaga de dentro para fora, e o zumbido vai junto. Imagens `cena-cidade-*`; a voz `d03-crista` foi dividida em `-a` e `-b`, sem regravar.
+  - **v4.7:** a cidade é a imagem nova do Marcelo (`cena-cidade-acesa` e `cena-cidade-apagada`); `cena-cidade-meio` é a acesa com as luzes apagadas por código, para a onda encaixar prédio a prédio.
+  - **A primeira respiração** (antes de `e06`): "Pouse o dedo no peito dele" *(EN: Rest your finger on his chest)*. Imagem `cena-kronk-frio`.
 
 ---
 
@@ -241,8 +247,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 *Abertura jogável: cada toque em “Mais um ano” acende a Luz um pouco (vai até 70).*
 - O primeiro ano. Os Tacets ficaram uma semana na beira, de frente para o barco. Nunca entendi como pensam, nem se pensam: o meu povo os fez sem imaginação, só com o dever de obedecer. Não sei a quem obedeciam naquela praia, nem o que decidiram sozinhos, mas na segunda semana voltaram pelo caminho por onde tínhamos vindo. Deixei os pensamentos soltos por um instante, e um dedo acendeu. Nada aconteceu.
   - *EN:* The first year. The Tacets stood a week at the edge, facing the boat. I never understood how they think, or whether they think: my people made them without imagination, with nothing but the duty to obey. I do not know whom they were obeying on that beach, or what they decided on their own, but in the second week they went back the way we had come. I let my thoughts loose for a moment, and one finger lit. Nothing happened.
-- O terceiro ano. Uma Meré subiu ao lado do barco para ver o que brilhava. As Merés, como os Verthane, estão entre os povos que eu menos conheci em mais de um século de vida. Tive vontade de estudá-la, de conversar com ela, e mesmo assim fiquei a noite toda imóvel. Ela também.
-  - *EN:* The third year. A Meré came up beside the boat to see what was shining. The Merés, like the Verthane, are among the peoples I have known least in more than a century of life. I wanted to study her, to talk to her, and even so I stayed still all night. So did she.
+- O terceiro ano. Uma Meré subiu ao lado do barco para ver o que brilhava. As Merés, como os Verthane, estão entre os povos que eu menos conheci. Tive vontade de estudá-la, de conversar com ela, e mesmo assim fiquei a noite toda imóvel. Ela também.
+  - *EN:* The third year. A Meré came up beside the boat to see what was shining. The Merés, like the Verthane, are among the peoples I have known least. I wanted to study her, to talk to her, and even so I stayed still all night. So did she.
 - O sétimo ano. Deixei a cabeça trabalhar do anoitecer ao amanhecer, e a luz ficou acesa a noite inteira, a primeira noite assim desde a minha partida da Pira. Nada aconteceu.
   - *EN:* The seventh year. I let my head work from dusk to dawn, and the light stayed on the whole night, the first night like that since I left the Pyre. Nothing happened.
 - *(este ano a Luz cai antes de subir)* O décimo segundo ano. Uma tempestade me jogou de volta na costa. Passei dias escuro, deitado no barco, até a maré me levar de volta para o meio do mar.
@@ -266,8 +272,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 
 - Lúmae não dormem. Ficamos quietos de olhos abertos, descansando a cabeça, sem pensar em nada. Ainda digo ficamos. Gosto de pensar que talvez eu não seja o último.
   - *EN:* Lúmae do not sleep. We lie still with our eyes open, resting the mind, thinking of nothing. I still say we. I like to think I may not be the last.
-- Foi assim que o sol me acordou, se é que se pode dizer isso. A luz dele no meu rosto trouxe de volta os pensamentos, os pensamentos acenderam a minha luz, e com ela me lembrei da linha de pesca amarrada no dedão do pé.
-  - *EN:* That is how the sun woke me, if it can be called that. Its light on my face brought back my thoughts, my thoughts brought back my own light, and with it I remembered the fishing line tied to my big toe.
+- Foi assim que o sol me acordou, se é que se pode dizer isso. A luz dele no meu rosto trouxe de volta os pensamentos, eles acenderam a minha, e com ela me lembrei da linha de pesca amarrada no dedão do pé.
+  - *EN:* That is how the sun woke me, if it can be called that. Its light on my face brought back my thoughts, they lit my own, and with it I remembered the fishing line tied to my big toe.
 - Os que vivem do mar dão nome aos barcos. O meu nunca teve. Talvez fosse hora de batizá-lo. Ou de sair do mar.
   - *EN:* Those who live off the sea name their boats. Mine never had one. Perhaps it was time to name it. Or to leave the sea.
 - Vinte e um anos de mar ensinam pouco, mas ensinam bem. Água parada de manhã quer dizer vento à tarde. O peixe que pula está fugindo de outro. E as Merés, quando querem alguma coisa, sobem pela popa, onde o barco é mais baixo.
@@ -288,8 +294,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 -   → Respirei devagar e soltei os pensamentos um a um, por um costume quase tão velho quanto o sal do mar. O rosto apagou. As mãos ficaram acesas. Para uma Meré, as mãos bastam.
   - *EN:* I breathed slowly and let my thoughts go one by one, from a habit almost as old as the salt of the sea. My face went dark. The hands stayed lit. For a Meré, the hands are enough.
 - **[deixar]** Deixar aceso. Ela gosta. *(EN: Leave it lit. She likes it.)* · _tom ternura · Luz +2_
--   → Deixei aceso. Ela gostava, e eu gostava que alguém gostasse.
-  - *EN:* I left it lit. She liked it, and I liked that someone did.
+-   → E eu gostava que alguém gostasse.
+  - *EN:* And I liked that someone did.
 - **[linha]** Recolher a linha primeiro. Não vou deixar o peixe sofrendo. *(EN: Pull in the line first. I will not leave the fish suffering.)* · _tom ironia_
 -   → Recolhi a linha. Não havia peixe nela. Havia uma Meré esperando, com os braços cruzados na borda, e, para minha surpresa, eu não me assustei.
   - *EN:* I pulled in the line. There was no fish on it. There was a Meré waiting, her arms crossed on the gunwale, and, to my surprise, I was not startled.
@@ -481,8 +487,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 -   → Apaguei da testa para baixo, uma linha de cada vez, como fiz todos os dias durante um século antes do mar. Deitado, ouvi o navio passar pelo casco, o canto, e depois só a água. Quando me levantei, o mar continuava do mesmo tamanho, e eu me sentia menor.
   - *EN:* I put it out from the forehead down, one line at a time, as I did every day for a century before the sea. Lying there, I heard the ship pass through the hull, the singing, and then only the water. When I got up, the sea was the same size as before, and I felt smaller.
 - **[ficar]** Ficar sentado, aceso, e deixar que olhem. *(EN: Stay sitting, lit, and let them look.)* · _tom ironia · Luz +3 · aviso: “Redom viu o barco.” · flag navio_viu_
--   → Fiquei onde estava. Um homem no convés me apontou para outro, e o outro me olhou com atenção, me medindo.
-  - *EN:* I stayed where I was. A man on deck pointed me out to another, and the other looked at me closely, sizing me up.
+-   → Um homem no convés me apontou para outro, e o outro me olhou com atenção, me medindo.
+  - *EN:* A man on deck pointed me out to another, and the other looked at me closely, sizing me up.
 
 #### a03b · diálogo
 *imagem `navio-besta` · som de fundo `mar`*
@@ -527,10 +533,10 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 - *(só se: (st) => st.escolhas.besta !== 'magia')* A seta atravessou a tábua entre os meus joelhos, e a água começou a entrar. Ele já armava a segunda. Olhei em volta. Só havia mar.
   - *EN:* The bolt went through the plank between my knees, and water began to come in. He was already loading the second. I looked around. There was only sea.
 - *(varia conforme o estado; uma das versões abaixo)*
-- ↳ Pedi o frio, muito mais do que cabe num punho. O gelo subiu pelos remos e prendeu todos no mesmo lugar. O homem olhou para os remos, depois para mim.
-  - *EN:* I asked for the cold, far more than fits in a fist. The ice climbed the oars and held them all where they were. The man looked at the oars, then at me.
-- ↳ Pus a mão na água e pedi o frio, muito mais do que cabe num punho. O gelo subiu pelos remos e prendeu todos no mesmo lugar. O homem olhou para os remos, depois para mim.
-  - *EN:* I put my hand in the water and asked for the cold, far more than fits in a fist. The ice climbed the oars and held them all where they were. The man looked at the oars, then at me.
+- ↳ Pedi o frio, muito mais do que cabe num punho. O gelo subiu pelos remos e prendeu todos no mesmo lugar. O homem largou a besta para puxar um remo, e o remo não veio.
+  - *EN:* I asked for the cold, far more than fits in a fist. The ice climbed the oars and held them all where they were. The man dropped the crossbow to pull at an oar, and the oar did not come.
+- ↳ Pus a mão na água e pedi o frio, muito mais do que cabe num punho. O gelo subiu pelos remos e prendeu todos no mesmo lugar. O homem largou a besta para puxar um remo, e o remo não veio.
+  - *EN:* I put my hand in the water and asked for the cold, far more than fits in a fist. The ice climbed the oars and held them all where they were. The man dropped the crossbow to pull at an oar, and the oar did not come.
 - — Conjurador! — gritou alguém. Eu já estava remando, aceso da testa às mãos.
   - *EN:* — Conjurer! — someone shouted. I was already rowing, lit from forehead to hands.
 - Era sinal de que o mar estava deixando de ser grande o bastante.
@@ -667,8 +673,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 **Diálogo · rodada oyelu3**
 - — Outra coisa. Uns garimpeiros viram homens de bronze nas dunas do poente. Centenas. Andam sem parar e sem beber.
   - *EN:* — One more thing. Some prospectors saw men of bronze in the western dunes. Hundreds. They walk without stopping and without drinking.
-- Ela olhou para um lado, depois para o outro, antes de continuar.
-  - *EN:* She looked to one side, then the other, before she went on.
+- Ela esperou o freguês do lado se afastar antes de continuar.
+  - *EN:* She waited for the customer beside us to move off before she went on.
 - — Disseram que não parecem vivos. Que são feitos de pedra mesmo. Não é armadura.
   - *EN:* — They said they do not look alive. That they are made of stone, truly. It is not armour.
 - **[lado]** “Para que lado eles andam?” *(EN: “Which way are they walking?”)* · _tom curiosidade · a luz trai (sobe sozinha)_
@@ -678,8 +684,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 -   → — Nunca ouvi falar de coisa assim. — Disse, pensativa, e completou: — Quem não bebe não compra.
   - *EN:* — I never heard of such a thing. — She said it thoughtfully, and added: — Whoever does not drink does not buy.
 - **[cala]** *(Silêncio)* · _tom frieza · a luz trai (sobe sozinha)_
--   → Não respondi. Ela olhou para longe, como se procurasse os homens de bronze, e não disse mais nada.
-  - *EN:* I did not answer. She looked into the distance, as if searching for the men of bronze, and said nothing more.
+-   → Ela olhou para longe, como se procurasse os homens de bronze, e não disse mais nada.
+  - *EN:* She looked into the distance, as if searching for the men of bronze, and said nothing more.
 
 *Depois:*
 - Juntei os odres e a carne. Oyelu já gritava o preço da água para outro.
@@ -731,8 +737,10 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 -   → Ela pendurou o odre no meu ombro sem dizer mais nada.
   - *EN:* She hung the skin on my shoulder without another word.
 - **[agua]** Água. *(EN: Water.)* · _tom frieza · Luz +2_
--   → Ela encheu de água até a boca.
-  - *EN:* She filled it with water to the brim.
+-   → Ela encheu de água até a boca e amarrou com dois nós.
+  - *EN:* She filled it with water to the brim and tied it with two knots.
+-   → — Um você abre na ida — disse, e foi atender outro.
+  - *EN:* — One you open on the way out — she said, and went to serve someone else.
 
 #### b05 · escolha
 *imagem `estrada-picos` · som de fundo `deserto`*
@@ -744,11 +752,11 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 
 **Escolha · A pedra:** *(EN: The stone:)*
 - **[pano]** Tocar {P1} por cima do pano. *(EN: Touch {P1} through the cloth.)* · _tom frieza_
--   → Toquei nela por cima do pano antes de sair.
-  - *EN:* I touched it through the cloth before leaving.
+-   → Continuava ali. Saí mais tranquilo do que uma pedra justifica.
+  - *EN:* It was still there. I left easier in my mind than a stone gives cause for.
 - **[mao]** Levar {P1} na mão. *(EN: Carry {P1} in my hand.)* · _tom ternura_
--   → Tirei-a do pano e a levei na mão pelo caminho.
-  - *EN:* I took it out of the cloth and carried it in my hand along the way.
+-   → Passei-a de uma mão para a outra até o sol baixar, e depois a guardei no bolso, sem o pano.
+  - *EN:* I passed it from one hand to the other until the sun was low, and then put it in my pocket, without the cloth.
 
 ### PARTE III · O Compasso
 *EN: Part III · The Count*
@@ -806,11 +814,11 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 - **[descer]** Descer até a Pira e avisá-los. *(EN: Go down to the Pyre and warn them.)* · _tom ternura · flag tentou_descer_
 -   → Desci meia duna. Para que me ouvissem eu teria de chegar perto, e para chegar perto, de dia, entre dois exércitos e centenas de olhos de pedra, teria de ser outra coisa que não um Lúmae.
   - *EN:* I went halfway down the dune. For them to hear me I would have to get close, and to get close, by day, between two armies and hundreds of stone eyes, I would have to be something other than a Lúmae.
--   → Voltei para a crista. Foi a meia duna mais comprida que desci em um século.
-  - *EN:* I went back to the crest. It was the longest half a dune I had gone down in a century.
+-   → Voltei para a crista. Foi a meia duna mais comprida que já desci.
+  - *EN:* I went back to the crest. It was the longest half a dune I have ever gone down.
 - **[ficar]** Ficar e olhar. *(EN: Stay and watch.)* · _tom frieza_
--   → Fiquei. É o que eu sei fazer melhor: estar longe e ver.
-  - *EN:* I stayed. It is what I do best: be far away and see.
+-   → É o que eu sei fazer melhor: estar longe e ver.
+  - *EN:* It is what I do best: be far away and see.
 
 ### PARTE IV · A Boca Seca Bebe
 *EN: Part IV · The Dry Mouth Drinks*
@@ -861,8 +869,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* I looked up, and the day was turning to night in an eclipse.
 - Eu não estava pronto. Não tinha havido noites sem lua, nem sinal nenhum no céu. No último eclipse que vi, uma criança Grakh nasceu logo depois, debaixo das minhas mãos.
   - *EN:* I was not ready. There had been no moonless nights, no sign at all in the sky. At the last eclipse I saw, a Grakh child was born soon after, under my hands.
-- Lá embaixo, no escuro, alguma coisa apareceu entre os Grakh. Uma coisa daquele tamanho não surge do nada sem chamar atenção, e foi exatamente o que aconteceu. Daquela distância só vi que era grande demais para ser um deles, e que tudo em volta parou para olhar.
-  - *EN:* Down below, in the dark, something appeared among the Grakh. A thing that size does not come out of nowhere without anyone noticing, and that is exactly what happened. From that distance I saw only that it was too big to be one of them, and that everything around it stopped to look.
+- Lá embaixo, no escuro, alguma coisa apareceu entre os Grakh. Eu não a tinha visto chegar. Daquela distância só vi que era grande demais para ser um deles, e que tudo em volta parou para olhar.
+  - *EN:* Down below, in the dark, something appeared among the Grakh. I had not seen it arrive. From that distance I saw only that it was too big to be one of them, and that everything around it stopped to look.
 - Depois o sol voltou pela borda, e aquela criatura enorme estava caindo aos poucos, coberta por centenas de flechas.
   - *EN:* Then the sun came back around the edge, and that enormous creature was falling bit by bit, covered by hundreds of arrows.
 
@@ -926,8 +934,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 -   → — Redom vir. Pedra vir. Água vir. Maior vir. — Ela apontou o vale com a ponta da flecha. — Todo mundo morrer. Ikk ter medo.
   - *EN:* — Redom come. Stone come. Water come. Biggest come. — She pointed at the valley with the arrowhead. — Everyone die. Ikk have fear.
 - **[cala]** *(Silêncio)* · _tom frieza_
--   → Fiquei calado, e ela contou do mesmo jeito.
-  - *EN:* I kept quiet, and she told me anyway.
+-   → Ela esperou um pouco, e contou do mesmo jeito.
+  - *EN:* She waited a little, and told me anyway.
 -   → — Redom vir. Pedra vir. Água vir. Maior vir. — Ela apontou o vale com a ponta da flecha. — Todo mundo morrer. Ikk ter medo.
   - *EN:* — Redom come. Stone come. Water come. Biggest come. — She pointed at the valley with the arrowhead. — Everyone die. Ikk have fear.
 
@@ -988,11 +996,11 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 -   → Estalei a língua, duas vezes, baixo. O pequeno fechou a boca. Ficou me olhando, e depois estalou a língua de volta, uma vez só, como quem confere.
   - *EN:* I clicked my tongue, twice, softly. The little one closed his mouth. He kept looking at me, and then clicked his tongue back, just once, as if checking.
 - **[maos]** Mostrar as mãos abertas. *(EN: Show my open hands.)* · _tom frieza_
--   → Mostrei as mãos, abertas e vazias. Ele não fechou a boca, mas também não pulou em mim.
-  - *EN:* I showed him my hands, open and empty. He did not close his mouth, but he did not jump at me either.
+-   → Ele não fechou a boca, mas também não pulou em mim.
+  - *EN:* He did not close his mouth, but he did not jump at me either.
 - **[quieto]** *(Silêncio)* *(EN: Stay still and wait.)* · _tom curiosidade_
--   → Fiquei quieto. Ele rosnou mais um pouco e voltou a chorar, sem tirar os olhos de mim.
-  - *EN:* I stayed still. He growled a little longer and went back to crying, without taking his eyes off me.
+-   → Ele rosnou mais um pouco e voltou a chorar, sem tirar os olhos de mim.
+  - *EN:* He growled a little longer and went back to crying, without taking his eyes off me.
 
 ### PARTE V · Por Trás da Existência
 *EN: Part V · Behind Existence*
@@ -1010,8 +1018,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* The skin was still warm.
 - *(só se: (st) => (st.jogos.campo || {}).tempo === 2)* A pele já tinha esfriado, como a areia.
   - *EN:* The skin had already gone cold, like the sand.
-- O pequeno tinha recomeçado. Kronk. Kronk. Mais baixo, sem raiva e sem esperança, como quem bate na porta de uma casa vazia.
-  - *EN:* The little one had started again. Kronk. Kronk. Quieter, without anger and without hope, like someone knocking on the door of an empty house.
+- O pequeno tinha recomeçado. Kronk. Kronk. Mais baixo, sem raiva, como quem bate numa porta onde já não mora ninguém.
+  - *EN:* The little one had started again. Kronk. Kronk. Quieter, without anger, like someone knocking at a door where no one lives any more.
 - Ali eu vi um propósito: uma chance de deixar a minha existência vazia um pouco menos vazia.
   - *EN:* There I saw a purpose: a chance to make my empty existence a little less empty.
 - *(só se: (st) => temPedra(st) && pedraMao(st))* {P1} estava solta no meu bolso desde o caminho. Olhei para ela e a guardei no pano. Não era hora para pedras.
@@ -1197,8 +1205,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 
 - Agora entendi de uma vez. Aqueles seres eram a própria existência. Fui eu que levei ao meu povo o saber de que eles existiam. Fomos juntos atrás de entender o que eles eram e, pouco tempo depois, vieram nos apagar.
   - *EN:* Now I understood all at once. Those beings were existence itself. It was I who brought my people the knowledge that they were there. We went together after understanding what they were and, a short time later, they came to put us out.
-- Na noite do Apagar, os quatro tinham agido contra os Lúmae de uma só vez, descendo ao nosso mundo em formas de carne para exterminar o meu povo. Por quê? Por ver através do Véu? Por descobrir a verdade?
-  - *EN:* On the night of the Putting Out, the four had acted against the Lúmae all at once, coming down into our world in forms of flesh to exterminate my people. Why? For seeing through the Veil? For discovering the truth?
+- Na noite do Apagar, os quatro tinham agido contra os Lúmae de uma só vez, descendo ao nosso mundo em formas de carne para exterminar o meu povo. Por quê? Por ver o outro lado? Por descobrir a verdade?
+  - *EN:* On the night of the Putting Out, the four had acted against the Lúmae all at once, coming down into our world in forms of flesh to exterminate my people. Why? For seeing the other side? For discovering the truth?
 - Busquei uma palavra para nomeá-los. As Quatro Vontades.
   - *EN:* I searched for a word to name them. The Four Wills.
 - A que tinha o rosto do meu povo virou o rosto para mim. Os olhos dela se abriram em alarme. E eu voltei a mim, ao meu corpo, que parecia queimar de dentro para fora.
@@ -1221,8 +1229,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 
 **Escolha · A mão dele na minha:** *(EN: His hand in mine:)*
 - **[apertar]** Apertar a mão dele. *(EN: Squeeze his hand.)* · _tom ternura_
--   → Apertei. Os meus dedos nem davam a volta nos dele.
-  - *EN:* I squeezed. My fingers did not even reach around his.
+-   → Os meus dedos nem davam a volta nos dele.
+  - *EN:* My fingers did not even reach around his.
 -   → Depois disso, não me lembro de mais nada até o amanhecer.
   - *EN:* After that, I remember nothing until dawn.
 - **[deixar]** Deixar a mão onde ele a pôs. *(EN: Leave my hand where he put it.)* · _tom frieza_
@@ -1272,7 +1280,7 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* — DEAD OLD ONE COME ALIVE?
 
 **Diálogo · rodada k1**
-- **[nome]** “Meu nome é Aheryn.” *(EN: “My name is Aheryn.”)* · _tom ternura · aviso: “Kronk repetiu o nome, errado.” · flag disse_nome9_
+- **[nome]** “Meu nome é Aheryn.” *(EN: “My name is Aheryn.”)* · _tom ternura · aviso: “Kronk repetiu o nome.” · flag disse_nome9_
 -   → *(a resposta ao nome; o recado de Hessa depende do Cap. V)*
 -   → *(varia conforme o estado; uma das versões abaixo)*
 -   → ↳ — AHERYN. — Ele repetiu, mastigando. — HESSA DIZER ESSE SOM UMA VEZ. KRONK PEQUENO.
@@ -1349,8 +1357,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 - ↳ — KRONK MORRER. KRONK SABER. LÁ NÃO TER CHEIRO, NENHUM. KRONK SER BRASA. FOGO GRANDE, MAIOR QUE TUDO. KRONK DENTRO. — Franziu a testa. — VELHO PUXAR KRONK PARA FORA. VELHO VER O FOGO?
   - *EN:* — KRONK DIE. KRONK KNOW. THERE NOT HAVE SMELL, NONE. KRONK BE EMBER. BIG FIRE, BIGGER THAN EVERYTHING. KRONK INSIDE. — He frowned. — OLD ONE PULL KRONK OUT. OLD ONE SEE THE FIRE?
 - **[tudo]** Tentar explicar tudo o que vi à mesa. *(EN: Try to explain everything I saw at the table.)* · _tom curiosidade · aviso: “Kronk parou de mastigar.” · flag contou_tudo_
--   → Contei. A mesa, as quatro cadeiras, a que apagava, o homem da armadura, a mulher de escamas, e o maior de todos, que ria, de cujo peito descia um fio grosso até o dele.
-  - *EN:* I told him. The table, the four chairs, the one who put out, the man in armour, the woman with scales, and the biggest of them all, who laughed, from whose chest a thick thread came down to his.
+-   → Contei. A mesa, as quatro cadeiras, a que apagava, o homem da armadura, a mulher de escamas, e o maior de todos, de olhos apagados, de cujo peito descia um fio grosso até o dele.
+  - *EN:* I told him. The table, the four chairs, the one who put out, the man in armour, the woman with scales, and the biggest of them all, his eyes dark, from whose chest a thick thread came down to his.
 -   → Ele ouviu até o fim, com a carne parada na mão. Quando acabei, apontou para o lugar onde a coisa grande tinha caído na véspera. Ali agora só havia flechas e um resto de luz fraca na areia.
   - *EN:* He listened to the end, the meat forgotten in his hand. When I finished, he pointed at the place where the big thing had fallen the day before. Now there was only arrows there and a last of faint light in the sand.
 -   → — MAIOR?
@@ -1379,7 +1387,7 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* He wiped his mouth with the back of his hand and jutted his chin at me.
 - — VELHO SER QUEM?
   - *EN:* — OLD ONE BE WHO?
-- **[nome3]** “Aheryn.” *(EN: “Aheryn.”)* · _tom ternura · aviso: “Kronk repetiu o nome, errado.” · flag disse_nome9_
+- **[nome3]** “Aheryn.” *(EN: “Aheryn.”)* · _tom ternura · aviso: “Kronk repetiu o nome.” · flag disse_nome9_
 -   → *(a mesma resposta ao nome da rodada k1, com o recado de Hessa)*
 
 #### f03 · escolha
@@ -1394,15 +1402,17 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* Ikk came limping up to him, leaning on her bow, and punched him in the shoulder with all the strength she had.
 - ↳ — Kronk morrer e Kronk voltar? Ikk feliz.
   - *EN:* — Kronk die and Kronk come back? Ikk happy.
+- ↳ — KRONK VOLTAR. — Ele estendeu a ela o resto da carne. Ikk comeu ali mesmo, encostada nele.
+  - *EN:* — KRONK COME BACK. — He held out the rest of the meat to her. Ikk ate it right there, leaning on him.
 - ↳ Ikk ficou onde estava, atrás do muro, com as crias. Olhou para Kronk de pé e não baixou o arco de todo.
   - *EN:* Ikk stayed where she was, behind the wall, with the children. She looked at Kronk on his feet and did not lower her bow all the way.
 - *(varia conforme o estado; uma das versões abaixo)*
-- ↳ Tukk, o que eu tinha arrastado para fora da linha nas Goelas quando nós dois éramos menos velhos, agora com o toco do braço amarrado em couro, olhou para Kronk de pé, depois para mim, e disse, sem riso:
-  - *EN:* Tukk, whom I had dragged out of the line at the Gullets when the two of us were less old, now with the stump of his arm bound in leather, looked at Kronk on his feet, then at me, and said, without a laugh:
-- ↳ Tukk, o que eu tinha arrastado para fora da linha nas Goelas quando nós dois éramos menos velhos, agora de dreads grisalhos, olhou para Kronk de pé, depois para mim, e disse, sem riso:
-  - *EN:* Tukk, whom I had dragged out of the line at the Gullets when the two of us were less old, now grey in his dreadlocks, looked at Kronk on his feet, then at me, and said, without a laugh:
-- ↳ Um dos velhos, de dreads grisalhos e mãos cinzentas de cinza, olhou para Kronk de pé, depois para mim, e disse, sem riso:
-  - *EN:* One of the old ones, grey in his dreadlocks, his hands grey with ash, looked at Kronk on his feet, then at me, and said, without a laugh:
+- ↳ Tukk, o que eu tinha arrastado para fora da linha nas Goelas quando nós dois éramos menos velhos, agora com o toco do braço amarrado em couro, parou na frente de Kronk, e me disse, sem riso:
+  - *EN:* Tukk, whom I had dragged out of the line at the Gullets when the two of us were less old, now with the stump of his arm bound in leather, stopped in front of Kronk, and said to me, without a laugh:
+- ↳ Tukk, o que eu tinha arrastado para fora da linha nas Goelas quando nós dois éramos menos velhos, agora de dreads grisalhos, parou na frente de Kronk, e me disse, sem riso:
+  - *EN:* Tukk, whom I had dragged out of the line at the Gullets when the two of us were less old, now grey in his dreadlocks, stopped in front of Kronk, and said to me, without a laugh:
+- ↳ Um dos velhos, de dreads grisalhos e mãos cinzentas de cinza, parou na frente de Kronk, e me disse, sem riso:
+  - *EN:* One of the old ones, grey in his dreadlocks, his hands grey with ash, stopped in front of Kronk, and said to me, without a laugh:
 - — Dia ser comido. Maior nascer.
   - *EN:* — Day be eaten. Biggest be born.
 - *(só se: (st) => !tukk(st))* Depois soube que se chamava Rruk.
@@ -1422,8 +1432,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 -   → — KRONK SABER. — E voltou a mastigar.
   - *EN:* — KRONK KNOW. — And he went back to chewing.
 - **[calar]** *(Silêncio)* *(EN: Stay silent.)* · _tom frieza_
--   → Não disse nada. Ele esperou um pouco, depois foi buscar mais carne.
-  - *EN:* I said nothing. He waited a little, then went to fetch more meat.
+-   → Ele esperou um pouco, depois foi buscar mais carne.
+  - *EN:* He waited a little, then went to fetch more meat.
 
 #### f04 · diálogo
 *imagem `poco-grupo` · som de fundo `amanhecer`*
@@ -1432,8 +1442,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* Little was left of the Pyre: Ikk, who could not walk without support, half a dozen old ones, some twenty children, Kronk, and the little one who slept leaning against him.
 - — Redom voltar — disse Ikk. — Todo ano voltar.
   - *EN:* — Redom come back — said Ikk. — Every year come back.
-- Ela tinha razão. A fila curta que saiu do vale chegaria às Goelas, das Goelas a notícia chegaria à Capital, que mandaria outra coluna, porque é o que Redom faz todo ano.
-  - *EN:* She was right. The short line that left the valley would reach the Gullets, from the Gullets the news would reach the Capital, which would send another column, because that is what Redom does every year.
+- Ela tinha razão. A fila curta que saiu do vale chegaria às Goelas, das Goelas a notícia chegaria à Capital, e a Capital mandaria outra coluna.
+  - *EN:* She was right. The short line that left the valley would reach the Gullets, from the Gullets the news would reach the Capital, and the Capital would send another column.
 
 *Pensamento que sobe (segurar para seguir; se ninguém segurar, ele afunda) · 🎙 `p-gelo`:*
 - 💭 O Manto Branco.
@@ -1495,14 +1505,16 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* We left with the sun. Kronk carried the little one on his shoulder. Behind him came Ikk, limping, leaning on her bow, and behind her the old ones and the children.
 - *(só se: (st) => veioOnda(st) && kai(st) >= 4)* Na lua nova, Kaimana ia me procurar no meio do mar. Eu estava andando para o gelo.
   - *EN:* At the new moon, Kaimana would look for me out at sea. I was walking toward the ice.
+- *(só se: (st) => kai(st) >= 1 && !despediu(st))* Kaimana não chegou a me contar o que tinha dado na moeda. Espada ou rosto, eu já não ia estar no mar.
+  - *EN:* Kaimana never got to tell me how the coin had landed. Sword or face, I would no longer be at sea.
 
 **Escolha · No caminho do norte:** *(EN: On the road north:)*
 - **[apagar]** Esvaziar a cabeça e apagar, como sempre. *(EN: Empty my mind and go dark, as always.)* · _tom frieza · Luz vai a um valor fixo_
 -   → Segui com a cabeça limpa, vazia, e apaguei linha por linha. Não sei se ainda havia Tacets pelo caminho, depois de tantos destruídos no vale, mas é uma desconfiança que me convém manter.
   - *EN:* I walked on with my mind clear, empty, and put out line after line. I do not know whether there were still Tacets along the way, after so many were destroyed in the valley, but it is a suspicion worth keeping.
 - **[acesa]** Manter a cabeça ativa, atento. *(EN: Keep my mind active, alert.)* · _tom ternura · Luz +30_
--   → Deixei a cabeça trabalhar, e a luz veio com ela. As crias olhavam para os meus pulsos e depois umas para as outras. À noite, sentavam perto de mim por causa do frio. Diziam que era por causa do frio.
-  - *EN:* I let my mind work, and the light came with it. The children looked at my wrists and then at each other. At night they sat close to me because of the cold. They said it was because of the cold.
+-   → Deixei a cabeça trabalhar, e a luz veio com ela. As crias olhavam para os meus pulsos e depois umas para as outras. À noite, sentavam perto de mim. Diziam que era por causa do frio.
+  - *EN:* I let my mind work, and the light came with it. The children looked at my wrists and then at each other. At night they sat close to me. They said it was because of the cold.
 - **[diario]** Escrever no diário. *(EN: Write in the diary.)* · _tom curiosidade · Luz +6 · só aparece se: (st) => !!c1(st).diario_
 -   → Escrevi de pé, com a pouca luz que eu tinha:
   - *EN:* I wrote it standing up, with what little light I had:
@@ -1575,8 +1587,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 -   (quando serve de prova) As pegadas dos Tacets passavam a um palmo da conjuradora, dos dois lados, e nenhuma pisou nela.
   - *EN:* The Tacets’ footprints passed a hand’s breadth from the conjurer, on both sides, and not one stepped on her.
 - **O monte de flechas** (x 78, y 47)
--   Eram centenas de flechas fincadas num monte que já não tinha forma. Por baixo delas, o mesmo resto de luz da lama da conjuradora ia desfazendo o que sobrava, e em mais de um século eu nunca tinha visto carne se desfazer assim.
-  - *EN:* There were hundreds of arrows stuck in a mound that no longer had a shape. Beneath them, the same last of light as in the conjurer’s mud was undoing whatever remained, and in more than a century I had never seen flesh come apart like that.
+-   Eram centenas de flechas fincadas num monte que já não tinha forma. Por baixo delas, o mesmo resto de luz da lama da conjuradora ia desfazendo o que sobrava, e eu nunca tinha visto carne se desfazer assim.
+  - *EN:* There were hundreds of arrows stuck in a mound that no longer had a shape. Beneath them, the same last of light as in the conjurer’s mud was undoing whatever remained, and I had never seen flesh come apart like that.
 -   (quando serve de prova) O monte de flechas se desfazia em luz, e aquilo não dizia nada sobre os Tacets.
   - *EN:* The mound of arrows was coming apart in light, and that said nothing about the Tacets.
 - **Um martelo de guerra** (x 9, y 31)
@@ -1671,10 +1683,10 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 - (fio da mesa) Um fio, apagado, desce até a lama do vale.
   - *EN:* One thread, gone dark, runs down to the mud of the valley.
 - (lampejo lampejo-madrinha) *(varia conforme o estado; uma das versões abaixo)*
-- (lampejo lampejo-madrinha) ↳ Na crista, a Nymae com o chicote de água caía na lama.
-  - *EN:* On the crest, the Nymae with the whip of water fell into the mud.
-- (lampejo lampejo-madrinha) ↳ No fundo do poço seco, a Nymae com o chicote de água caía na lama.
-  - *EN:* At the bottom of the dry well, the Nymae with the whip of water fell into the mud.
+- (lampejo lampejo-madrinha) ↳ Na crista, um soldado de Redom descia a espada na Nymae do chicote de água, e ela caía na lama.
+  - *EN:* On the crest, a soldier of Redom brought his sword down on the Nymae with the whip of water, and she fell into the mud.
+- (lampejo lampejo-madrinha) ↳ No fundo do poço seco, um soldado de Redom descia a espada na Nymae do chicote de água, e ela caía na lama.
+  - *EN:* At the bottom of the dry well, a soldier of Redom brought his sword down on the Nymae with the whip of water, and she fell into the mud.
 - (fio da mesa) E o mais grosso desce até a brasa do Kronk.
   - *EN:* And the thickest runs down to Kronk’s ember.
 - (lampejo lampejo-maior) No escuro do eclipse, uma criatura grande demais para ser Grakh ria, coberta de flechas.

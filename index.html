@@ -4,16 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Aheryn, the Other Side · The Four Wills</title>
-<meta name="description" content="Capítulo IX de As Quatro Vontades como livro interativo: Aheryn, o mar, o campo do Último Gole e o outro lado.">
+<meta name="description" content="Chapter IX of The Four Wills, an interactive book: Aheryn, the sea, the field of the Last Draught and the other side.">
 <meta name="theme-color" content="#150f0a">
 <meta property="og:title" content="Aheryn, the Other Side · The Four Wills">
 <meta property="og:image" content="assets/images/og-cover.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Spectral:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="livro.css?v=44">
-<link rel="stylesheet" href="content/cap09/tema.css?v=44">
-<link rel="stylesheet" href="cap9.css?v=44">
+<link rel="stylesheet" href="livro.css?v=47">
+<link rel="stylesheet" href="content/cap09/tema.css?v=47">
+<link rel="stylesheet" href="cap9.css?v=47">
+<link rel="stylesheet" href="cenas9.css?v=47">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧵</text></svg>">
 </head>
 <body data-zona="laje">
@@ -29,12 +30,12 @@
   <div class="tr">
     <div id="hudA">
       <div id="luz"><span class="lbl">Light</span><span class="bar"><i></i></span><span id="luzV">10</span></div>
-      <button id="cantil" class="ic cantil" disabled aria-label="Odre"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v3c-3 1.5-5 4.5-5 8.5C5 19 8 21 12 21s7-2 7-6.5c0-4-2-7-5-8.5V3"/></svg><i class="nivel"></i><span class="qt">4</span></button>
+      <button id="cantil" class="ic cantil" disabled aria-label="Wineskin"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v3c-3 1.5-5 4.5-5 8.5C5 19 8 21 12 21s7-2 7-6.5c0-4-2-7-5-8.5V3"/></svg><i class="nivel"></i><span class="qt">4</span></button>
       <p id="hudCap" hidden></p>
     </div>
     <button class="ic lang txt" aria-label="Ler em português">PT</button>
-    <button id="som" class="ic" aria-label="Som"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="w" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="x" d="M16 9l6 6M22 9l-6 6"/></svg></button>
-    <button id="menuReset" class="ic" aria-label="Recomeçar o capítulo" title="Recomeçar o capítulo"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg></button>
+    <button id="som" class="ic" aria-label="Sound"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="w" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="x" d="M16 9l6 6M22 9l-6 6"/></svg></button>
+    <button id="menuReset" class="ic" aria-label="Restart the chapter" title="Restart the chapter"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg></button>
   </div>
 </header>
 
@@ -73,11 +74,11 @@
       <div id="cxText"></div>
       <div class="cxnav"><button id="cxPrev">‹</button><span id="cxPg"></span><button id="cxNext">›</button></div>
     </div>
-    <button id="cxClose" class="ic" aria-label="Fechar">✕</button>
+    <button id="cxClose" class="ic" aria-label="Close">✕</button>
   </div>
 </section>
 
-<section id="cenaModal"><video id="cenaV" playsinline></video><button id="cenaClose" class="ic" aria-label="Fechar">✕</button></section>
+<section id="cenaModal"><video id="cenaV" playsinline></video><button id="cenaClose" class="ic" aria-label="Close">✕</button></section>
 
 <section id="resumo">
   <div class="rsin">
@@ -94,10 +95,11 @@
   </div>
 </section>
 
-<script src="content/cap09/chapter-config.js?v=44"></script>
-<script src="capitulo9.js?v=44"></script>
-<script src="jogos9.js?v=44"></script>
-<script>/* modo de teste: só com ?teste=1 */ if (/[?&]teste=1/.test(location.search)) { window.__TESTE9 = true; document.write('<link rel="stylesheet" href="teste9.css?v=44"><script src="teste9.js?v=44"><\/script>'); }</script>
-<script src="livro.js?v=44"></script>
+<script src="content/cap09/chapter-config.js?v=47"></script>
+<script src="capitulo9.js?v=47"></script>
+<script src="jogos9.js?v=47"></script>
+<script src="cenas9.js?v=47"></script>
+<script>/* modo de teste: só com ?teste=1 */ if (/[?&]teste=1/.test(location.search)) { window.__TESTE9 = true; document.write('<link rel="stylesheet" href="teste9.css?v=47"><script src="teste9.js?v=46"><\/script>'); }</script>
+<script src="livro.js?v=47"></script>
 </body>
 </html>

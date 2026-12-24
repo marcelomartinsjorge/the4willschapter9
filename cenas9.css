@@ -1,0 +1,39 @@
+/* Cap. IX · cenas vivas (v4.6) */
+#cena9 { position: fixed; inset: 0; z-index: 45; background: #02050b; overflow: hidden; opacity: 0; transition: opacity 1.1s; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; cursor: pointer; }
+#cena9.on { opacity: 1; } #cena9.sai { opacity: 0 !important; pointer-events: none; }
+#cena9 .c9-tela, #cena9 .c9-preto { position: absolute; inset: 0; }
+#cena9 .c9-preto { background: #000; opacity: 0; pointer-events: none; transition: opacity .7s; } #cena9 .c9-preto.cheio { opacity: 1; } #cena9 .c9-preto.lento { transition: opacity 2.4s; }
+#cena9 .c9-frase, #cena9 .c9-dica { position: absolute; left: 50%; transform: translateX(-50%); margin: 0; width: min(88vw, 34em); text-align: center; font-family: var(--serif, Georgia, serif); color: #f6ecdc; text-shadow: 0 2px 10px #000, 0 0 26px #000; pointer-events: none; opacity: 0; transition: opacity .9s; }
+#cena9 .c9-frase { bottom: calc(9vh + env(safe-area-inset-bottom, 0px)); font-size: clamp(18px, 1.7vw, 23px); line-height: 1.5; }
+#cena9 .c9-dica { bottom: calc(12vh + env(safe-area-inset-bottom, 0px)); font-style: italic; font-size: clamp(19px, 1.7vw, 23px); z-index: 3; }
+#cena9 .c9-frase.on, #cena9 .c9-dica.on { opacity: 1; }
+#cena9 .c9-pular { position: absolute; z-index: 5; right: 14px; top: calc(14px + env(safe-area-inset-top, 0px)); min-height: 40px; padding: 0 16px; font: 500 12px var(--sans, sans-serif); letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.86); background: rgba(5,10,18,.45); border: 1px solid rgba(255,255,255,.32); border-radius: 20px; cursor: pointer; }
+#cena9 .c9-pular:focus-visible { outline: 2px solid #ffd68c; outline-offset: 3px; }
+#cena9 .c9-dedo { position: absolute; left: 0; top: 0; width: 0; height: 0; pointer-events: none; opacity: 0; transition: opacity .35s; --r: 1; z-index: 2; } #cena9 .c9-dedo.on { opacity: .85; }
+#cena9 .c9-dedo::before { content: ''; position: absolute; width: 84px; height: 84px; left: -42px; top: -42px; border-radius: 50%; border: 2px solid rgba(255,214,140,.85); box-shadow: 0 0 26px rgba(255,190,90,.6), inset 0 0 18px rgba(255,190,90,.4); transform: scale(var(--r)); }
+/* a cidade */
+#cena9.apagar { background: linear-gradient(180deg, #081427 0%, #0a1830 42%, #04080f 74%); }
+#cena9 .c9-cidade { position: absolute; left: 50%; top: 50%; width: max(100vw, 178vh); aspect-ratio: 1672/941; transform: translate(-50%, -50%) scale(var(--z, 1)); }
+#cena9 .c9-cidade.fim { opacity: 0; transition: opacity 2.6s; pointer-events: none; } #cena9 .c9-cidade.fim.on { opacity: 1; }
+#cena9 .c9-veias { position: absolute; left: 0; right: 0; bottom: 0; height: 42%; background: url(assets/images/veias-noite.jpg) center / cover; mix-blend-mode: screen; opacity: 0; -webkit-mask-image: linear-gradient(0deg, #000 12%, transparent 92%); mask-image: linear-gradient(0deg, #000 12%, transparent 92%); }
+@media (orientation: portrait) { #cena9 .c9-cidade { width: 205vw; top: 41%; -webkit-mask-image: linear-gradient(180deg, transparent, #000 24%, #000 78%, transparent); mask-image: linear-gradient(180deg, transparent, #000 24%, #000 78%, transparent); } }
+/* o Kronk */
+#cena9.respira { background: #000; }
+#cena9 .c9-corpo { position: absolute; left: 50%; top: 50%; width: max(100vw, 179.2vh); aspect-ratio: 1920/1072; margin-left: calc(max(100vw, 179.2vh) * -.5); margin-top: calc(max(100vw, 179.2vh) * -.2792); transform-origin: 52% 55%; }
+#cena9 .c9-corpo .k, #cena9 .c9-corpo .k > div { position: absolute; inset: 0; background-size: 100% 100%; }
+#cena9 .c9-corpo .frio { background-image: url(assets/images/cena-kronk-frio.jpg); } #cena9 .c9-corpo .quente { background-image: url(assets/images/kronk-respira.jpg); opacity: 0; }
+#cena9 .c9-corpo .peito { transform-origin: 50% 46%; -webkit-mask-image: radial-gradient(ellipse 25% 38% at 51% 46%, #000 25%, transparent); mask-image: radial-gradient(ellipse 25% 38% at 51% 46%, #000 25%, transparent); will-change: transform; }
+/* o barco */
+#cena9 .c9-barco { position: absolute; inset: -3%; }
+#cena9 .c9-barco > div { position: absolute; left: 50%; top: 50%; width: max(106vw, 188.4vh); height: max(59.7vw, 106vh); margin-left: calc(max(106vw, 188.4vh) * -.5); margin-top: calc(max(59.7vw, 106vh) * -.5); background-size: 100% 100%; }
+#cena9 .c9-barco .ceu { background-image: url(assets/images/cena-barco-ceu.jpg); } #cena9 .c9-barco .navio { background-image: url(assets/images/cena-barco-navio.webp); will-change: transform; }
+#cena9 .c9-barco .sombra { background: linear-gradient(200deg, rgba(30,3,2,.6), rgba(10,4,4,.5) 60%, rgba(0,0,0,.4)); opacity: 0; }
+#cena9.pe .c9-barco .borda { left: 0; top: 0; width: 100%; height: 100%; margin: 0; background-size: 100% 100%; }
+#cena9.pe .c9-barco .navio { margin-left: calc(max(106vw, 188.4vh) * -.62); }
+#cena9 .c9-linhas { position: absolute; inset: 0; width: 100%; height: 100%; }
+#cena9 .c9-linhas path { fill: none; stroke: #ffd98f; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#cena9 .c9-linhas path.v0 { stroke-width: 3; } #cena9 .c9-linhas path.v1 { stroke-width: 2; }
+#cena9 .c9-linhas path.halo { stroke: rgba(255,160,50,.2); stroke-width: 9; }
+#cena9 .c9-linhas g { transition: opacity .9s; } #cena9 .c9-linhas g.off { opacity: 0; }
+@media (max-height: 480px) { #cena9 .c9-frase { bottom: 5vh; font-size: 16px; } #cena9 .c9-dica { bottom: 7vh; font-size: 17px; } }
+@media (prefers-reduced-motion: reduce) { #cena9 .c9-dedo::before { transform: none; } }

@@ -565,7 +565,11 @@ let cuesPend = [];
 const palavras = (el) => (el.textContent || '').trim().split(/\s+/).length;
 const msAte = (els, k) => { if (!els.length) return 900; if (k < 0) k = els.length + k; k = Math.max(0, Math.min(els.length - 1, k)); let w = 0; for (let i = 0; i < k; i++) w += palavras(els[i]); return (700 + (w / 3.3) * 1000) * (window.__LEITURA_K || 1); };
 // um item de sons pode também trocar o fundo no meio da página (atrás de um Continuar): { fundo: {...}, classe: 'x', p: n }
+// v4.6 · cenas vivas (cenas9.js): tocam uma vez só; quem volta à página não as vê de novo
+const temCena = (id) => !!(id && window.CENAS9 && !st.feitos['cv:' + id]);
+const cenaViva = (id) => { st.feitos['cv:' + id] = 1; salvar(); clearTimers(); A.stopNarr(); return window.CENAS9.abre(id, { A, L, tr, esc, falou: () => { window.__cenaFalou = true; } }); };
 const tocaItem = (it) => {
+  if (temCena(it.cena)) { const p = P[st.i]; cenaViva(it.cena).then((pulou) => { if (P[st.i] === p && A.ctx && A.on && it.voz) A.narrate(vozUrl(pulou || !it.depois ? it.voz : it.depois), null, true); }); return; }
   if (it.fundo) { setFundo(it.fundo); if (it.classe) { document.body.classList.add(it.classe); (render.cls = render.cls || []).push(it.classe); } }
   if (!A.ctx || !A.on) return; if (it.voz) A.narrate(vozUrl(it.voz), null, true); else if (it.fn) it.fn(A); else if (it.sfx) A.sfx(it.sfx, it.v != null ? it.v : .7); else if (it.s) A.once(it.s, it.v != null ? it.v : .7); };
 function agendaItens(itens, els, base = 0) {
@@ -677,6 +681,7 @@ function render(dir = 1) {
   }
   // a primeira página do capítulo em que dá para beber: o odre se apresenta (uma vez)
   if (p.bebe && st.cantil > 0 && !st.f._tutOdre) { st.f._tutOdre = true; later(() => { if (P[st.i] === p) mostraCoach(U('odreTut'), U('odreTutSub'), 7000); }, 2200); }
+  if (window.CENAS9 && L.cenas && temCena(L.cenas.quando[p.id])) window.CENAS9.prepara(L.cenas.quando[p.id]);
   btnPrev.disabled = idxVis(st.i, -1) < 0; btnPrev.textContent = U('voltar');
   btnNext.textContent = p.fim ? U('fim') : U('prox');
   st.feitos[p.id] = st.feitos[p.id] || 1; salvar();
@@ -772,7 +777,8 @@ function escolher(p, id) {
   box.classList.remove('sobPressao'); const tz = box.querySelector('.tenso'); tz && tz.remove();
   if (o.som) A.sfx(o.som, .7);
   aplicar(o); A.escolha(); registrar(e.id, id); salvar();
-  later(() => { appendParas(resultadoDe(o)); setNext(true); desenhaCantil(); }, 450);
+  const mostra = () => { appendParas(resultadoDe(o)); setNext(true); desenhaCantil(); };
+  if (temCena(o.cenaViva)) setTimeout(() => cenaViva(o.cenaViva).then(() => { if (P[st.i] === p) mostra(); }), 650); else later(mostra, 450);
   if (o.voz) fala(typeof o.voz === 'function' ? o.voz(st) : o.voz, o.vozAtraso || 900);
 }
 
@@ -882,12 +888,19 @@ function irProxima() {
   if (p && p.aoSair && !st.feitos['out:' + p.id]) { st.feitos['out:' + p.id] = 1; p.aoSair(st); }
   if (p && p.fim) return resumo();
   const j = idxVis(st.i, 1); if (j >= P.length) return resumo();
-  st.i = j; A.ctx && A.virar(); render(1);
+  const vai = () => { st.i = j; A.ctx && A.virar(); render(1); window.__cenaFalou = false; };
+  if (temCena(P[j].cenaViva)) { setNext(false); cenaViva(P[j].cenaViva).then(vai); return; }
+  vai();
 }
 function irAnterior() { const j = idxVis(st.i, -1); if (j < 0) return; st.i = j; A.ctx && A.virar(); render(-1); }
 btnNext.onclick = () => { if (!btnNext.disabled) irProxima(); };
 btnPrev.onclick = irAnterior;
+// quem chegou num botão pela tecla Tab o aciona com Enter ou Espaço, em vez de virar a página
+let porTab = false;
+addEventListener('keydown', (e) => { if (e.key === 'Tab') porTab = true; }, true); addEventListener('pointerdown', () => { porTab = false; }, true);
 addEventListener('keydown', (e) => {
+  if (porTab && (e.key === 'Enter' || e.key === ' ') && document.activeElement && document.activeElement.matches('button, a')) return;
+  if ($('#resumo').classList.contains('show') || document.body.classList.contains('cena-on')) return;
   if (document.body.classList.contains('mg-on') || !$('#cover').classList.contains('hide')) return;
   if ($('#codex').classList.contains('show')) { if (e.key === 'Escape') $('#codex').classList.remove('show'); return; }
   if (['ArrowRight', 'Enter', ' '].includes(e.key)) { e.preventDefault(); const pb = $('.portao-btn'); if (pb) pb.click(); else if (!btnNext.disabled) irProxima(); }
@@ -896,10 +909,12 @@ addEventListener('keydown', (e) => {
   else if (e.key === 'b' || e.key === 'B') { const c = $('#cantil'); c && !c.disabled && c.click(); }
 });
 let sx = null, sy = null;
-panel.addEventListener('touchstart', (e) => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
-panel.addEventListener('touchend', (e) => {
+// deslizar vale na tela toda, e não só em cima do texto
+const fechado = () => document.body.classList.contains('mg-on') || document.body.classList.contains('cena-on') || !$('#cover').classList.contains('hide') || ['#codex', '#resumo', '#cenaModal', '#intertitulo'].some((s) => { const x = $(s); return x && x.classList.contains('show'); });
+addEventListener('touchstart', (e) => { sx = null; if (e.touches.length > 1 || fechado()) return; sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+addEventListener('touchend', (e) => {
   if (sx == null) return; const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; sx = null;
-  if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.5) { if (dx < 0 && !btnNext.disabled) irProxima(); else if (dx > 0) irAnterior(); }
+  if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.5) { const pb = $('.portao-btn'); if (dx < 0 && pb) pb.click(); else if (dx < 0 && !btnNext.disabled) irProxima(); else if (dx > 0) irAnterior(); }
 });
 
 // ---------------------------------------------------------------- resumo final (estilo Telltale)
@@ -1005,7 +1020,8 @@ function aplicaIdioma() {
   document.documentElement.lang = LANG === 'pt' ? 'pt-BR' : 'en';
   document.querySelectorAll('.lang').forEach((b) => { b.textContent = LANG === 'pt' ? 'EN' : 'PT'; b.setAttribute('aria-label', LANG === 'pt' ? 'Read in English' : 'Ler em português'); });
   $('#cvEye').textContent = U('coverEye'); $('#cvSub').textContent = LANG === 'en' ? L.subtituloEn : L.subtitulo; $('#cvLede').textContent = U('coverLede');
-  $('#cvGo').textContent = salvo && salvo.i > 0 ? U('coverRestart') : U('coverGo'); $('#cvCont').textContent = U('coverCont'); $('#cvHint').textContent = U('coverHint');
+  $('#cvGo').textContent = salvo && salvo.i > 0 ? U('coverRestart') : U('coverGo'); $('#cvCont').textContent = U('coverCont'); $('#cvHint').textContent = U(matchMedia('(pointer: coarse)').matches ? 'coverHintToque' : 'coverHint');
+  [['#som', 'somA'], ['#menuReset', 'recomecarA'], ['#cxClose', 'fecharA'], ['#cenaClose', 'fecharA'], ['#cantil', 'odreA']].forEach(([s, k]) => { const b = $(s); if (b) b.setAttribute('aria-label', U(k)); }); $('#menuReset').title = U('recomecarA');
   $('.tl .cap').textContent = U('capN'); $('#rhead').textContent = `${L.titulo} · ${LANG === 'en' ? L.subtituloEn : L.subtitulo}`;
   $('#luz').title = U('luzTitle'); $('#luz .lbl').textContent = U('luz');
   $('#rsEye').textContent = U('fimCap'); $('#rsH').textContent = U('ficou'); $('#rsLuzL').textContent = U('luz'); $('#rsSuas').textContent = U('suas'); $('#rsReler').textContent = U('reler');

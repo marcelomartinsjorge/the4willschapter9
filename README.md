@@ -28,3 +28,9 @@ Endereço previsto: https://marcelomartinsjorge.github.io/the4willschapter9/
 - `fundo.dx`: no computador, empurra a figura para fora do painel.
 - v4.3 (mesmo dia): duas correções na mesa (`e04c`, o riso; `e04d`, o fecho).
 - v4.4 (mesmo dia): textos da mesa revistos pelo Marcelo (`e04a` a `e05`); `golpes` só sobe para quem jogou o Cap. V; `mesaC` com duas opções.
+- v4.5 (24/12): capa centralizada no Aheryn em todas as telas, instrução padrão das capas, inglês também nos rótulos e na descrição; deslizar vale na tela toda e aciona o Continuar; Enter e Espaço acionam o botão escolhido com Tab. Nenhum texto da história mudou.
+
+## v4.6 (24/12/2026)
+- Cenas vivas em `cenas9.js` + `cenas9.css` (peça separada): `vela` (a03, deitar), `apagar` (d03) e `respira` (antes da e06). Textos delas em `LIVRO.cenas`.
+- Textos aprovados: fins de conversa, contradições e vícios.
+- v4.7 (mesmo dia): imagens novas da cidade (`cena-cidade-acesa`, `-meio`, `-apagada`) na cena do Apagar.
