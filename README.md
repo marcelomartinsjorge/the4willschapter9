@@ -35,3 +35,9 @@ Endereço previsto: https://marcelomartinsjorge.github.io/the4willschapter9/
 - Textos aprovados: fins de conversa, contradições e vícios.
 - v4.7 (mesmo dia): imagens novas da cidade (`cena-cidade-acesa`, `-meio`, `-apagada`) na cena do Apagar.
 - v4.8 (mesmo dia): o verbete Apagar das Luzes mostra a mesma cidade da cena viva (`codex-apagar-luzes.jpg`).
+
+## v4.9 (25/12/2026)
+- Doze textos (fecho de renúncia e repetições). Nenhuma fala dublada mudou.
+- `campo` refeito em `jogos9.js`: ligar os mortos (erro gasta o sol) e seguir as pegadas no escuro. Imagem `campo-em-pe.jpg`; `fundo.imgPe` é a imagem própria do celular em pé (`livro.js`).
+- `compasso`: errar o lado volta uma duna; depois de três erros seguidos, não recua mais.
+- `corneta-redom` em `d01` (rota B). Oito mídias sem uso saíram.

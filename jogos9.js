@@ -1,10 +1,10 @@
 /* ==========================================================================
-   Capítulo IX · os três jogos, v3.9
+   Capítulo IX · os três jogos, v4.9
      COMPASSO · dos dois lados vem um som. Um tem três passos e um silêncio: são eles.
                 O outro é o eco das dunas, que enche o silêncio. Segurar é ouvir e
                 acender; quando os olhos de um deles brilham, é hora de soltar.
-     CAMPO    · o sol dá poucos olhares. Depois dele, cada olhar é com a própria luz,
-                e o tempo passa (o Kronk esfria: o último jogo fica mais duro).
+     CAMPO    · ligar cada morto a quem ele enfrentava (errar gasta o sol) e depois seguir as
+                pegadas dos Tacets com a própria luz. Chutar esfria o Kronk: o último jogo fica mais duro.
      FIO      · cinco momentos com cinco verbos: sustentar, repetir, ceder, seguir, puxar.
    Contrato: (root, ctx) => Promise com o resultado.
    ========================================================================== */
@@ -77,7 +77,7 @@ function compasso(root, c) {
     const PE = [[500, 582], [605, 577], [755, 565], [910, 548], [1040, 530], [1150, 518], [1270, 518], [1420, 532], [1500, 545]];
     const peEm = (x) => { for (let i = 1; i < PE.length; i++) if (x <= PE[i][0]) return lerp(PE[i - 1][1], PE[i][1], clamp((x - PE[i - 1][0]) / (PE[i][0] - PE[i - 1][0]), 0, 1)); return 545; };
     // ---- estado
-    let k = 0, Lz = clamp(st.luz / 100, 0, .3), clar = 0, t = 0, last = performance.now(), fim = false, lado = 'esq', muda = 0, passo = -1, proxPasso = .9, olho = null, sent = 4, camX = 0, treme = 0, parado = 0, parou = false, ondas = [], falou = '';
+    let seguidos = 0, k = 0, Lz = clamp(st.luz / 100, 0, .3), clar = 0, t = 0, last = performance.now(), fim = false, lado = 'esq', muda = 0, passo = -1, proxPasso = .9, olho = null, sent = 4, camX = 0, treme = 0, parado = 0, parou = false, ondas = [], falou = '';
     const pan = (l) => { if (!A.ctx || !A.ctx.createStereoPanner) return A.fx; const p = A.ctx.createStereoPanner(); p.pan.value = l === 'esq' ? -.85 : .85; p.connect(A.fx); return p; };
     const bate = (l, v, eco) => { if (!A.ctx || v < .04) return; const q = A.ctx.currentTime, o = A.ctx.createOscillator(), g = A.ctx.createGain(); o.type = 'sine'; o.frequency.setValueAtTime(eco ? 62 : 78, q); o.frequency.exponentialRampToValueAtTime(40, q + .2); g.gain.setValueAtTime(.0001, q); g.gain.exponentialRampToValueAtTime(.34 * v, q + (eco ? .03 : .01)); g.gain.exponentialRampToValueAtTime(.0001, q + (eco ? .34 : .22)); o.connect(g); g.connect(pan(l)); o.start(q); o.stop(q + .4); };
     const dizer = (tx, v) => { voz.textContent = tr(tx); voz.classList.remove('on'); void voz.offsetWidth; voz.classList.add('on'); if (v) c.narrate(v, true); };
@@ -86,7 +86,9 @@ function compasso(root, c) {
       if (falou.includes(k)) return; falou += k; if (k === 0) dizer(cfg.voz[0], 'cp-1'); else if (k === 1) dizer(cfg.voz[1], 'cp-2'); else if (k === 2) dizer(cfg.voz[2], 'cp-3'); };
     const escolhe = (l) => {
       if (muda || fim || PAUSA()) return; const ok = l === lado; ok ? res.certos++ : res.errados++; muda = t + (ok ? 1.5 : 3.2); olho = null; root.classList.add('muda');
-      dizer(ok ? cfg.certo : cfg.errado); prog[k].classList.toggle('certo', ok); A.tone(ok ? 523 : 196, .5, 'sine', .05); ok && A.tone(784, .6, 'sine', .03, .08); if (ok) k++;
+      dizer(ok ? cfg.certo : cfg.errado); prog[k].classList.toggle('certo', ok); A.tone(ok ? 523 : 196, .5, 'sine', .05); ok && A.tone(784, .6, 'sine', .03, .08);
+      // v4.9: seguir o eco leva uma duna para trás; depois de três erros seguidos, não recua mais
+      if (ok) { k++; seguidos = 0; } else if (++seguidos < 3 && k > 0) { k--; prog[k].classList.remove('certo'); }
     };
     Object.entries(bt).forEach(([l, b]) => b.addEventListener('pointerdown', (e) => { e.stopPropagation(); e.preventDefault(); escolhe(l); }));
     Object.entries(bt).forEach(([l, b]) => b.addEventListener('click', (e) => { e.stopPropagation(); if (e.detail === 0) escolhe(l); }));   // teclado e leitor de tela
@@ -147,60 +149,95 @@ function compasso(root, c) {
   });
 }
 
-// ================================================================== LER O CAMPO
+// ================================================================== LER O CAMPO · v4.9
+// Parte 1: ligar cada morto a quem ele enfrentava (errar gasta a luz do sol). Parte 2: seguir as pegadas dos Tacets com a própria luz.
+// Ler não custa nada. O que esfria o Kronk é chutar e sair do rastro.
 function campo(root, c) {
-  const { A, st, L, tr, esc } = c, cfg = L.jogos.campo, N = cfg, sol0 = (st.turvo || 0) >= 2 ? 3 : 4;
-  // a mesma ordem para o mesmo leitor
-  let sm = 7; for (const ch of String(st.sessao || 'x')) sm = (sm * 31 + ch.charCodeAt(0)) % 233280; const rnd = () => ((sm = (sm * 9301 + 49297) % 233280) / 233280);
-  const mistura = (a) => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+  const { A, st, L, tr, esc } = c, N = L.jogos.campo, sol0 = (st.turvo || 0) >= 2 ? 3 : 4, toque = TOQUE();
+  const IW = 1086, IH = 1448, ZOOM = { z: 1.7, x: 290, y: 100 };   // medidas da imagem campo-em-pe; o recorte da segunda parte
+  const PT = {}; N.pontos.forEach((p) => { PT[p.id] = { ...p, X: p.x / 100 * IW, Y: p.y / 100 * IH }; });
+  const MORTOS = ['bronze', 'costas', 'grakh', 'escudo'], CERTAS = ['bronze+escudo', 'costas+escudo', 'escudo+grakh'], TAC = ['bronze', 'costas'];
+  const par = (a, b) => [a, b].sort().join('+');
+  // o que o corpo responde quando a linha não é essa. Sem retorno: não era pergunta para os mortos, e não custa nada
+  const erro = (a, b) => { const p = [a, b], tem = (x) => p.includes(x), tac = p.some((x) => TAC.includes(x));
+    if (tem('costas') && tem('grakh')) return PT.grakh.lembra; if (tem('bronze') && tem('grakh')) return PT.bronze.lembra; if (tem('bronze') && tem('costas')) return PT.bronze.lembra;
+    if (tac && tem('conjuradora')) return N.comanda; if (tac && tem('maior')) return PT.maior.lembra; if (tac && tem('tendas')) return PT.tendas.lembra; return null; };
+  // ---- as pegadas: um caminho que se abre em volta de onde a conjuradora caiu, e se junta depois
+  const linha = (ps) => { const o = []; for (let i = 0; i < ps.length - 1; i++) { const p0 = ps[Math.max(0, i - 1)], p1 = ps[i], p2 = ps[i + 1], p3 = ps[Math.min(ps.length - 1, i + 2)], n = Math.max(2, Math.round(Math.hypot(p2[0] - p1[0], p2[1] - p1[1]) / 6));
+    for (let j = 0; j < n; j++) { const t = j / n, f = (k) => .5 * (2 * p1[k] + (p2[k] - p0[k]) * t + (2 * p0[k] - 5 * p1[k] + 4 * p2[k] - p3[k]) * t * t + (3 * p1[k] - p0[k] - 3 * p2[k] + p3[k]) * t * t * t); o.push([f(0), f(1)]); } } o.push(ps[ps.length - 1]); return o; };
+  const TR = { ida: linha([[366, 160], [388, 200], [414, 242], [446, 282]]), cima: linha([[446, 282], [518, 256], [605, 250], [700, 266], [786, 338]]), baixo: linha([[446, 282], [464, 346], [530, 396], [620, 410], [716, 392], [786, 338]]), volta: linha([[786, 338], [806, 384], [796, 436], [752, 488]]) };
+  const FALSAS = [linha([[400, 222], [352, 262], [300, 290]]), linha([[620, 410], [600, 470], [556, 540]]), linha([[802, 370], [850, 402], [892, 440]])];   // botas e pés descalços, de outra gente
   return new Promise((resolve) => {
-    root.classList.add('explorar', 'olhar', 'n4c');
-    root.innerHTML = `<div class="n4-cena"><div class="ex-caixa" style="background-image:url('assets/images/campo.jpg')"></div><div class="n4-noite"></div></div>
-      <div class="n4-lado-tx"><p class="n4-sol" aria-live="polite"></p><div class="ex-corpo"><p class="novo n4-dica">${esc(tr(N.dica))}</p></div><div class="ex-acoes"></div><div class="n4-lista"></div></div>`;
-    const caixa = root.querySelector('.ex-caixa'), corpo = root.querySelector('.ex-corpo'), acoes = root.querySelector('.ex-acoes'), lista = root.querySelector('.n4-lista'), solEl = root.querySelector('.n4-sol'), noite = root.querySelector('.n4-noite');
-    c.gesto(root, 'tocar');
-    const vistos = [], r = { lidas: 0, certas: 0, erros: 0, provas: 0, semProva: 0, vistos, daLuz: 0, tempo: 1 }; let sol = sol0, modo = 'sol', acabou = false;
-    const conta = () => { solEl.innerHTML = modo === 'sol' ? `<span>${esc(tr(N.sol))}</span>${'<i class="on"></i>'.repeat(sol)}${'<i></i>'.repeat(sol0 - sol)}` : `<span>${esc(tr(N.tua))}</span>`; noite.style.setProperty('--n', (modo === 'sol' ? (1 - sol / sol0) * .45 : .62).toFixed(2)); };
-    const mostra = (...tx) => { corpo.innerHTML = tx.filter(Boolean).map((x) => `<p class="novo">${c.linkify(tr(x))}</p>`).join(''); corpo.scrollTop = 0; root.querySelector('.n4-lado-tx').scrollTop = 0; };
-    const bts = {};
-    cfg.pontos.forEach((pt, i) => {
-      const s = document.createElement('button'); s.type = 'button'; s.className = 'ex-pt n4-pt'; s.dataset.id = pt.id; s.dataset.n = i + 1; s.style.left = pt.x + '%'; s.style.top = pt.y + '%'; s.setAttribute('aria-label', tr(pt.rotulo)); s.innerHTML = `<i>${i + 1}</i><span>${esc(tr(pt.rotulo))}</span>`; caixa.appendChild(s);
-      const b = document.createElement('button'); b.type = 'button'; b.className = 'n4-item'; b.dataset.id = pt.id; b.innerHTML = `<i>${i + 1}</i>${esc(tr(pt.rotulo))}`; lista.appendChild(b); bts[pt.id] = [s, b];
-      [s, b].forEach((x) => { x.onclick = (e) => { e.stopPropagation(); olha(pt); }; });
-    });
-    const olha = (pt) => {
-      if (vistos.includes(pt.id)) return mostra(pt.texto); if (acabou || modo === 'escolha') return;
-      vistos.push(pt.id); r.lidas++; bts[pt.id].forEach((x) => x.classList.add('visto')); A.tone(440, .4, 'sine', .03); A.tone(660, .5, 'sine', .02, .06);
-      if (modo === 'sol') { sol--; conta(); mostra(pt.texto); if (sol <= 0) return anoitece(); if (r.lidas >= 2) botoes([[N.basta, perguntas]]); }
-      else { r.daLuz++; c.mudaLuz(8); modo = 'escolha'; mostra(pt.texto, r.daLuz === 1 ? N.esfria : r.daLuz === 3 ? N.esfria2 : null); depoisDaLuz(); }
+    root.classList.add('n4v');
+    root.innerHTML = `<div class="nv-cena"><div class="nv-img"></div><div class="nv-noite"></div><canvas class="nv-cv"></canvas><p class="nv-sol" aria-hidden="true">${'<i></i>'.repeat(sol0)}</p></div>
+      <div class="nv-tx"><p class="nv-tut"></p><div class="nv-corpo" aria-live="polite"></div><div class="nv-acoes"></div></div>`;
+    const $ = (s) => root.querySelector(s), cena = $('.nv-cena'), img = $('.nv-img'), noite = $('.nv-noite'), cv = $('.nv-cv'), g = cv.getContext('2d'), tut = $('.nv-tut'), corpo = $('.nv-corpo'), acoes = $('.nv-acoes'), solEl = [...root.querySelectorAll('.nv-sol i')];
+    c.gesto(root, 'tocar'); let wl = null; acesa().then((x) => { wl = x; });
+    const vistos = [], r = { lidas: 0, certas: 0, erros: 0, saidas: 0, vistos, tempo: 1 }, feitas = []; let parte = 1, sel = null, ligando = false, de = null, fio = null, quebra = null, view = { z: 1, x: 0, y: 0 }, alvoV = { z: 1, x: 0, y: 0 }, w = 1, h = 1, k = 1, vivo = true, last = performance.now(), noiteV = 0, t = 0;
+    const mede = () => { const d = Math.min(devicePixelRatio || 1, toque ? 1.5 : 2); w = cena.clientWidth || 390; h = cena.clientHeight || 520; k = w / IW; cv.width = w * d; cv.height = h * d; g.setTransform(d, 0, 0, d, 0, 0); }; mede(); addEventListener('resize', mede);
+    const sx = (x) => (x - view.x) * view.z * k, sy = (y) => (y - view.y) * view.z * k, ix = (x) => x / (view.z * k) + view.x, iy = (y) => y / (view.z * k) + view.y;
+    const sol = () => Math.max(0, sol0 - r.erros);
+    const conta = () => { solEl.forEach((e, i) => e.classList.toggle('on', parte === 1 && i < sol())); alvoN = parte === 2 ? 1 : (1 - sol() / sol0) * .5; }; let alvoN = 0;
+    const mostra = (...tx) => { corpo.innerHTML = tx.filter(Boolean).map((x) => `<p class="novo">${c.linkify(tr(x))}</p>`).join(''); $('.nv-tx').scrollTop = 0; };
+    const botao = (x, f, cls) => { acoes.innerHTML = x ? `<button type="button" class="cta ghost ${cls || ''}">${esc(tr(x))}</button>` : ''; const b = acoes.querySelector('button'); if (b) b.onclick = (e) => { e.stopPropagation(); f(); }; };
+    // ---- os pontos: botões de verdade, para o teclado e o leitor de tela
+    const bts = {}; Object.values(PT).forEach((p) => { if (p.x == null || p.id === 'rastro') return; const b = document.createElement('button'); b.type = 'button'; b.className = 'nv-pt' + (MORTOS.includes(p.id) ? ' morto' : ''); b.dataset.id = p.id; b.style.left = p.x + '%'; b.style.top = p.y + '%'; b.setAttribute('aria-label', tr(p.rotulo)); b.innerHTML = '<i></i>'; b.onclick = (e) => { e.stopPropagation(); if (e.detail === 0) toca(p.id); }; cena.appendChild(b); bts[p.id] = b; });
+    const marca = () => Object.entries(bts).forEach(([id, b]) => { b.classList.toggle('sel', id === sel || id === de); b.classList.toggle('visto', vistos.includes(id)); b.classList.toggle('ligado', feitas.some((f) => f.split('+').includes(id))); b.classList.toggle('ajuda', parte === 1 && r.erros >= sol0 && feitas.length < CERTAS.length && (id === 'escudo' || CERTAS.some((f) => !feitas.includes(f) && f.split('+').includes(id)))); });
+    const le = (id) => { if (!vistos.includes(id)) { vistos.push(id); r.lidas++; } sel = id; A.tone(440, .4, 'sine', .03); A.tone(660, .5, 'sine', .02, .06); mostra(PT[id].texto); if (MORTOS.includes(id) && feitas.length < CERTAS.length) botao(N.ligar, () => { ligando = true; de = id; botao(null); marca(); }, 'nv-ligar'); else if (feitas.length < CERTAS.length) botao(null); marca(); };
+    const toca = (id) => { if (parte !== 1) return; if (ligando && de && id !== de) { const a = de; ligando = false; de = null; return liga(a, id); } ligando = false; de = null; le(id); };
+    const liga = (a, b) => {
+      if (parte !== 1 || a === b || feitas.length >= CERTAS.length) return; const q = par(a, b); sel = null;
+      if (feitas.includes(q)) { marca(); return; }
+      if (CERTAS.includes(q)) { feitas.push(q); A.tone(523, .5, 'sine', .05); A.tone(784, .8, 'sine', .03, .1); A.sfx('areia-bebe', .3); mostra(q === 'bronze+escudo' ? (a === 'escudo' ? PT.escudo.lembra : PT.bronze.lembra) : q === 'costas+escudo' ? PT.grakh.lembra : PT.grakh.texto); botao(null); c.registrar('campo_linha', q); if (feitas.length === CERTAS.length) poente(); return marca(); }
+      const e = erro(a, b); if (!e) { mostra(PT[MORTOS.includes(a) ? b : a].texto); return marca(); }
+      r.erros++; quebra = { a, b, t }; A.tone(196, .6, 'sine', .05); A.tone(147, .7, 'sine', .04, .1); mostra(e); botao(null); conta(); marca();
     };
-    const botoes = (l) => { acoes.innerHTML = l.map((x, i) => `<button type="button" class="cta ghost cm-op" data-i="${i}">${esc(tr(x[0]))}</button>`).join(''); acoes.querySelectorAll('button').forEach((b) => { b.onclick = (e) => { e.stopPropagation(); l[+b.dataset.i][1](); }; }); };
-    // o sol acabou: dá para parar, ou olhar mais com a própria luz (e o tempo passa)
-    const anoitece = () => { modo = 'escolha'; A.sfx('sol-volta', .3); corpo.insertAdjacentHTML('beforeend', `<p class="novo n4-fim">${esc(tr(cfg.fim))}</p>`); depoisDaLuz(); };
-    const depoisDaLuz = () => { const l = [[N.basta, perguntas]]; if (vistos.length < cfg.pontos.length) l.unshift([N.acender, () => { modo = 'luz'; conta(); acoes.innerHTML = ''; root.classList.add('luz-propria'); mostra(N.onde); }]); botoes(l); };
-    const perguntas = () => { if (acabou) return; acabou = true; modo = 'fim'; r.tempo = r.lidas <= 3 ? 0 : r.lidas <= 5 ? 1 : 2; conta(); root.classList.add('perguntas'); solEl.innerHTML = ''; lista.innerHTML = ''; cfg.pontos.forEach((pt) => { if (!vistos.includes(pt.id)) bts[pt.id][0].remove(); }); pergunta(0); };
-    const pergunta = (qi) => {
-      const q = cfg.perguntas[qi]; if (!q) return encerra(); let tentou = 0; const ops = mistura(q.opcoes); mostra(N.antes[qi]);
-      const des = (fora) => { acoes.innerHTML = `<p class="cm-q">${esc(tr(q.pergunta))}</p>` + ops.filter((o) => !fora.includes(o.id)).map((o) => `<button type="button" class="cta ghost cm-op" data-id="${o.id}">${esc(tr(o.t))}</button>`).join('');
-        acoes.querySelectorAll('.cm-op').forEach((b) => { b.onclick = (e) => { e.stopPropagation(); const id = b.dataset.id;
-          if (id === q.certa) { acoes.querySelectorAll('button').forEach((x) => { x.disabled = true; }); if (!tentou) r.certas++; A.tone(523, .5, 'sine', .05); A.tone(784, .7, 'sine', .03, .1); c.registrar('campo_' + q.id, tentou ? 'corrigiu' : 'certo'); return prova(q, qi); }
-          tentou++; r.erros++; A.tone(196, .6, 'sine', .05); const er = typeof q.errada === 'function' ? q.errada(id) : q.errada, contra = provas(q)[0];
-          corpo.innerHTML = `<p class="novo">${c.linkify(tr(er))}</p>` + (contra ? `<p class="novo cm-lembra">${esc(tr(contra.lembra))}</p>` : ''); des(fora.concat(id)); }; }); };
-      des([]);
+    const poente = () => { conta(); A.sfx('sol-volta', .3); corpo.insertAdjacentHTML('beforeend', `<p class="novo nv-fim">${esc(tr(N.fim))}</p>`); tut.textContent = ''; botao(N.acender, segunda); if (BOT()) setTimeout(segunda, 80); };
+    // ---- segunda parte
+    let luz = null, pos = { ida: 0, cima: 0, baixo: 0, volta: 0 }, fase = 'ida', fora = 0, avisou = false, armado = false, parada = 0, disse = {}, ult = null;
+    const segunda = () => { if (parte !== 1) return; parte = 2; alvoV = ZOOM; root.classList.add('noite'); c.mudaLuz(8); conta(); tut.textContent = tr(N.siga); mostra(N.onde); botao(null); sel = de = null; marca(); last = performance.now(); };
+    const fala = (id, x) => { if (disse[id]) return; disse[id] = 1; mostra(x); };
+    const passo = (x, y) => {   // a luz chegou em (x, y), em medidas da imagem
+      const TOL = toque ? 52 : 44, anda = (nome) => { const l = TR[nome]; let i = pos[nome], m = i; for (let j = i; j <= Math.min(l.length - 1, i + 9); j++) if (Math.hypot(l[j][0] - x, l[j][1] - y) < TOL) m = j; if (m > i) { pos[nome] = m; parada = 0; } return pos[nome] >= l.length - 1; };
+      if (fase === 'ida') { const f = anda('ida'); if (pos.ida > TR.ida.length * .3) fala('rastro', PT.rastro.texto); if (f) fase = 'volta-a'; }
+      if (fase === 'volta-a') { const a = anda('cima'), b = anda('baixo'); if (Math.max(pos.cima / TR.cima.length, pos.baixo / TR.baixo.length) > .35) fala('palmo', N.palmo); if (a || b) { pos.cima = TR.cima.length - 1; pos.baixo = TR.baixo.length - 1; fase = 'volta'; } }
+      if (fase === 'volta' && anda('volta')) fim();
     };
-    const provas = (q) => cfg.pontos.filter((pt) => vistos.includes(pt.id) && (q.provas || []).includes(pt.pista));
-    const prova = (q, qi) => {
-      const certa = q.opcoes.find((o) => o.id === q.certa).t, segue = () => botoes([[N.seguir, () => pergunta(qi + 1)]]);
-      if (!provas(q).length) { r.semProva++; corpo.innerHTML = `<p class="novo cm-ok">${esc(tr(certa))}</p><p class="novo cm-lembra">${esc(tr(cfg.semProva))}</p>`; return segue(); }
-      corpo.innerHTML = `<p class="novo cm-ok">${esc(tr(certa))}</p>`; const lidos = mistura(cfg.pontos.filter((pt) => vistos.includes(pt.id))); let errou = 0;
-      const des = (fora) => { acoes.innerHTML = `<p class="cm-q">${esc(tr(q.porque))}</p>` + lidos.filter((pt) => !fora.includes(pt.id)).map((pt) => `<button type="button" class="cta ghost cm-op cm-prova" data-id="${pt.id}">${esc(tr(pt.rotulo))}</button>`).join('') + `<button type="button" class="cta ghost cm-op cm-naosei" data-id="_">${esc(tr(cfg.naoSei))}</button>`;
-        acoes.querySelectorAll('.cm-op').forEach((b) => { b.onclick = (e) => { e.stopPropagation(); const id = b.dataset.id; if (id === '_') { r.semProva++; mostra(cfg.palpite); return segue(); }
-          const pt = cfg.pontos.find((x) => x.id === id); if ((q.provas || []).includes(pt.pista)) { if (!errou) r.provas++; A.tone(659, .5, 'sine', .04); mostra(pt.lembra); return segue(); } errou++; A.tone(220, .4, 'sine', .04); mostra(cfg.provaFraca); des(fora.concat(id)); }; }); };
-      des([]);
+    const perto = (x, y) => { let m = 1e9; for (const l of Object.values(TR)) for (const p of l) m = Math.min(m, Math.hypot(p[0] - x, p[1] - y)); return m; };
+    const fim = () => { if (parte === 3) return; parte = 3; luz = null; const p = r.erros + Math.floor(r.saidas / 2); r.tempo = Math.min(2, p); r.certas = p <= 1 ? 2 : p <= 3 ? 1 : 0; alvoV = { z: 1, x: 0, y: 0 }; alvoN = .5; root.classList.remove('noite'); root.classList.add('fecho'); tut.textContent = ''; A.tone(523, .7, 'sine', .05); A.tone(784, 1, 'sine', .03, .12); c.registrar('campo', `${r.erros}/${r.saidas}`); botao(N.seguir, encerra); if (BOT()) setTimeout(encerra, 80); };
+    let saiu = false; const encerra = () => { if (saiu) return; saiu = true; vivo = false; removeEventListener('resize', mede); removeEventListener('keydown', tecla); wl && wl.release && wl.release().catch(() => {}); resolve(r); };
+    // ---- o dedo e o mouse
+    const onde = (e) => { const b = cv.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top]; }, acha = (x, y, menos) => { let m = null, d = toque ? 58 : 52; Object.keys(bts).forEach((id) => { if (id === menos) return; const q = Math.hypot(PT[id].X * k - x, PT[id].Y * k - y); if (q < d) { d = q; m = id; } }); return m; };
+    let dedo = null, ini = null, moveu = false, andou = 0, ant = null; const alto = (e) => (e.pointerType === 'touch' ? Math.min(46, andou * .8) : 0);   // no toque, a luz nasce no dedo e sobe um pouco, para ele não tapar as pegadas
+    const leva = (e) => { const [x, y] = onde(e); if (ant) andou += Math.hypot(x - ant[0], y - ant[1]); ant = [x, y]; const a = [ix(x), iy(y - alto(e))], b = luz || a, n = Math.max(1, Math.ceil(Math.hypot(a[0] - b[0], a[1] - b[1]) / 8)); for (let i = 1; i <= n && parte === 2; i++) passo(b[0] + (a[0] - b[0]) * i / n, b[1] + (a[1] - b[1]) * i / n); if (parte === 2) luz = a; };
+    cena.addEventListener('pointerdown', (e) => { if (dedo != null || PAUSA() || parte === 3) return; e.preventDefault(); dedo = e.pointerId; try { cena.setPointerCapture(dedo); } catch (x) {} const [x, y] = onde(e); ini = [x, y]; moveu = false;
+      if (parte === 2) { luz = null; ant = null; andou = 0; armado = false; fora = 0; leva(e); return; } const id = acha(x, y); fio = id ? { de: id, x, y } : null; });
+    cena.addEventListener('pointermove', (e) => { if (e.pointerId !== dedo) return; const [x, y] = onde(e); if (parte === 2) return leva(e); if (Math.hypot(x - ini[0], y - ini[1]) > 14) moveu = true; if (fio) { fio.x = x; fio.y = y; if (moveu && de !== fio.de) { de = fio.de; ligando = false; marca(); } } });
+    const solta = (e) => { if (e.pointerId !== dedo) return; dedo = null; if (parte === 2) { ult = luz; luz = null; fora = 0; return; } const f = fio; fio = null; if (e.type === 'pointercancel' || parte !== 1) { de = null; return marca(); } if (!f) return; if (!moveu) return toca(f.de); de = null; const [x, y] = onde(e), b = acha(x, y, f.de); b ? liga(f.de, b) : marca(); };
+    cena.addEventListener('pointerup', solta); cena.addEventListener('pointercancel', solta);
+    let ramo = 'cima'; const tecla = (e) => { if (parte !== 2 || !/^(Enter| |Arrow)/.test(e.key) || (e.target.closest && e.target.closest('.nv-acoes button'))) return; e.preventDefault(); if (e.key === 'ArrowDown') ramo = 'baixo'; if (e.key === 'ArrowUp') ramo = 'cima'; const n = fase === 'volta-a' ? ramo : fase, l = TR[n], p = l[Math.min(l.length - 1, pos[n] + 3)]; luz = p.slice(); armado = false; passo(p[0], p[1]); }; addEventListener('keydown', tecla);
+    // ---- o desenho
+    const traco = (a, b, cor, lw, q0, q1) => { const x0 = sx(a.X), y0 = sy(a.Y), x1 = sx(b.X), y1 = sy(b.Y), mx = (x0 + x1) / 2 + (y1 - y0) * .14, my = (y0 + y1) / 2 - (x1 - x0) * .14; g.beginPath(); for (let i = 0; i <= 24; i++) { const q = lerp(q0, q1, i / 24), u = 1 - q, x = u * u * x0 + 2 * u * q * mx + q * q * x1, y = u * u * y0 + 2 * u * q * my + q * q * y1; i ? g.lineTo(x, y) : g.moveTo(x, y); } g.strokeStyle = cor; g.lineWidth = lw; g.lineCap = 'round'; g.stroke(); };
+    const pegada = (l, i, lado, tam, a, cor, borda, off) => { const p = l[i], q = l[Math.min(l.length - 1, i + 1)], o = l[Math.max(0, i - 1)], an = Math.atan2(q[1] - o[1], q[0] - o[0]), s = view.z * k; g.save(); g.translate(sx(p[0] - Math.sin(an) * lado * off), sy(p[1] + Math.cos(an) * lado * off * .7)); g.rotate(an); g.globalAlpha = a; g.fillStyle = cor; g.beginPath(); g.ellipse(0, 0, tam * s, tam * .5 * s, 0, 0, 7); g.fill(); if (borda) { g.strokeStyle = borda; g.lineWidth = 1; g.stroke(); } g.restore(); };
+    const desenha = () => {
+      g.clearRect(0, 0, w, h); const ox = -view.x * k * view.z, oy = -view.y * k * view.z; img.style.transform = `translate(${ox.toFixed(2)}px,${oy.toFixed(2)}px) scale(${view.z.toFixed(4)})`; noite.style.opacity = parte === 2 ? 0 : noiteV.toFixed(3);
+      if (parte >= 2) {
+        const alfa = (p, feito) => { if (parte === 3) return feito ? .85 : 0; if (luz) { const d = Math.hypot(p[0] - luz[0], p[1] - luz[1]); return Math.max(feito ? .3 : 0, clamp(1.25 - d / 95, 0, 1)); } return feito ? .3 : 0; };
+        if (parte === 2) { g.fillStyle = `rgba(5,6,16,${(.9 * noiteV).toFixed(3)})`; g.fillRect(0, 0, w, h); if (luz) { const x = sx(luz[0]), y = sy(luz[1]), R = 128 * k * view.z; g.globalCompositeOperation = 'destination-out'; const q = g.createRadialGradient(x, y, 0, x, y, R); q.addColorStop(0, 'rgba(0,0,0,.92)'); q.addColorStop(.5, 'rgba(0,0,0,.72)'); q.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = q; g.beginPath(); g.arc(x, y, R, 0, 7); g.fill(); g.globalCompositeOperation = 'lighter'; const q2 = g.createRadialGradient(x, y, 0, x, y, R * .8); q2.addColorStop(0, 'rgba(255,190,95,.3)'); q2.addColorStop(1, 'rgba(255,170,70,0)'); g.fillStyle = q2; g.beginPath(); g.arc(x, y, R * .8, 0, 7); g.fill(); g.globalCompositeOperation = 'source-over'; } 
+          FALSAS.forEach((l) => { for (let i = 2; i < l.length; i += 4) { const a = alfa(l[i], false) * .75; if (a > .02) pegada(l, i, (i >> 2) % 2 ? 1 : -1, 4.6, a, 'rgba(38,20,8,.9)', null, 5); } }); }
+        Object.entries(TR).forEach(([n, l]) => { for (let i = 1; i < l.length; i += 2) { const feito = i <= pos[n], a = alfa(l[i], feito); if (a > .02) [-1, 1].forEach((s) => pegada(l, i, s, 5, a, feito ? 'rgba(255,190,90,.75)' : 'rgba(30,14,4,.95)', 'rgba(255,196,104,.8)', (i >> 1) % 2 ? 8 : 14)); } });
+        if (parte === 2 && (!luz || parada > 5)) { const n = fase === 'volta-a' ? (pos.baixo > pos.cima ? 'baixo' : 'cima') : fase, p = TR[n][pos[n]], q = (Math.sin(t * 3.4) + 1) / 2; g.strokeStyle = `rgba(255,214,140,${(.45 + q * .5).toFixed(2)})`; g.lineWidth = 2; g.beginPath(); g.arc(sx(p[0]), sy(p[1]), 13 + q * 7, 0, 7); g.stroke(); g.fillStyle = 'rgba(255,214,140,.8)'; g.beginPath(); g.arc(sx(p[0]), sy(p[1]), 4, 0, 7); g.fill(); }
+      }
+      feitas.forEach((f) => { const [a, b] = f.split('+').map((x) => PT[x]), m = parte === 2 ? .35 : 1; traco(a, b, `rgba(255,170,60,${.28 * m})`, 10, 0, 1); traco(a, b, `rgba(255,236,196,${.95 * m})`, 2.4, 0, 1); });
+      if (quebra) { const q = (t - quebra.t) / 1.3; if (q >= 1) quebra = null; else { const a = PT[quebra.a], b = PT[quebra.b], m = .5 * Math.min(1, q * 1.6), cor = `rgba(236,110,85,${(1 - q).toFixed(2)})`; traco(a, b, cor, 3, 0, .5 - m * .9); traco(a, b, cor, 3, .5 + m * .9, 1); } }
+      if (fio && moveu) { const a = PT[fio.de], b = acha(fio.x, fio.y, fio.de), p = b ? PT[b] : { X: fio.x / k, Y: fio.y / k }; traco(a, p, 'rgba(255,170,60,.3)', 9, 0, 1); traco(a, p, 'rgba(255,226,170,.9)', 2.2, 0, 1); if (b) { g.strokeStyle = '#fff1c8'; g.lineWidth = 2; g.beginPath(); g.arc(PT[b].X * k, PT[b].Y * k, 27, 0, 7); g.stroke(); } }
     };
-    const encerra = () => { c.registrar('campo', `${r.lidas}/${r.certas}`); resolve(r); };
-    conta();
-    if (BOT()) { const bot = () => { if (!root.isConnected) return; const q = acoes.querySelector('.cm-q'), l = [...acoes.querySelectorAll('.cm-op')]; if (q && l.length) { const cq = cfg.perguntas.find((x) => l.some((b) => b.dataset.id === x.certa)); const p = cq ? l.find((b) => b.dataset.id === cq.certa) : l.find((b) => { const pt = cfg.pontos.find((y) => y.id === b.dataset.id); return pt && pt.pista; }) || l[l.length - 1]; p.click(); } else if (l.length) l[l.length - 1].click(); else { const b = lista.querySelector('.n4-item:not(.visto)'); b && b.click(); } setTimeout(bot, 60); }; setTimeout(bot, 120); }
+    const loop = (now) => { if (!vivo || !root.isConnected) return; const dt = Math.min(.05, (now - last) / 1000); last = now; if (!PAUSA()) { t += dt; const q = 1 - Math.pow(.02, dt); ['z', 'x', 'y'].forEach((n) => { view[n] = lerp(view[n], alvoV[n], q); }); noiteV = lerp(noiteV, alvoN, q); parada += dt;
+        if (parte === 2 && luz && dedo != null) { const d = perto(luz[0], luz[1]); if (d < 55) { armado = true; fora = 0; if (avisou) { avisou = false; tut.textContent = tr(N.siga); } } else if (d > 80 && armado && !avisou) { fora += dt; if (fora > .3) { avisou = true; r.saidas++; A.tone(196, .6, 'sine', .05); tut.textContent = tr(N.saiu); } } } }
+      desenha(); requestAnimationFrame(loop); };
+    root._c = { liga, segunda, r, get parte() { return parte; }, get feitas() { return feitas; }, TR, passo, tela: (x, y) => { const b = cv.getBoundingClientRect(); return [b.left + sx(x), b.top + sy(y)]; } };   // para o simulador
+    tut.textContent = tr(N.liga); conta(); marca(); requestAnimationFrame((n) => { last = n; loop(n); });
+    if (BOT()) setTimeout(() => { CERTAS.forEach((f) => liga(...f.split('+'))); setTimeout(() => { ['ida', 'baixo', 'volta'].forEach((n) => TR[n].forEach((p) => passo(p[0], p[1]))); }, 300); }, 120);
   });
 }
 

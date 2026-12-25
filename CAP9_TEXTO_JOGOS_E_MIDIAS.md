@@ -1,6 +1,6 @@
-# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v4.8)
+# Cap. IX · Aheryn, o Outro Lado — texto completo, jogos e mídias (v4.9)
 
-*23/dez/2026 · v4.4: os anos no mar e a mesa (ver §0.15). v4.1: Kaimana, Oyelu, o sinal da Madrinha e o fim das conversas (ver §0.13 e §0.14). 22/dez · v3.9: clareza, celular, os três jogos refeitos e o número 3 (ver §0.12). 14/dez · v3.6: interatividade com o Prompt Mestre v8 (ver §0.11). 3/dez · v3.5: os seus textos de a02, e01, f02, do codex Verthane e do campo, a nova `fio-2` e a imagem do Verthane (ver §0.10). v3.4: os seus ajustes de 3/dez e os pontos 1, 2, 3 e 5 do parecer da IA (ver §0.9). v3.3: as três dublagens refeitas (`b03-esperar`, `e02-pano`, `e03-borda`). v3.2: todas as mídias entregues integradas ao pacote. v3.1: conferida a voz do Aheryn contra a da Laura no Cap. VIII (ver §0.8). v3: refeita com a sua revisão do capítulo inteiro (ver §0.3). Antes: v2 (ajustes dos Caps. I, III e VI) e v1 (a partir do `CAP9_AHERYN_BRIEFING_E_ESTRUTURA_v3.md`, com o Cap. VIII e o Cap. V). Nada aqui é aprovado: é a versão para você validar o texto antes de gerar as mídias.*
+*25/dez/2026 · v4.9: vícios de IA v2 e o jogo do campo refeito (ver §0.5 e §0.15). 23/dez · v4.4: os anos no mar e a mesa (ver §0.15). v4.1: Kaimana, Oyelu, o sinal da Madrinha e o fim das conversas (ver §0.13 e §0.14). 22/dez · v3.9: clareza, celular, os três jogos refeitos e o número 3 (ver §0.12). 14/dez · v3.6: interatividade com o Prompt Mestre v8 (ver §0.11). 3/dez · v3.5: os seus textos de a02, e01, f02, do codex Verthane e do campo, a nova `fio-2` e a imagem do Verthane (ver §0.10). v3.4: os seus ajustes de 3/dez e os pontos 1, 2, 3 e 5 do parecer da IA (ver §0.9). v3.3: as três dublagens refeitas (`b03-esperar`, `e02-pano`, `e03-borda`). v3.2: todas as mídias entregues integradas ao pacote. v3.1: conferida a voz do Aheryn contra a da Laura no Cap. VIII (ver §0.8). v3: refeita com a sua revisão do capítulo inteiro (ver §0.3). Antes: v2 (ajustes dos Caps. I, III e VI) e v1 (a partir do `CAP9_AHERYN_BRIEFING_E_ESTRUTURA_v3.md`, com o Cap. VIII e o Cap. V). Nada aqui é aprovado: é a versão para você validar o texto antes de gerar as mídias.*
 
 **Como ler:** a Parte 0 resume as decisões e os jogos; a **Parte 1** é o capítulo inteiro, página por página, na ordem do jogo, com o inglês embaixo de cada linha (o inglês é o original e é o que vai para a dublagem); a **Parte 2**, no fim, tem todos os prompts de imagem, vídeo, som e dublagem, cada um com a página em que entra.
 
@@ -86,9 +86,9 @@
 39 páginas (a03b só aparece numa rota), cerca de 30 a 40 minutos.
 
 ### 0.5 Os jogos (refeitos na v3.9)
-**O compasso** · *Fantasia:* seguir centenas de Tacets de noite sem ser visto. Dos dois lados vem um som: os Tacets andam três passos e fazem um silêncio; o eco das dunas não faz silêncio. *Ação:* segurar para ouvir (e a luz cresce na areia até a crista), soltar quando os olhos de um deles brilham, tocar no lado certo. Os quatro pontos de cada lado mostram o mesmo a quem joga sem som. São cinco dunas; na última, os passos param de repente. *Falha:* visto, o compasso quebra para quatro, ele se deita e recomeça só aquela duna.
+**O compasso** · *Fantasia:* seguir centenas de Tacets de noite sem ser visto. Dos dois lados vem um som: os Tacets andam três passos e fazem um silêncio; o eco das dunas não faz silêncio. *Ação:* segurar para ouvir (e a luz cresce na areia até a crista), soltar quando os olhos de um deles brilham, tocar no lado certo. Desde a v4.9, seguir o eco leva uma duna para trás (depois de três erros seguidos, não mais). Os quatro pontos de cada lado mostram o mesmo a quem joga sem som. São cinco dunas; na última, os passos param de repente. *Falha:* visto, o compasso quebra para quatro, ele se deita e recomeça só aquela duna.
 
-**Ler o campo** · *Fantasia:* ler os mortos com a última luz do dia. O sol dá quatro olhares (três com vinho). Depois ele pode acender a própria luz e olhar mais, mas o tempo passa e o Kronk esfria. No fim, duas perguntas, cada uma com a prova. *O que pesa:* até 3 olhares, a pele do Kronk ainda está quente e o último jogo fica mais fácil; 4 ou 5, normal; 6 ou mais, a pele esfriou e o último jogo fica mais duro. *Falha:* não há.
+**Ler o campo** (refeito na v4.9) · *Fantasia:* fazer os mortos dizerem quem era inimigo de quem. *Ação, com a luz do sol:* tocar num corpo mostra o que ele diz; arrastar de um morto até outro liga os dois (ou o botão “Ligar a quem ele enfrentava” e um toque). Linha certa fica acesa; errada arrebenta, e o sol baixa. As três certas acabam no soldado de Redom. *Ação, com a própria luz:* seguir no escuro as pegadas dos Tacets, que se abrem em volta de onde a conjuradora caiu e se juntam depois; há pegadas de outra gente saindo do rastro. *O que pesa:* cada linha errada conta um, e cada duas saídas do rastro contam um. Zero, o Kronk está quente e o último jogo fica mais fácil; um, normal; dois ou mais, frio e mais duro. Ler não custa nada. *Falha:* não há; quando o sol acaba, as linhas que faltam pulsam.
 
 **Por trás da existência** · cinco momentos, cinco verbos: **1. sustentar** a brasa entre dois anéis · **2. repetir** o verso, pulando o sinal de bronze · **3. ceder** no choro do Gup · **4. seguir** os fios embaraçados até quem os segura (os Tacets, a lama, a brasa do Kronk) · **5. puxar** o Kronk entre os puxões da coisa grande, e soltar no GRRUM. *Falha:* a brasa escorrega e só aquele momento recomeça, um pouco mais fácil.
 
@@ -217,6 +217,7 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - **A noite do Apagar** (`d03`, 3º parágrafo): "Segure para ficar escondido" *(EN: Hold to stay hidden)*. A cidade se apaga de dentro para fora, e o zumbido vai junto. Imagens `cena-cidade-*`; a voz `d03-crista` foi dividida em `-a` e `-b`, sem regravar.
   - **v4.7:** a cidade é a imagem nova do Marcelo (`cena-cidade-acesa` e `cena-cidade-apagada`); `cena-cidade-meio` é a acesa com as luzes apagadas por código, para a onda encaixar prédio a prédio.
   - **A primeira respiração** (antes de `e06`): "Pouse o dedo no peito dele" *(EN: Rest your finger on his chest)*. Imagem `cena-kronk-frio`.
+- **v4.9 (25/12):** doze textos (fechos em que ele não faz nada, e três repetições); o jogo do campo refeito, com a imagem `campo-em-pe` do Marcelo; o eco do compasso leva uma duna para trás; `corneta-redom` toca em `d01` quando Redom desce em carga (rota B do Cap. VIII); as pegadas saíram de `campo.jpg`, porque o texto diz que elas vinham do poente. Saíram as perguntas de três opções e oito mídias sem uso.
 
 ---
 
@@ -684,8 +685,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 -   → — Nunca ouvi falar de coisa assim. — Disse, pensativa, e completou: — Quem não bebe não compra.
   - *EN:* — I never heard of such a thing. — She said it thoughtfully, and added: — Whoever does not drink does not buy.
 - **[cala]** *(Silêncio)* · _tom frieza · a luz trai (sobe sozinha)_
--   → Ela olhou para longe, como se procurasse os homens de bronze, e não disse mais nada.
-  - *EN:* She looked into the distance, as if searching for the men of bronze, and said nothing more.
+-   → Ela olhou para longe, como se procurasse os homens de bronze.
+  - *EN:* She looked into the distance, as if searching for the men of bronze.
 
 *Depois:*
 - Juntei os odres e a carne. Oyelu já gritava o preço da água para outro.
@@ -734,8 +735,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* — Cactus wine, then. — She filled it and looked at me over the skin. — Wet Gold drinks?
 -   → — Talvez mais do que água.
   - *EN:* — Maybe more than water.
--   → Ela pendurou o odre no meu ombro sem dizer mais nada.
-  - *EN:* She hung the skin on my shoulder without another word.
+-   → Ela pendurou o odre no meu ombro e me virou de frente para a estrada.
+  - *EN:* She hung the skin on my shoulder and turned me to face the road.
 - **[agua]** Água. *(EN: Water.)* · _tom frieza · Luz +2_
 -   → Ela encheu de água até a boca e amarrou com dois nós.
   - *EN:* She filled it with water to the brim and tied it with two knots.
@@ -828,7 +829,7 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 > *EN:* And to that day the Capital gave the name When the Dry Mouth Drank Two Thousand. — chronicles of the White Capital
 
 #### d01 · escolha
-*imagem `batalha-longe` · som de fundo `batalha` · dá para beber · 🎙 `d01-longe` · 🔊 `guerra-comeca`*
+*imagem `batalha-longe` · som de fundo `batalha` · dá para beber · 🎙 `d01-longe` · 🔊 `corneta-redom` 🔊 `guerra-comeca`*
 
 - Assisti de longe. Eu já tinha feito isso uma vez.
   - *EN:* I watched from far away. I had done that once before.
@@ -999,8 +1000,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 -   → Ele não fechou a boca, mas também não pulou em mim.
   - *EN:* He did not close his mouth, but he did not jump at me either.
 - **[quieto]** *(Silêncio)* *(EN: Stay still and wait.)* · _tom curiosidade_
--   → Ele rosnou mais um pouco e voltou a chorar, sem tirar os olhos de mim.
-  - *EN:* He growled a little longer and went back to crying, without taking his eyes off me.
+-   → Ele rosnou mais um pouco e voltou a chorar.
+  - *EN:* He growled a little longer and went back to crying.
 
 ### PARTE V · Por Trás da Existência
 *EN: Part V · Behind Existence*
@@ -1022,10 +1023,10 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* The little one had started again. Kronk. Kronk. Quieter, without anger, like someone knocking at a door where no one lives any more.
 - Ali eu vi um propósito: uma chance de deixar a minha existência vazia um pouco menos vazia.
   - *EN:* There I saw a purpose: a chance to make my empty existence a little less empty.
-- *(só se: (st) => temPedra(st) && pedraMao(st))* {P1} estava solta no meu bolso desde o caminho. Olhei para ela e a guardei no pano. Não era hora para pedras.
-  - *EN:* {P1} had been loose in my pocket since the road. I looked at it and put it back in the cloth. It was no time for stones.
-- *(só se: (st) => temPedra(st) && !pedraMao(st))* {P1} pesava no fundo do embrulho. Tirei-a do pano, olhei para ela, guardei-a de volta. Não era hora para pedras.
-  - *EN:* {P1} weighed at the bottom of the bundle. I took it out of its cloth, looked at it, and put it back. It was no time for stones.
+- *(só se: (st) => temPedra(st) && pedraMao(st))* {P1} estava solta no meu bolso desde o caminho. Enrolei-a no pano, para ter as duas mãos livres.
+  - *EN:* {P1} had been loose in my pocket since the road. I wrapped it in the cloth, to have both hands free.
+- *(só se: (st) => temPedra(st) && !pedraMao(st))* {P1} pesava no fundo do embrulho. Deixei o embrulho na areia, para ter as duas mãos livres.
+  - *EN:* {P1} weighed at the bottom of the bundle. I set the bundle down on the sand, to have both hands free.
 
 **Escolha · O que mais pesou para Aheryn:** *(EN: What weighed most for Aheryn:)*
 - **[pergunta]** A pergunta: por que os Tacets lutaram ao lado dos Grakh. *(EN: The question: why the Tacets fought beside the Grakh.)* · _tom curiosidade_
@@ -1234,8 +1235,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 -   → Depois disso, não me lembro de mais nada até o amanhecer.
   - *EN:* After that, I remember nothing until dawn.
 - **[deixar]** Deixar a mão onde ele a pôs. *(EN: Leave my hand where he put it.)* · _tom frieza_
--   → Deixei a mão onde ele a tinha posto, e foi o bastante para os dois.
-  - *EN:* I left my hand where he had put it, and it was enough for both of us.
+-   → A mão dele pesava, e começava a esquentar.
+  - *EN:* His hand was heavy, and it was beginning to warm.
 -   → Depois disso, não me lembro de mais nada até o amanhecer.
   - *EN:* After that, I remember nothing until dawn.
 
@@ -1345,8 +1346,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 - **[comer]** “Coma. Depois conversamos.” *(EN: “Eat. We will talk afterwards.”)* · _tom ironia_
 -   → — KRONK JÁ COMER. — Ele me estendeu um pedaço de carne. Na mão dele, o pedaço parecia pequeno. Na minha, era um almoço inteiro.
   - *EN:* — KRONK ALREADY EAT. — He held out a piece of meat to me. In his hand the piece looked small. In mine, it was a whole lunch.
--   → Comemos juntos, calados.
-  - *EN:* We ate together, in silence.
+-   → Comemos os dois, e o pequeno abriu um olho para conferir quanto sobrava.
+  - *EN:* We both ate, and the little one opened one eye to check how much was left.
 
 **Diálogo · rodada k2**
 - *(varia conforme o estado; uma das versões abaixo)*
@@ -1367,20 +1368,16 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
   - *EN:* — The Biggest.
 -   → — MAIOR SENTAR NA MESA. — Ele pensou nisso. — MAIOR SENTAR. GRAKH LUTAR.
   - *EN:* — BIGGEST SIT AT THE TABLE. — He thought about it. — BIGGEST SIT. GRAKH FIGHT.
--   → E não disse mais nada sobre aquilo.
-  - *EN:* And he said nothing more about it.
 - **[parte]** Contar só do fio que puxei. *(EN: Tell him only about the thread I pulled.)* · _tom ternura · flag contou_parte_
 -   → — Fogo eu não vi. Vi um fio descendo de alguém muito grande, que parecia ser da sua espécie. O fio levava até você. Puxei você por ele.
   - *EN:* — I did not see any fire. I saw a thread coming down from someone very big, who seemed to be of your kind. The thread led to you. I pulled you back along it.
 -   → — KRONK NÃO VER FIO. QUE FIO? — Deu de ombros. — KRONK SER O FOGO.
   - *EN:* — KRONK NOT SEE THREAD. WHAT THREAD? — He shrugged. — KRONK BE THE FIRE.
--   → E voltou a comer.
-  - *EN:* And he went back to eating.
 - **[nada]** Não contar nada. *(EN: Tell him nothing.)* · _tom frieza · aviso: “Kronk voltou à carne sem olhar para mim.” · flag nao_contou_
 -   → — Não vi nada. Eu estava ocupado puxando você.
   - *EN:* — I saw nothing. I was busy pulling you.
--   → Ele me olhou como os Grakh olham para a carne antes de comer, para saber se está boa. Não disse mais nada.
-  - *EN:* He looked at me the way the Grakh look at meat before eating it, to see whether it is good. He said nothing more.
+-   → Ele me olhou como os Grakh olham para a carne antes de comer, para saber se está boa.
+  - *EN:* He looked at me the way the Grakh look at meat before eating it, to see whether it is good.
 
 **Diálogo · rodada k3**
 - Ele limpou a boca com as costas da mão e apontou o queixo para mim.
@@ -1395,8 +1392,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 
 - *(só se: (st) => c6(st).dorghVivo !== false && aoLado(st).includes('dorgh'))* Kronk foi até o Grakh de moicano e ficou de pé ao lado dele.
   - *EN:* Kronk went to the Grakh with the mohawk and stood beside him.
-- *(só se: (st) => c6(st).dorghVivo !== false && aoLado(st).includes('dorgh'))* — DORGH. — Disse para mim, apontando. Depois não disse mais nada, e pelo silêncio entendi que não era um morto qualquer.
-  - *EN:* — DORGH. — He said it to me, pointing. Then he said nothing more, and from the silence I understood this was no ordinary dead man.
+- *(só se: (st) => c6(st).dorghVivo !== false && aoLado(st).includes('dorgh'))* — DORGH. — Disse para mim, apontando. Depois pegou um punhado de cinza de uma fogueira apagada e esfregou no braço.
+  - *EN:* — DORGH. — He said it to me, pointing. Then he took a handful of ash from a dead fire and rubbed it into his arm.
 - *(varia conforme o estado; uma das versões abaixo)*
 - ↳ Ikk veio mancando até ele, apoiada no arco, e deu um soco no ombro dele com toda a força que tinha.
   - *EN:* Ikk came limping up to him, leaning on her bow, and punched him in the shoulder with all the strength she had.
@@ -1426,8 +1423,8 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 
 **Escolha · Kronk ser Kronk:** *(EN: Kronk be Kronk:)*
 - **[braco]** Pôr a mão no braço dele. *(EN: Put my hand on his arm.)* · _tom ternura_
--   → Pus a mão no braço dele. Ele olhou a minha mão e não a tirou.
-  - *EN:* I put my hand on his arm. He looked at my hand and did not move it.
+-   → Ele olhou a minha mão e não a tirou.
+  - *EN:* He looked at my hand and did not move it.
 - **[basta]** “Kronk é nome bastante.” *(EN: “Kronk is name enough.”)* · _tom ironia_
 -   → — KRONK SABER. — E voltou a mastigar.
   - *EN:* — KRONK KNOW. — And he went back to chewing.
@@ -1555,102 +1552,70 @@ Tudo o que estava em `CAP9_CLAREZA_E_MOBILE_v1_PROPOSTAS.md` foi aprovado e apli
 - (botão) Levantar e seguir
   - *EN:* Get up and follow
 
-**Ler o campo** (pontos na imagem `campo.jpg`, x/y em % da imagem)
-- **Um Tacet, desmontado** (x 26, y 71)
+**Ler o campo** (pontos na imagem `campo-em-pe.jpg`, x/y em % da imagem)
+- **Um Tacet, desmontado** (x 48, y 82)
 -   Tinham-no desmontado a martelo, junta por junta, pelos pontos fracos que os nossos engenheiros nunca imaginaram que alguém fosse procurar. Caíra de frente para a crista onde estivera Redom, ainda com o braço estendido para ela.
   - *EN:* They had taken it apart with hammers, joint by joint, at the weak points our engineers never imagined anyone would look for. It had fallen facing the crest where Redom had stood, its arm still reaching toward it.
--   (quando serve de prova) O Tacet desmontado tinha caído de frente para a crista de Redom, ainda com o braço estendido para ela.
+-   (quando ele tenta ou acerta uma linha) O Tacet desmontado tinha caído de frente para a crista de Redom, ainda com o braço estendido para ela.
   - *EN:* The Tacet taken apart had fallen facing Redom’s crest, its arm still reaching toward it.
-- **Um soldado de Redom** (x 33, y 46)
+- **Um soldado de Redom** (x 76.5, y 38.5)
 -   O escudo dele estava dobrado ao meio, e o braço junto, com a marca do punho de um Tacet no metal. Uma maça Grakh racha um escudo; dobrá-lo assim pede o peso de um Tacet, e eu conheço esse peso, porque os vi carregar colunas inteiras na minha cidade.
   - *EN:* His shield was folded in half, and the arm with it, with the mark of a Tacet’s fist in the metal. A Grakh mace cracks a shield; folding one like that takes the weight of a Tacet, and I know that weight, because I saw them carry whole columns in my city.
--   (quando serve de prova) O escudo de Redom estava dobrado ao meio e tinha a marca do punho de um Tacet no metal.
+-   (quando ele tenta ou acerta uma linha) O escudo de Redom estava dobrado ao meio e tinha a marca do punho de um Tacet no metal.
   - *EN:* The Redom shield was folded in half and bore the mark of a Tacet’s fist in the metal.
-- **Um Grakh morto** (x 67, y 73)
+- **Um Grakh morto** (x 37, y 56.5)
 -   Este morrera de espada, um corte reto, de quem aprendeu esgrima em Redom. Perto dele caíra um Tacet, de costas para ele, sem sangue Grakh nenhum no punho de pedra. Um Tacet não dá as costas àquilo que veio destruir.
   - *EN:* This one had died by the sword, a straight cut, from someone who learned fencing in Redom. Near him a Tacet had fallen, its back to him, with no Grakh blood at all on its stone fist. A Tacet does not turn its back on what it came to destroy.
--   (quando serve de prova) O Tacet caído junto do Grakh estava de costas para ele, sem sangue Grakh no punho.
+-   (quando ele tenta ou acerta uma linha) O Tacet caído junto do Grakh estava de costas para ele, sem sangue Grakh no punho.
   - *EN:* The Tacet fallen beside the Grakh had its back to him, with no Grakh blood on its fist.
-- **As pegadas dos Tacets** (x 59, y 39)
+- **As pegadas dos Tacets** (x 37, y 15)
 -   As pegadas vinham do poente em linha reta até onde a linha de Redom tinha estado, e passavam pelos acampamentos da Pira sem desviar um passo para eles.
   - *EN:* The footprints came from the west in a straight line to where Redom’s line had been, and went past the Pyre’s camps without turning a step toward them.
--   (quando serve de prova) As pegadas dos Tacets passavam pelos acampamentos da Pira sem desviar um passo para eles.
+-   (quando ele tenta ou acerta uma linha) As pegadas dos Tacets passavam pelos acampamentos da Pira sem desviar um passo para eles.
   - *EN:* The Tacets’ footprints went past the Pyre’s camps without turning a step toward them.
-- **Os acampamentos da Pira** (x 92, y 30)
+- **Os acampamentos da Pira** (x 15, y 14.5)
 -   As tendas continuavam de pé, e nenhuma pegada de Tacet chegava até elas. O que tinha caído ali caíra de flecha e de espada, que são armas de homens.
   - *EN:* The tents were still standing, and no Tacet footprint came anywhere near them. What had fallen there had fallen to arrows and swords, which are the weapons of men.
--   (quando serve de prova) As tendas da Pira estavam de pé, e nenhuma pegada de Tacet chegava até elas.
+-   (quando ele tenta ou acerta uma linha) As tendas da Pira estavam de pé, e nenhuma pegada de Tacet chegava até elas.
   - *EN:* The Pyre’s tents were standing, and no Tacet footprint came near them.
-- **Onde a conjuradora caiu** (x 47, y 27)
--   Onde ela tinha caído havia lama salgada, uma roupa vazia e um resto de luz que se apagava na areia enquanto eu olhava. As pegadas dos Tacets passavam a um palmo dali, de um lado e do outro, e nenhuma tinha pisado nela.
-  - *EN:* Where she had fallen there was salted mud, an empty garment and a last of light going out in the sand as I watched. The Tacets’ footprints passed a hand’s breadth away, on one side and the other, and not one had stepped on her.
--   (quando serve de prova) As pegadas dos Tacets passavam a um palmo da conjuradora, dos dois lados, e nenhuma pisou nela.
+- **Onde a conjuradora caiu** (x 55.8, y 23)
+-   Onde ela tinha caído havia lama salgada, uma roupa vazia e um resto de luz que se apagava na areia enquanto eu olhava.
+  - *EN:* Where she had fallen there was salted mud, an empty garment and a last of light going out in the sand as I watched.
+-   (quando ele tenta ou acerta uma linha) As pegadas dos Tacets passavam a um palmo da conjuradora, dos dois lados, e nenhuma pisou nela.
   - *EN:* The Tacets’ footprints passed a hand’s breadth from the conjurer, on both sides, and not one stepped on her.
-- **O monte de flechas** (x 78, y 47)
+- **O monte de flechas** (x 21, y 34)
 -   Eram centenas de flechas fincadas num monte que já não tinha forma. Por baixo delas, o mesmo resto de luz da lama da conjuradora ia desfazendo o que sobrava, e eu nunca tinha visto carne se desfazer assim.
   - *EN:* There were hundreds of arrows stuck in a mound that no longer had a shape. Beneath them, the same last of light as in the conjurer’s mud was undoing whatever remained, and I had never seen flesh come apart like that.
--   (quando serve de prova) O monte de flechas se desfazia em luz, e aquilo não dizia nada sobre os Tacets.
+-   (quando ele tenta ou acerta uma linha) O monte de flechas se desfazia em luz, e aquilo não dizia nada sobre os Tacets.
   - *EN:* The mound of arrows was coming apart in light, and that said nothing about the Tacets.
-- **Um martelo de guerra** (x 9, y 31)
+- **Um martelo de guerra** (x 84, y 25)
 -   Um martelo de Redom, de aço bem forjado, com pó de bronze na face. Alguém em Redom tinha aprendido depressa onde um Tacet quebra. Nós, que os fizemos, nunca quisemos saber.
   - *EN:* A Redom hammer, well-forged steel, with bronze dust on its face. Someone in Redom had learned quickly where a Tacet breaks. We, who made them, never wanted to know.
--   (quando serve de prova) O martelo era de Redom, de aço bem forjado, e tinha pó de bronze na face.
+-   (quando ele tenta ou acerta uma linha) O martelo era de Redom, de aço bem forjado, e tinha pó de bronze na face.
   - *EN:* The hammer was Redom’s, well-forged steel, and it had bronze dust on its face.
-- **Pergunta:** Os Tacets… *(certa: grakh)*
--   [grakh] lutaram ao lado dos Grakh, contra Redom.
-  - *EN:* fought beside the Grakh, against Redom.
--   [contra] vieram matar os Grakh, e Redom os deteve.
-  - *EN:* came to kill the Grakh, and Redom stopped them.
--   [passaram] passaram pelo vale sem lutar com ninguém.
-  - *EN:* passed through the valley without fighting anyone.
--   (se errar) Olhei outra vez para o que tinha lido. Não era isso. Os mortos de Redom diziam outra coisa.
-  - *EN:* I looked again at what I had read. It was not that. Redom’s dead said something else.
--   (a prova) O que eu tinha visto que mostrava isso?
-  - *EN:* What had I seen that showed it?
-- **Pergunta:** E a conjuradora… *(certa: deixaram)*
--   [deixaram] os Tacets passaram por ela e não a tocaram.
-  - *EN:* the Tacets passed her and did not touch her.
--   [naoViram] os Tacets não a viram.
-  - *EN:* the Tacets did not see her.
--   [comandava] ela comandava os Tacets.
-  - *EN:* she commanded the Tacets.
--   (se errar) *(varia conforme o estado; uma das versões abaixo)*
--   (se errar) ↳ Nenhum conjurador comanda os Tacets. Nem nós comandávamos, no fim.
+- **O Tacet junto do Grakh** (x 73, y 55.5)
+-   O Tacet caído junto do Grakh estava de costas para ele, sem sangue Grakh no punho.
+  - *EN:* The Tacet fallen beside the Grakh had its back to him, with no Grakh blood on its fist.
+-   (quando ele tenta ou acerta uma linha) O Tacet caído junto do Grakh estava de costas para ele, sem sangue Grakh no punho.
+  - *EN:* The Tacet fallen beside the Grakh had its back to him, with no Grakh blood on its fist.
+- (liga) Arraste de cada morto até quem ele enfrentava.
+  - *EN:* Drag from each of the dead to the one they were fighting.
+- (ligar) Ligar a quem ele enfrentava
+  - *EN:* Link to the one they were fighting
+- (siga) Siga as pegadas dos Tacets com a sua luz.
+  - *EN:* Follow the Tacets’ footprints with your light.
+- (saiu) Você saiu do rastro.
+  - *EN:* You have left the trail.
+- (comanda) Nenhum conjurador comanda os Tacets. Nem nós comandávamos, no fim.
   - *EN:* No conjurer commands the Tacets. Not even we did, in the end.
--   (se errar) ↳ Os Tacets veem tudo o que acende. Ela acendia como uma fogueira.
-  - *EN:* The Tacets see everything that lights. She lit up like a bonfire.
--   (a prova) E o que mostrava isso?
-  - *EN:* And what showed it?
-- (sol) A luz do sol
-  - *EN:* The sunlight
-- (tua) A minha luz
-  - *EN:* My own light
-- (dica) O sol ainda me dava alguns olhares.
-  - *EN:* The sun would still give me a few looks.
-- (basta) Já vi o bastante
-  - *EN:* I have seen enough
+- (palmo) As pegadas dos Tacets passavam a um palmo dali, de um lado e do outro, e nenhuma tinha pisado nela.
+  - *EN:* The Tacets’ footprints passed a hand’s breadth away, on one side and the other, and not one had stepped on her.
 - (acender) Acender a minha luz e olhar mais
   - *EN:* Light my own light and look further
 - (onde) A minha luz alcança pouco. Escolhi para onde levá-la.
   - *EN:* My light does not reach far. I chose where to take it.
-- (esfria) Enquanto eu lia, a areia esfriava.
-  - *EN:* While I read, the sand was going cold.
-- (esfria2) Já era quase noite.
-  - *EN:* It was nearly night.
-- (antes) Juntei o que tinha visto.
-  - *EN:* I put together what I had seen.
-- (antes) Faltava quem erguia a água.
-  - *EN:* There was still the one who had raised the water.
 - (fim) O sol tocou as dunas.
   - *EN:* The sun touched the dunes.
-- (naoSei) Não sei dizer
-  - *EN:* I cannot say
-- (provaFraca) Aquilo era verdade, mas não dizia nada sobre isso.
-  - *EN:* That was true, but it said nothing about this.
-- (semProva) Eu não tinha olhado para o que provava isso. Era o que o vale parecia, e só.
-  - *EN:* I had not looked at what proved it. It was what the valley seemed, nothing more.
-- (palpite) Fiquei com o que o vale parecia, sem ter como provar.
-  - *EN:* I kept to what the valley seemed, with no way to prove it.
 - (seguir) Seguir
   - *EN:* Go on
 
@@ -2035,6 +2000,8 @@ Crie (ou reaproveite) estas referências antes das imagens. Cada uma numa imagem
 
 **18 · `campo`** · *d05 e o jogo “Ler o campo”. **Composição importante**: os pontos do jogo ficam nestas posições (x, y em % da imagem, 16:9). Se a imagem sair diferente, eu reposiciono os pontos depois.*
 > Photorealistic cinematic wide shot, 16:9, the same desert valley in low evening light just before sunset, seen from slightly above. Arranged across the frame: **left edge, upper middle (8%, 34%)** a heavy war hammer lying in the sand; **left, lower middle (22%, 58%)** a bronze humanoid figure broken apart joint by joint, lying face-down toward the crest with one arm reaching forward; **centre-left, upper (38%, 40%)** a fallen soldier in steel armour, his round shield crushed inward around his arm; **centre top (46%, 22%)** on the crest, a patch of salty grey mud with an empty dark garment and a faint pale glow fading in the sand, bronze footprints passing close on both sides; **centre-right lower (56%, 66%)** a fallen grey-skinned warrior with a clean cut, a bronze figure lying beside him with its back to him; **right of centre, upper (66%, 34%)** a shapeless mound bristling with hundreds of arrows, a faint glow inside it; **upper right (82%, 30%)** a straight line of bronze footprints coming down a dune from the west; **right edge, middle (90%, 62%)** a few hide tents still standing, untouched. Dark stains, dust, long shadows; no faces visible. Quiet, forensic.
+
+**18b · `campo-em-pe`** · *feita na v4.9: o jogo “Ler o campo” em todas as telas e o fundo de d05 no celular em pé (1086 × 1448). Sem pegadas: o jogo as desenha.*
 
 **19 · `gup-kronk`** · *d06. O pequeno chora em cima de um corpo três vezes maior que ele e diz “Kronk. Kronk.”. Um personagem só: o Kronk aparece como forma, sem rosto.*
 > Photorealistic cinematic still, nightfall in a desert valley, last blue light. Gup (use @Gup) crouches on top of a huge fallen grey-skinned body lying on its side, only a massive grey shoulder, black dreadlocks with bone beads, a thick arm and a large hand still loosely holding the haft of a mace visible in the foreground; Gup’s small fists grip the fallen one’s hide, his face is wet, his mouth open in a loud angry cry, tusks showing; a dark pool on the sand around them. Low angle at sand level, shallow depth of field, heartbreaking.

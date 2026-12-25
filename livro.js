@@ -163,7 +163,7 @@ const ASSUNTO = { 'ano-01': [.3, .62], 'ano-03': [.34, .4], 'ano-07': [.31, .42]
 function focoCel(f, el) {
   const pe = matchMedia('(max-width: 820px) and (orientation: portrait)').matches, dt = matchMedia('(max-height: 480px) and (orientation: landscape)').matches, base = f.foco || '50% 40%';
   const nome = f.img && f.img.split('/').pop().replace('.jpg', ''), a = !f.video && !f.clip && ASSUNTO[nome]; let pos = base;
-  if ((pe || dt) && a) { const w = pe ? innerWidth : innerWidth * .48, h = pe ? innerHeight * .62 : innerHeight, vis = Math.min(1, w / h / 1.79), x = vis < 1 ? clamp((a[0] - vis / 2) / (1 - vis), 0, 1) : .5; pos = (x * 100).toFixed(0) + '% ' + (a[1] * 100) + '%'; }
+  if (pe && f.imgPe) pos = '50% 0%'; else if ((pe || dt) && a) { const w = pe ? innerWidth : innerWidth * .48, h = pe ? innerHeight * .62 : innerHeight, vis = Math.min(1, w / h / 1.79), x = vis < 1 ? clamp((a[0] - vis / 2) / (1 - vis), 0, 1) : .5; pos = (x * 100).toFixed(0) + '% ' + (a[1] * 100) + '%'; }
   if (el.tagName === 'VIDEO') el.style.objectPosition = pos; else el.style.backgroundPosition = pos;
 }
 addEventListener('resize', () => { const f = typeof P !== 'undefined' && P[st.i] && resolveFundo(P[st.i]), el = document.querySelector('#bg .bgl.on .img'); if (f && el) focoCel(f, el); });
@@ -173,7 +173,7 @@ function setFundo(f) {
   layer.className = 'bgl kb-' + (f.kb || 'in') + (f.tint ? ' tint-' + f.tint : '') + (f.retrato ? ' retrato' : '');
   layer.style.setProperty('--dim', f.dim != null ? f.dim : .5);
   layer.style.setProperty('--foco', f.foco || '50% 40%');
-  const src = f.img;
+  const emPe = !!f.imgPe && matchMedia('(max-width: 820px) and (orientation: portrait)').matches, src = emPe ? f.imgPe : f.img;   // v4.9: imagem própria para o celular em pé
   if (f.retrato) { const b = document.createElement('div'); b.className = 'blur'; b.style.backgroundImage = `url("${src}")`; layer.appendChild(b); }
   if (f.video || f.clip) {
     const v = document.createElement('video'); v.src = vsrc(f.video || f.clip); v.muted = true; v.loop = !f.umaVez; v.playsInline = true; v.setAttribute('playsinline', ''); v.autoplay = true;
